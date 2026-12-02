@@ -32,6 +32,14 @@ const scatVolumes = [
   { label: "200P", priceKRW: 290000 },
 ];
 
+// SCAT 단어장 — 본 교재와 별도 판매하는 보조 상품입니다.
+const scatExamVocabVolumes = [
+  { label: "40P", priceKRW: 60000 },
+  { label: "60P", priceKRW: 80000 },
+  { label: "100P", priceKRW: 120000 },
+  { label: "200P", priceKRW: 190000 },
+];
+
 const LEVELS = [
   { id: "scat-elementary", bank: scatElementaryBank, idPrefix: "elem" },
   { id: "scat-intermediate", bank: scatIntermediateBank, idPrefix: "inter" },
@@ -81,6 +89,36 @@ export default function QuoteScatExamPage() {
         <p className="mt-2.5 text-[12px] leading-relaxed text-charcoal-600/80">
           레벨(Elementary/Intermediate/Advanced)에 관계없이 분량별 단가는 동일합니다. 정답과 한글 상세
           해설이 포함됩니다.
+        </p>
+      </section>
+
+      {/* SCAT 단어장 — 본 교재와 별도 판매하는 보조 상품 */}
+      <section className="mt-12">
+        <h2 className="font-display text-[18px] font-semibold text-navy-950">SCAT 단어장</h2>
+        <p className="mt-1.5 max-w-[640px] text-[12.5px] leading-relaxed text-charcoal-600">
+          본 교재와 별도로 구매하실 수 있는 SCAT Verbal 영역 대비 어휘 교재입니다. 레벨(Elementary/
+          Intermediate/Advanced)별로 제작됩니다.
+        </p>
+        <div className="mt-4 max-w-[560px]">
+          <table className="w-full border-collapse">
+            <thead>
+              <tr>
+                <th className={headCellCls}>구성</th>
+                <th className={headCellCls}>가격</th>
+              </tr>
+            </thead>
+            <tbody>
+              {scatExamVocabVolumes.map((v) => (
+                <tr key={v.label}>
+                  <td className={cellCls}>{v.label} 단어장 + 해설집</td>
+                  <td className={cellCls}>₩{v.priceKRW.toLocaleString("ko-KR")}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="mt-2.5 text-[12px] leading-relaxed text-charcoal-600/80">
+          정답과 함께 한글 상세 해설이 포함됩니다.
         </p>
       </section>
 

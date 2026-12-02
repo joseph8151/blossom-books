@@ -34,7 +34,7 @@ const subjects = [
     subtitle: "English Level Test",
     areas: ["Reading", "Vocabulary", "Grammar", "Writing", "Comprehension"],
     desc: "학생의 학년과 시험 유형에 맞춰 영어 레벨테스트 대비 문제를 구성합니다.",
-    note: "학원별 맞춤 레테 대비 단어장도 별도 판매합니다(40P/60P/100P).",
+    note: "학원별 맞춤 레테 대비 단어장도 별도 판매합니다(40P/60P/100P/200P).",
     cta: "영어 레벨테스트 상담",
   },
   {
@@ -42,7 +42,7 @@ const subjects = [
     subtitle: "Korean Level Test",
     areas: ["독해", "어휘", "문해력", "추론", "서술형"],
     desc: "학년과 시험 목적에 따라 국어 문해력 중심으로 구성합니다.",
-    note: "학원별 맞춤 맞춤법·받아쓰기 드릴(7세 후반~초5·6)도 별도 판매합니다(40P/60P/100P).",
+    note: "학원별 맞춤 맞춤법·받아쓰기 드릴(7세 후반~초5·6)도 별도 판매합니다(40P/60P/100P/200P).",
     cta: "국어 레벨테스트 상담",
     productId: "korean-literacy-level-test",
   },
@@ -51,10 +51,26 @@ const subjects = [
     subtitle: "Math Level Test",
     areas: ["연산", "문제 해결", "사고력", "응용", "학년별 수학"],
     desc: "학원 및 학교 시험 수준에 맞춰 사고력과 학년별 수학을 구성합니다.",
-    note: "학원별 맞춤 연산 드릴북(7세~중1)도 별도 판매합니다(40P/60P/100P).",
+    note: "학원별 맞춤 연산 드릴북(7세~중1)도 별도 판매합니다(40P/60P/100P/200P).",
     cta: "수학 레벨테스트 상담",
     productId: "math-reasoning-level-test",
   },
+];
+
+// 과목별 단어장·드릴북(보조 상품) — 영어/국어/수학 모두 동일한 분량·가격
+// 구조(40P/60P/100P/200P)를 사용합니다. 다른 quote 페이지의 단어장/드릴북과
+// 동일한 가격표입니다.
+const addonVolumes = [
+  { label: "40P", priceKRW: 60000 },
+  { label: "60P", priceKRW: 80000 },
+  { label: "100P", priceKRW: 120000 },
+  { label: "200P", priceKRW: 190000 },
+];
+
+const addonProducts = [
+  { subject: "영어", title: "레테 대비 단어장" },
+  { subject: "국어", title: "맞춤법·받아쓰기 드릴" },
+  { subject: "수학", title: "연산 드릴북" },
 ];
 
 const beforeChat = ["지원 학원 또는 학교", "학생 학년", "필요 과목", "시험 예정일"];
@@ -159,6 +175,38 @@ export default function LevelTestFlagship() {
           </p>
           <p className="mt-2 text-center text-[12px] leading-relaxed text-charcoal-600/70">
             학원마다 시험 유형이 달라, 같은 분량이라도 학원에 맞춰 교재 구성이 달라집니다.
+          </p>
+        </div>
+
+        {/* 6-1. 과목별 단어장·드릴북 — 본 교재와 별도 판매하는 보조 상품 */}
+        <div className="mt-12 sm:mt-14">
+          <h3 className="text-center font-display text-[20px] font-semibold text-navy-950 sm:text-[22px]">
+            과목별 단어장·드릴북 (보조 상품)
+          </h3>
+          <p className="mx-auto mt-3 max-w-[640px] text-center text-[12.5px] leading-relaxed text-charcoal-600">
+            본 교재와 별도로 구매하실 수 있는 어휘·드릴 전용 보조 상품입니다. 영어·국어·수학 모두 동일한
+            분량·가격 구조를 적용합니다.
+          </p>
+          <div className="mt-6 grid gap-5 sm:grid-cols-3">
+            {addonProducts.map((p) => (
+              <div key={p.subject} className="border border-ivory-300 bg-white p-5">
+                <p className="font-label text-[10px] uppercase tracking-[0.1em] text-brass-500">{p.subject}</p>
+                <p className="mt-1 font-display text-[16px] font-semibold text-navy-950">{p.title}</p>
+                <table className="mt-3 w-full border-collapse">
+                  <tbody>
+                    {addonVolumes.map((v) => (
+                      <tr key={v.label}>
+                        <td className="border border-ivory-300 px-3 py-2 text-[12.5px]">{v.label}</td>
+                        <td className="border border-ivory-300 px-3 py-2 text-[12.5px]">{formatKRW(v.priceKRW)}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            ))}
+          </div>
+          <p className="mx-auto mt-4 max-w-[560px] text-center text-[12px] leading-relaxed text-charcoal-600/70">
+            정답과 함께 한글 상세 해설이 포함됩니다.
           </p>
         </div>
 

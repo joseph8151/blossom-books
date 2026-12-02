@@ -41,6 +41,14 @@ const p60 = volumeOptions.find((v) => v.pages === 60)!;
 const p100 = volumeOptions.find((v) => v.pages === 100)!;
 const p200 = volumeOptions.find((v) => v.pages === 200)!;
 
+// 공인시험 단어장 — 본 교재와 별도 판매하는 보조 상품
+const examVocabVolumes = [
+  { label: "40P", priceKRW: 60000 },
+  { label: "60P", priceKRW: 80000 },
+  { label: "100P", priceKRW: 120000 },
+  { label: "200P", priceKRW: 190000 },
+];
+
 export default function QuoteExamPage() {
   return (
     <div className="mx-auto max-w-[880px] px-5 py-14 lg:px-8 lg:py-20">
@@ -136,6 +144,36 @@ export default function QuoteExamPage() {
         </p>
         <p className="mt-1.5 text-[12px] leading-relaxed text-charcoal-600/80">
           ESPT는 이 페이지 분량 단가를 따릅니다. 세부 모듈이 있으면 카톡에 적어 주세요.
+        </p>
+      </section>
+
+      {/* 공인시험 단어장 — 본 교재와 별도 판매하는 보조 상품 */}
+      <section className="mt-12">
+        <h2 className="font-display text-[18px] font-semibold text-navy-950">공인시험 단어장</h2>
+        <p className="mt-1.5 max-w-[640px] text-[12.5px] leading-relaxed text-charcoal-600">
+          본 교재와 별도로 구매하실 수 있는 공인시험(OET·PTE·SAT 등) 공통 어휘 교재입니다. 응시 시험에 맞춰 맞춤
+          제작도 가능합니다.
+        </p>
+        <div className="mt-4 max-w-[560px]">
+          <table className="w-full border-collapse">
+            <thead>
+              <tr>
+                <th className={headCellCls}>구성</th>
+                <th className={headCellCls}>가격</th>
+              </tr>
+            </thead>
+            <tbody>
+              {examVocabVolumes.map((v) => (
+                <tr key={v.label}>
+                  <td className={cellCls}>{v.label} 단어장 + 해설집</td>
+                  <td className={cellCls}>{formatKRW(v.priceKRW)}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="mt-2.5 text-[12px] leading-relaxed text-charcoal-600/80">
+          정답과 함께 한글 상세 해설이 포함됩니다.
         </p>
       </section>
 

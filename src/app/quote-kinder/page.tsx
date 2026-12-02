@@ -30,6 +30,14 @@ const headCellCls =
 
 const kinderVolumes = volumeOptions.filter((v) => v.pages !== 300);
 
+// 킨더 단어 카드북 — 본 교재와 별도 판매하는 보조 상품입니다.
+const kinderVocabVolumes = [
+  { label: "40P", priceKRW: 60000 },
+  { label: "60P", priceKRW: 80000 },
+  { label: "100P", priceKRW: 120000 },
+  { label: "200P", priceKRW: 190000 },
+];
+
 const ageSections = [
   { key: "5", label: "5세 · Beginner", desc: "알파벳·수세기·도형을 처음 익히는 단계. 짧은 낱말과 그림으로 확인합니다." },
   { key: "6", label: "6세 · Advanced", desc: "파닉스 첫소리, 사이트워드, 20까지의 수, 패턴 완성까지 한 단계 올라간 구성입니다." },
@@ -78,6 +86,36 @@ export default function QuoteKinderPage() {
         </div>
         <p className="mt-2.5 text-[12px] leading-relaxed text-charcoal-600/80">
           정답과 함께 한글 상세 해설이 포함되어 부모님이 채점·설명해 주기에도 좋습니다.
+        </p>
+      </section>
+
+      {/* 킨더 단어 카드북 — 본 교재와 별도 판매하는 보조 상품 */}
+      <section className="mt-12">
+        <h2 className="font-display text-[18px] font-semibold text-navy-950">킨더 단어 카드북</h2>
+        <p className="mt-1.5 max-w-[640px] text-[12.5px] leading-relaxed text-charcoal-600">
+          본 교재와 별도로 구매하실 수 있는 유아용 그림 단어 카드북입니다. 5세(Beginner)·6세(Advanced)
+          단계에 맞춰 제작됩니다.
+        </p>
+        <div className="mt-4 max-w-[560px]">
+          <table className="w-full border-collapse">
+            <thead>
+              <tr>
+                <th className={headCellCls}>구성</th>
+                <th className={headCellCls}>가격</th>
+              </tr>
+            </thead>
+            <tbody>
+              {kinderVocabVolumes.map((v) => (
+                <tr key={v.label}>
+                  <td className={cellCls}>{v.label} 단어 카드북 + 해설집</td>
+                  <td className={cellCls}>{formatKRW(v.priceKRW)}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="mt-2.5 text-[12px] leading-relaxed text-charcoal-600/80">
+          정답과 함께 한글 상세 해설이 포함됩니다.
         </p>
       </section>
 

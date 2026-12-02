@@ -29,6 +29,14 @@ const headCellCls =
 const product = products.find((p) => p.id === "wida-workbook")!;
 const widaVolumes = volumeOptions.filter((v) => v.pages === 100 || v.pages === 200 || v.pages === 300);
 
+// WIDA ACCESS 단어장 — 본교재와 별도 판매하는 보조 상품입니다.
+const widaVocabVolumes = [
+  { label: "40P", priceKRW: 60000 },
+  { label: "60P", priceKRW: 80000 },
+  { label: "100P", priceKRW: 120000 },
+  { label: "200P", priceKRW: 190000 },
+];
+
 // WIDA ACCESS 공식 Grade Level Cluster 5종
 const CLUSTERS: { key: string; label: string; desc: string }[] = [
   { key: "K", label: "Kindergarten", desc: "유치원 수준 · 한 단계 지시사항, 짧은 문장" },
@@ -80,6 +88,36 @@ export default function QuoteWidaPage() {
         <p className="mt-2.5 text-[12px] leading-relaxed text-charcoal-600/80">
           정답과 함께 모의고사 리스닝 음원(MP3), 한글 상세 해설이 포함됩니다. 학년 선택은 상담으로
           안내해 드립니다.
+        </p>
+      </section>
+
+      {/* 2.5. WIDA ACCESS 단어장 — 본 교재와 별도 판매하는 보조 상품 */}
+      <section className="mt-12">
+        <h2 className="font-display text-[18px] font-semibold text-navy-950">WIDA ACCESS 단어장</h2>
+        <p className="mt-1.5 max-w-[640px] text-[12.5px] leading-relaxed text-charcoal-600">
+          본 교재와 별도로 구매하실 수 있는 WIDA ACCESS 전용 어휘 교재입니다. 학년군(Cluster)별 academic
+          vocabulary 문제로 구성됩니다.
+        </p>
+        <div className="mt-4 max-w-[560px]">
+          <table className="w-full border-collapse">
+            <thead>
+              <tr>
+                <th className={headCellCls}>구성</th>
+                <th className={headCellCls}>가격</th>
+              </tr>
+            </thead>
+            <tbody>
+              {widaVocabVolumes.map((v) => (
+                <tr key={v.label}>
+                  <td className={cellCls}>{v.label} 단어장 + 해설집</td>
+                  <td className={cellCls}>{formatKRW(v.priceKRW)}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="mt-2.5 text-[12px] leading-relaxed text-charcoal-600/80">
+          정답과 함께 한글 상세 해설이 포함됩니다.
         </p>
       </section>
 

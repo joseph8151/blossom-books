@@ -37,6 +37,14 @@ const grammarVolumes = [
   { label: "300P", priceKRW: 360000 },
 ];
 
+// 초등 고학년 단어장 — 본 교재와 별도 판매하는 보조 상품
+const grammarPrepVocabVolumes = [
+  { label: "40P", priceKRW: 60000 },
+  { label: "60P", priceKRW: 80000 },
+  { label: "100P", priceKRW: 120000 },
+  { label: "200P", priceKRW: 190000 },
+];
+
 export default function QuoteGrammarPrepPage() {
   return (
     <div className="mx-auto max-w-[980px] px-5 py-14 lg:px-8 lg:py-20">
@@ -72,6 +80,36 @@ export default function QuoteGrammarPrepPage() {
               {grammarVolumes.map((v) => (
                 <tr key={v.label}>
                   <td className={cellCls}>{v.label} 문제집 + 해설집</td>
+                  <td className={cellCls}>{formatKRW(v.priceKRW)}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="mt-2.5 text-[12px] leading-relaxed text-charcoal-600/80">
+          정답과 함께 한글 상세 해설이 포함됩니다.
+        </p>
+      </section>
+
+      {/* 초등 고학년 단어장 — 본 교재와 별도 판매하는 보조 상품 */}
+      <section className="mt-12">
+        <h2 className="font-display text-[18px] font-semibold text-navy-950">초등 고학년 단어장</h2>
+        <p className="mt-1.5 max-w-[640px] text-[12.5px] leading-relaxed text-charcoal-600">
+          본 교재(문법·구문독해)와 별도로 구매하실 수 있는 어휘 전용 교재입니다. 중등 대비 필수 단어를 중심으로
+          구성됩니다.
+        </p>
+        <div className="mt-4 max-w-[560px]">
+          <table className="w-full border-collapse">
+            <thead>
+              <tr>
+                <th className={headCellCls}>구성</th>
+                <th className={headCellCls}>가격</th>
+              </tr>
+            </thead>
+            <tbody>
+              {grammarPrepVocabVolumes.map((v) => (
+                <tr key={v.label}>
+                  <td className={cellCls}>{v.label} 단어장 + 해설집</td>
                   <td className={cellCls}>{formatKRW(v.priceKRW)}</td>
                 </tr>
               ))}

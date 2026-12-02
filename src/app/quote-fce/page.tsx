@@ -30,6 +30,14 @@ const headCellCls =
 
 const fceVolumes = volumeOptions.filter((v) => v.pages === 100 || v.pages === 200);
 
+// FCE 단어장 — 본 교재와 별도 판매하는 보조 상품입니다.
+const fceVocabVolumes = [
+  { label: "40P", priceKRW: 60000 },
+  { label: "60P", priceKRW: 80000 },
+  { label: "100P", priceKRW: 120000 },
+  { label: "200P", priceKRW: 190000 },
+];
+
 export default function QuoteFcePage() {
   return (
     <div className="mx-auto max-w-[980px] px-5 py-14 lg:px-8 lg:py-20">
@@ -73,6 +81,36 @@ export default function QuoteFcePage() {
         </div>
         <p className="mt-2.5 text-[12px] leading-relaxed text-charcoal-600/80">
           정답과 함께 한글 상세 해설, Listening 음원(MP3), Writing 모범 답안 및 채점 기준이 포함됩니다.
+        </p>
+      </section>
+
+      {/* FCE 단어장 — 본 교재와 별도 판매하는 보조 상품 */}
+      <section className="mt-12">
+        <h2 className="font-display text-[18px] font-semibold text-navy-950">FCE 단어장</h2>
+        <p className="mt-1.5 max-w-[640px] text-[12.5px] leading-relaxed text-charcoal-600">
+          본 교재와 별도로 구매하실 수 있는 FCE(B2 First) 전용 어휘 교재입니다. Use of English에 자주
+          나오는 collocation·phrasal verb 문제로 구성됩니다.
+        </p>
+        <div className="mt-4 max-w-[560px]">
+          <table className="w-full border-collapse">
+            <thead>
+              <tr>
+                <th className={headCellCls}>구성</th>
+                <th className={headCellCls}>가격</th>
+              </tr>
+            </thead>
+            <tbody>
+              {fceVocabVolumes.map((v) => (
+                <tr key={v.label}>
+                  <td className={cellCls}>{v.label} 단어장 + 해설집</td>
+                  <td className={cellCls}>{formatKRW(v.priceKRW)}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="mt-2.5 text-[12px] leading-relaxed text-charcoal-600/80">
+          정답과 함께 한글 상세 해설이 포함됩니다.
         </p>
       </section>
 
