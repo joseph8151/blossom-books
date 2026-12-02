@@ -41,12 +41,13 @@ const gradeProducts = GRADE_IDS.map((id) => products.find((p) => p.id === id)!).
 
 // 단어 문제집(보조 상품) — 본 교재(Reading·Vocabulary·Grammar·Writing 통합)와
 // 별도로 구매 가능한 어휘 전용 교재입니다. 분량이 늘수록 쪽당 단가가
-// 내려가는 구조이며(40P 1,500원/쪽 → 100P 1,200원/쪽), 같은 100P 기준으로도
+// 내려가는 구조이며(40P 1,500원/쪽 → 200P 950원/쪽), 같은 100P 기준으로도
 // 본 교재보다 낮게 책정했습니다.
 const vocabVolumes = [
   { label: "40P", priceKRW: 60000 },
   { label: "60P", priceKRW: 80000 },
   { label: "100P", priceKRW: 120000 },
+  { label: "200P", priceKRW: 190000 },
 ];
 
 export default function QuoteLevelTestEnglishPage() {

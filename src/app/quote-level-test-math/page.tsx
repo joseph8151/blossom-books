@@ -35,11 +35,12 @@ const product = products.find((p) => p.id === "math-reasoning-level-test")!;
 
 // 연산 드릴북(보조 상품) — 본 교재(사고력 수학)와 별도로 구매 가능한
 // 기초 연산 반복 연습용 교재입니다. 영어 레벨테스트 단어 문제집과 동일한
-// 분량·가격 구조(40P/60P/100P)를 사용합니다.
+// 분량·가격 구조(40P/60P/100P/200P)를 사용합니다.
 const drillVolumes = [
   { label: "40P", priceKRW: 60000 },
   { label: "60P", priceKRW: 80000 },
   { label: "100P", priceKRW: 120000 },
+  { label: "200P", priceKRW: 190000 },
 ];
 
 export default function QuoteLevelTestMathPage() {

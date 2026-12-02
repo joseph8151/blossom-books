@@ -26,6 +26,18 @@ interface Category {
   desc: string;
 }
 
+const cellCls = "border border-ivory-300 px-4 py-3 text-[13.5px]";
+const headCellCls =
+  "border border-ivory-300 bg-ivory-200/70 px-4 py-3 text-left font-label text-[11px] uppercase tracking-[0.08em] text-navy-800/70";
+
+// 경시·영재 단어장 — 본 교재와 별도 판매하는 보조 상품
+const contestVocabVolumes = [
+  { label: "40P", priceKRW: 60000 },
+  { label: "60P", priceKRW: 80000 },
+  { label: "100P", priceKRW: 120000 },
+  { label: "200P", priceKRW: 190000 },
+];
+
 const CATEGORIES: Category[] = [
   {
     label: "Math Competition & Gifted Program",
@@ -115,6 +127,36 @@ export default function QuoteContestPage() {
         </div>
         <p className="mt-2.5 text-[12px] leading-relaxed text-charcoal-600/80">
           대회·시험·과목마다 문항만 다릅니다. 분량 단가는 같습니다. 시험별로 확인된 별도 특가는 없습니다.
+        </p>
+      </section>
+
+      {/* 경시·영재 단어장 — 본 교재와 별도 판매하는 보조 상품 */}
+      <section className="mt-12">
+        <h2 className="font-display text-[18px] font-semibold text-navy-950">경시·영재 단어장</h2>
+        <p className="mt-1.5 max-w-[640px] text-[12.5px] leading-relaxed text-charcoal-600">
+          본 교재와 별도로 구매하실 수 있는 어휘 교재입니다. TOEFL Junior/Primary·초등 문해력 등 응시 시험에
+          맞춰 제작됩니다.
+        </p>
+        <div className="mt-4 max-w-[560px]">
+          <table className="w-full border-collapse">
+            <thead>
+              <tr>
+                <th className={headCellCls}>구성</th>
+                <th className={headCellCls}>가격</th>
+              </tr>
+            </thead>
+            <tbody>
+              {contestVocabVolumes.map((v) => (
+                <tr key={v.label}>
+                  <td className={cellCls}>{v.label} 단어장 + 해설집</td>
+                  <td className={cellCls}>{formatKRW(v.priceKRW)}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="mt-2.5 text-[12px] leading-relaxed text-charcoal-600/80">
+          정답과 함께 한글 상세 해설이 포함됩니다.
         </p>
       </section>
 

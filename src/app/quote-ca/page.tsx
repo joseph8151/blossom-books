@@ -27,6 +27,14 @@ const p100 = volumeOptions.find((v) => v.pages === 100)!;
 const p200 = volumeOptions.find((v) => v.pages === 200)!;
 const SPECIAL_KRW = 390000;
 
+// 캐나다교과 영단어장 — 본 교재와 별도 판매하는 보조 상품입니다.
+const caVocabVolumes = [
+  { label: "40P", priceKRW: 60000 },
+  { label: "60P", priceKRW: 80000 },
+  { label: "100P", priceKRW: 120000 },
+  { label: "200P", priceKRW: 190000 },
+];
+
 export default function QuoteCaPage() {
   return (
     <div className="mx-auto max-w-[880px] px-5 py-14 lg:px-8 lg:py-20">
@@ -76,6 +84,36 @@ export default function QuoteCaPage() {
         </p>
         <p className="mt-1.5 text-[12px] leading-relaxed text-charcoal-600/80">
           유형 1개만 필요하거나 유형 2개를 믹스하고 싶으시면 카카오톡으로 문의해 주세요.
+        </p>
+      </section>
+
+      {/* 캐나다교과 영단어장 — 본 교재와 별도 판매하는 보조 상품 */}
+      <section className="mt-12">
+        <h2 className="font-display text-[18px] font-semibold text-navy-950">캐나다교과 영단어장</h2>
+        <p className="mt-1.5 max-w-[640px] text-[12.5px] leading-relaxed text-charcoal-600">
+          본 교재와 별도로 구매하실 수 있는 어휘 전용 교재입니다. 학년(Grade)에 맞춰 academic vocabulary
+          문제로 구성됩니다.
+        </p>
+        <div className="mt-4 max-w-[560px]">
+          <table className="w-full border-collapse">
+            <thead>
+              <tr>
+                <th className={headCellCls}>구성</th>
+                <th className={headCellCls}>가격</th>
+              </tr>
+            </thead>
+            <tbody>
+              {caVocabVolumes.map((v) => (
+                <tr key={v.label}>
+                  <td className={cellCls}>{v.label} 단어장 + 해설집</td>
+                  <td className={cellCls}>{formatKRW(v.priceKRW)}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="mt-2.5 text-[12px] leading-relaxed text-charcoal-600/80">
+          정답과 함께 한글 상세 해설이 포함됩니다.
         </p>
       </section>
 

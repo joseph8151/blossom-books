@@ -27,6 +27,14 @@ const headCellCls =
 
 const product = products.find((p) => p.id === "math-reasoning-level-test")!;
 
+// 사고력 수학 연산 드릴북 — 본교재와 별도 판매하는 보조 상품입니다.
+const mathReasoningDrillVolumes = [
+  { label: "40P", priceKRW: 60000 },
+  { label: "60P", priceKRW: 80000 },
+  { label: "100P", priceKRW: 120000 },
+  { label: "200P", priceKRW: 190000 },
+];
+
 export default function QuoteMathReasoningPage() {
   return (
     <div className="mx-auto max-w-[880px] px-5 py-14 lg:px-8 lg:py-20">
@@ -71,6 +79,36 @@ export default function QuoteMathReasoningPage() {
         <p className="mt-2.5 text-[12px] leading-relaxed text-charcoal-600/80">
           단순 계산이 아닌 규칙 찾기·도형/공간 감각·수 감각 중심 사고력 문제로 구성되며, 정답과 한글
           상세 해설이 포함됩니다.
+        </p>
+      </section>
+
+      {/* 2.5. 사고력 수학 연산 드릴북 — 본 교재와 별도 판매하는 보조 상품 */}
+      <section className="mt-12">
+        <h2 className="font-display text-[18px] font-semibold text-navy-950">사고력 수학 연산 드릴북</h2>
+        <p className="mt-1.5 max-w-[640px] text-[12.5px] leading-relaxed text-charcoal-600">
+          본 교재(사고력 수학)와 별도로 구매하실 수 있는 기초 연산 반복 연습용 드릴북입니다. 학년·단계에
+          맞춰 난이도를 조정할 수 있습니다.
+        </p>
+        <div className="mt-4 max-w-[560px]">
+          <table className="w-full border-collapse">
+            <thead>
+              <tr>
+                <th className={headCellCls}>구성</th>
+                <th className={headCellCls}>가격</th>
+              </tr>
+            </thead>
+            <tbody>
+              {mathReasoningDrillVolumes.map((v) => (
+                <tr key={v.label}>
+                  <td className={cellCls}>{v.label} 연산 드릴북 + 해설집</td>
+                  <td className={cellCls}>{formatKRW(v.priceKRW)}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="mt-2.5 text-[12px] leading-relaxed text-charcoal-600/80">
+          정답과 함께 한글 상세 해설이 포함됩니다.
         </p>
       </section>
 

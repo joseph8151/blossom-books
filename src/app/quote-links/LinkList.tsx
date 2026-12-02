@@ -6,72 +6,72 @@ import { Copy, Check, ArrowUpRight } from "lucide-react";
 const links = [
   {
     title: "SR 테스트 리딩 종합 문제집 (주력 상품)",
-    who: "SR 1.0–12.0 레벨 전 구간 · 리딩 100P/200P/300P · 단어 문제집 40P/60P/100P 문의 고객",
+    who: "SR 1.0–12.0 레벨 전 구간 · 리딩 100P/200P/300P · 단어 문제집 40P/60P/100P/200P 문의 고객",
     url: "https://blossombooks.org/quote-sr/",
   },
   {
     title: "문해원 국어학원",
-    who: "국어 문해력 레벨테스트 전용 · 60P/100P/200P/300P 문의",
+    who: "국어 문해력 레벨테스트 전용 · 60P/100P/200P/300P · 맞춤법·받아쓰기 드릴(40P/60P/100P/200P)도 별도 판매",
     url: "https://blossombooks.org/quote-munhaewon/",
   },
   {
     title: "사고력 수학학원",
-    who: "사고력 수학 레벨테스트 전용 · 60P/100P/200P/300P 문의",
+    who: "사고력 수학 레벨테스트 전용 · 60P/100P/200P/300P · 연산 드릴북(40P/60P/100P/200P)도 별도 판매",
     url: "https://blossombooks.org/quote-math-reasoning/",
   },
   {
     title: "누테 수학(중등) 학원",
-    who: "중등 수학 심화(닮음·원주각·복합도형·연립방정식) 전용 · 100P/200P/300P 문의",
+    who: "중등 수학 심화(닮음·원주각·복합도형·연립방정식) 전용 · 100P/200P/300P · 개념 드릴북(40P/60P/100P/200P)도 별도 판매",
     url: "https://blossombooks.org/quote-nute/",
   },
   {
     title: "TOEIC Bridge",
-    who: "TOEIC Bridge(Listening·Reading) 전용 · 60P/100P/200P 문의",
+    who: "TOEIC Bridge(Listening·Reading) 전용 · 60P/100P/200P · 단어장(40P/60P/100P/200P)도 별도 판매",
     url: "https://blossombooks.org/quote-toeic-bridge/",
   },
   {
     title: "WIDA ACCESS",
-    who: "WIDA ACCESS(Listening·Reading·Writing·Speaking) 전용 · 100P/200P/300P 문의",
+    who: "WIDA ACCESS(Listening·Reading·Writing·Speaking) 전용 · 100P/200P/300P · 단어장(40P/60P/100P/200P)도 별도 판매",
     url: "https://blossombooks.org/quote-wida/",
   },
   {
     title: "SCAT (단일 시험 전용)",
-    who: "SCAT Elementary/Intermediate/Advanced 전용 · 40P/100P/200P 문의",
+    who: "SCAT Elementary/Intermediate/Advanced 전용 · 40P/100P/200P · 단어장(40P/60P/100P/200P)도 별도 판매",
     url: "https://blossombooks.org/quote-scat-exam/",
   },
   {
     title: "킨더(유치원) 5세·6세 레벨테스트",
-    who: "킨더 5세(Beginner)·6세(Advanced) 레벨테스트 전용 · 60P/100P/200P 문의",
+    who: "킨더 5세(Beginner)·6세(Advanced) 레벨테스트 전용 · 60P/100P/200P · 단어 카드북(40P/60P/100P/200P)도 별도 판매",
     url: "https://blossombooks.org/quote-kinder/",
   },
   {
     title: "FCE (Cambridge English: First)",
-    who: "FCE(B2 First) 전용 · Use of English·Reading·Listening·Writing · 100P/200P 문의",
+    who: "FCE(B2 First) 전용 · Use of English·Reading·Listening·Writing · 100P/200P · 단어장(40P/60P/100P/200P)도 별도 판매",
     url: "https://blossombooks.org/quote-fce/",
   },
   {
     title: "초등 고학년 문법 완성 (중등 준비)",
-    who: "초등 5~6학년 중등 대비 문법 전용 · 40P/60P/100P/200P/300P 문의",
+    who: "초등 5~6학년 중등 대비 문법 전용 · 40P/60P/100P/200P/300P · 단어장(40P/60P/100P/200P)도 별도 판매",
     url: "https://blossombooks.org/quote-grammar-prep/",
   },
   {
     title: "학원·학교 레벨테스트",
-    who: "영어 · 국어 · 수학 레벨테스트/반 배정 문의 고객 · 과목별 학원 맞춤 단어장/드릴북도 별도 판매",
+    who: "영어 · 국어 · 수학 레벨테스트/반 배정 문의 고객 · 과목별 학원 맞춤 단어장/드릴북도 별도 판매(40P/60P/100P/200P)",
     url: "https://blossombooks.org/quote/",
   },
   {
     title: "영어 레벨테스트 (과목 분리)",
-    who: "영어 레벨테스트(G1–G6) 전용 · 가격표 + 학년별 샘플 + 학원별 맞춤 레테 대비 단어장(40P/60P/100P)",
+    who: "영어 레벨테스트(G1–G6) 전용 · 가격표 + 학년별 샘플 + 학원별 맞춤 레테 대비 단어장(40P/60P/100P/200P)",
     url: "https://blossombooks.org/quote-level-test-english/",
   },
   {
     title: "국어 레벨테스트 (과목 분리)",
-    who: "국어 문해력 레벨테스트 전용 · 가격표 + 샘플 + 학원별 맞춤 맞춤법·받아쓰기 드릴(40P/60P/100P)",
+    who: "국어 문해력 레벨테스트 전용 · 가격표 + 샘플 + 학원별 맞춤 맞춤법·받아쓰기 드릴(40P/60P/100P/200P)",
     url: "https://blossombooks.org/quote-level-test-korean/",
   },
   {
     title: "수학 레벨테스트 (과목 분리)",
-    who: "사고력 수학 레벨테스트(6~7세) 전용 · 가격표 + 샘플 + 학원별 맞춤 연산 드릴북(40P/60P/100P)",
+    who: "사고력 수학 레벨테스트(6~7세) 전용 · 가격표 + 샘플 + 학원별 맞춤 연산 드릴북(40P/60P/100P/200P)",
     url: "https://blossombooks.org/quote-level-test-math/",
   },
   {
@@ -81,32 +81,32 @@ const links = [
   },
   {
     title: "시험 대비 (공인시험·사내영어)",
-    who: "OET · MET · CELBAN · PTE · 부산외대 FLAT · SPA · SAT · ESPT 등 문의 고객",
+    who: "OET · MET · CELBAN · PTE · 부산외대 FLAT · SPA · SAT · ESPT 등 문의 고객 · 단어장(40P/60P/100P/200P)도 별도 판매",
     url: "https://blossombooks.org/quote-exam/",
   },
   {
     title: "미국교과·AP",
-    who: "G1–G12 영어·수학, Geometry·Algebra·Precalculus·Calculus·AP 문의 고객 · 영단어장도 별도 판매",
+    who: "G1–G12 영어·수학, Geometry·Algebra·Precalculus·Calculus·AP 문의 고객 · 영단어장(40P/60P/100P/200P)도 별도 판매",
     url: "https://blossombooks.org/quote-us/",
   },
   {
     title: "영국 교과·입학시험",
-    who: "Year 1–11 · GCSE · A-level · 11+ · ISEB · UKiset 문의 고객",
+    who: "Year 1–11 · GCSE · A-level · 11+ · ISEB · UKiset 문의 고객 · 영단어장(40P/60P/100P/200P)도 별도 판매",
     url: "https://blossombooks.org/quote-uk/",
   },
   {
     title: "캐나다 교과",
-    who: "Grade 1–12 English·Math, 주(province)별 상급 수학 스트림 문의 고객",
+    who: "Grade 1–12 English·Math, 주(province)별 상급 수학 스트림 문의 고객 · 영단어장(40P/60P/100P/200P)도 별도 판매",
     url: "https://blossombooks.org/quote-ca/",
   },
   {
     title: "호주 교과",
-    who: "Foundation–Year 12 English·Maths, Methods/Specialist 문의 고객",
+    who: "Foundation–Year 12 English·Maths, Methods/Specialist 문의 고객 · 영단어장(40P/60P/100P/200P)도 별도 판매",
     url: "https://blossombooks.org/quote-au/",
   },
   {
     title: "국제학교 입학시험",
-    who: "MAP Growth · CAT4 · ISEE · Oxford Online Placement Test 문의 고객 · MAP Reading 단어장도 별도 판매",
+    who: "MAP Growth · CAT4 · ISEE · Oxford Online Placement Test 문의 고객 · MAP Reading 단어장(40P/60P/100P/200P)도 별도 판매",
     url: "https://blossombooks.org/quote-international-school/",
   },
   {
@@ -116,7 +116,7 @@ const links = [
   },
   {
     title: "경시·영재·시험 대비 (수학·영어·국어·과학)",
-    who: "성대 경시·교육청 수학경시·KMO·수학영재원, TOEFL Junior/Primary·리딩 레벨테스트, 초등 문해력·국어, 과학영재원·과학경시 대비 문의 고객",
+    who: "성대 경시·교육청 수학경시·KMO·수학영재원, TOEFL Junior/Primary·리딩 레벨테스트, 초등 문해력·국어, 과학영재원·과학경시 대비 문의 고객 · 단어장(40P/60P/100P/200P)도 별도 판매",
     url: "https://blossombooks.org/quote-contest/",
   },
   {

@@ -7,6 +7,7 @@ import { ArrowRight, FileSearch, ChevronDown } from "lucide-react";
 import { trackEvent } from "@/lib/analytics";
 import { products } from "@/data/products";
 import { allSchools } from "@/app/admission-full-package/schools";
+import { siteConfig } from "@/data/site";
 
 // 실제 카탈로그 데이터에서 계산한 수치만 씁니다(BrandNumbers.tsx와 동일 원칙) — 과장 없음.
 const titleCount = products.length;
@@ -55,6 +56,14 @@ export default function HeroSection() {
       <div className="mx-auto grid max-w-7xl items-center gap-16 px-5 pb-16 pt-14 lg:grid-cols-[1.08fr_0.92fr] lg:px-8 lg:pb-24 lg:pt-20">
         {/* 좌측 텍스트 */}
         <div>
+          <a
+            href={siteConfig.kakaoChannelUrl}
+            target="_blank"
+            rel="noreferrer"
+            className="mb-3 inline-flex items-center gap-2 border border-brass-500/40 bg-brass-500/[0.06] px-3.5 py-1.5 font-label text-[10.5px] uppercase tracking-[0.14em] text-brass-600 transition-colors hover:bg-brass-500/[0.12]"
+          >
+            NEW · 문제집에 이어 단어장·드릴북 출시
+          </a>
           <span className="inline-flex items-center gap-2 border border-navy-800/20 px-3.5 py-1.5 font-label text-[10.5px] uppercase tracking-[0.16em] text-navy-800">
             International Assessment &amp; Academic Prep
           </span>

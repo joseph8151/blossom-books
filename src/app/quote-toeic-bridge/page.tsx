@@ -28,6 +28,14 @@ const headCellCls =
 const product = products.find((p) => p.id === "toeic-bridge-workbook")!;
 const toeicVolumes = volumeOptions.filter((v) => v.pages !== 300);
 
+// TOEIC Bridge 단어장 — 본교재와 별도 판매하는 보조 상품입니다.
+const toeicBridgeVocabVolumes = [
+  { label: "40P", priceKRW: 60000 },
+  { label: "60P", priceKRW: 80000 },
+  { label: "100P", priceKRW: 120000 },
+  { label: "200P", priceKRW: 190000 },
+];
+
 export default function QuoteToeicBridgePage() {
   return (
     <div className="mx-auto max-w-[980px] px-5 py-14 lg:px-8 lg:py-20">
@@ -69,6 +77,36 @@ export default function QuoteToeicBridgePage() {
         </div>
         <p className="mt-2.5 text-[12px] leading-relaxed text-charcoal-600/80">
           정답과 함께 모의고사 리스닝 음원(MP3), 한글 상세 해설이 포함됩니다.
+        </p>
+      </section>
+
+      {/* 2.5. TOEIC Bridge 단어장 — 본 교재와 별도 판매하는 보조 상품 */}
+      <section className="mt-12">
+        <h2 className="font-display text-[18px] font-semibold text-navy-950">TOEIC Bridge 단어장</h2>
+        <p className="mt-1.5 max-w-[640px] text-[12.5px] leading-relaxed text-charcoal-600">
+          본 교재(Listening·Reading)와 별도로 구매하실 수 있는 TOEIC Bridge 전용 어휘 교재입니다. 빈출
+          어휘와 동의어 문제로 구성됩니다.
+        </p>
+        <div className="mt-4 max-w-[560px]">
+          <table className="w-full border-collapse">
+            <thead>
+              <tr>
+                <th className={headCellCls}>구성</th>
+                <th className={headCellCls}>가격</th>
+              </tr>
+            </thead>
+            <tbody>
+              {toeicBridgeVocabVolumes.map((v) => (
+                <tr key={v.label}>
+                  <td className={cellCls}>{v.label} 단어장 + 해설집</td>
+                  <td className={cellCls}>{formatKRW(v.priceKRW)}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="mt-2.5 text-[12px] leading-relaxed text-charcoal-600/80">
+          정답과 함께 한글 상세 해설이 포함됩니다.
         </p>
       </section>
 
