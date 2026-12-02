@@ -32,8 +32,6 @@ const kinderVolumes = volumeOptions.filter((v) => v.pages !== 300);
 
 // 킨더 단어 카드북 — 본 교재와 별도 판매하는 보조 상품입니다.
 const kinderVocabVolumes = [
-  { label: "40P", priceKRW: 60000 },
-  { label: "60P", priceKRW: 80000 },
   { label: "100P", priceKRW: 120000 },
   { label: "200P", priceKRW: 190000 },
 ];

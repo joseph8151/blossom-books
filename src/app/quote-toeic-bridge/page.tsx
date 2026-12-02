@@ -30,8 +30,6 @@ const toeicVolumes = volumeOptions.filter((v) => v.pages !== 300);
 
 // TOEIC Bridge 단어장 — 본교재와 별도 판매하는 보조 상품입니다.
 const toeicBridgeVocabVolumes = [
-  { label: "40P", priceKRW: 60000 },
-  { label: "60P", priceKRW: 80000 },
   { label: "100P", priceKRW: 120000 },
   { label: "200P", priceKRW: 190000 },
 ];

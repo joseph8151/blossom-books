@@ -33,10 +33,8 @@ const product = products.find((p) => p.id === "korean-literacy-level-test")!;
 
 // 맞춤법·받아쓰기 드릴(보조 상품) — 본 교재(국어 문해력)와 별도로 구매
 // 가능한 맞춤법·띄어쓰기 반복 연습용 교재입니다. 영어 레벨테스트 단어
-// 문제집과 동일한 분량·가격 구조(40P/60P/100P/200P)를 사용합니다.
+// 문제집과 동일한 분량·가격 구조(100P/200P)를 사용합니다.
 const drillVolumes = [
-  { label: "40P", priceKRW: 60000 },
-  { label: "60P", priceKRW: 80000 },
   { label: "100P", priceKRW: 120000 },
   { label: "200P", priceKRW: 190000 },
 ];

@@ -29,8 +29,6 @@ const SPECIAL_KRW = 390000;
 
 // 호주교과 영단어장 — 본 교재와 별도 판매하는 보조 상품입니다.
 const auVocabVolumes = [
-  { label: "40P", priceKRW: 60000 },
-  { label: "60P", priceKRW: 80000 },
   { label: "100P", priceKRW: 120000 },
   { label: "200P", priceKRW: 190000 },
 ];
