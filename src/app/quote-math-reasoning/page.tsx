@@ -29,8 +29,6 @@ const product = products.find((p) => p.id === "math-reasoning-level-test")!;
 
 // 사고력 수학 연산 드릴북 — 본교재와 별도 판매하는 보조 상품입니다.
 const mathReasoningDrillVolumes = [
-  { label: "40P", priceKRW: 60000 },
-  { label: "60P", priceKRW: 80000 },
   { label: "100P", priceKRW: 120000 },
   { label: "200P", priceKRW: 190000 },
 ];

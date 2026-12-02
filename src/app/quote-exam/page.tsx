@@ -43,8 +43,6 @@ const p200 = volumeOptions.find((v) => v.pages === 200)!;
 
 // 공인시험 단어장 — 본 교재와 별도 판매하는 보조 상품
 const examVocabVolumes = [
-  { label: "40P", priceKRW: 60000 },
-  { label: "60P", priceKRW: 80000 },
   { label: "100P", priceKRW: 120000 },
   { label: "200P", priceKRW: 190000 },
 ];

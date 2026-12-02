@@ -30,10 +30,8 @@ const volumes = [p100, p200, p300];
 
 // 미국교과·AP 영단어장(보조 상품) — 본 교재와 별도로 구매 가능한 어휘
 // 전용 교재입니다. 다른 quote 페이지의 단어장/드릴북과 동일한 분량·가격
-// 구조(40P/60P/100P/200P)를 사용합니다.
+// 구조(100P/200P)를 사용합니다.
 const vocabVolumes = [
-  { label: "40P", priceKRW: 60000 },
-  { label: "60P", priceKRW: 80000 },
   { label: "100P", priceKRW: 120000 },
   { label: "200P", priceKRW: 190000 },
 ];
@@ -188,7 +186,7 @@ export default function QuoteUsPage() {
           본 교재와 별도로 구매하실 수 있는 어휘 전용 교재입니다. 문맥 어휘·동의어·접두사/접미사·academic
           vocabulary 문제로 구성되며, 학년·과목에 맞춰 맞춤 제작도 가능합니다.
         </p>
-        <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-5 grid gap-4 sm:grid-cols-2">
           {vocabVolumes.map((v) => (
             <div key={v.label} className="flex flex-col border border-navy-800/12 bg-ivory-100 p-5 shadow-card">
               <p className="font-display text-[24px] font-semibold leading-none text-navy-950">{v.label}</p>

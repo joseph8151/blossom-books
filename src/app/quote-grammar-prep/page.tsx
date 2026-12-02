@@ -39,8 +39,6 @@ const grammarVolumes = [
 
 // 초등 고학년 단어장 — 본 교재와 별도 판매하는 보조 상품
 const grammarPrepVocabVolumes = [
-  { label: "40P", priceKRW: 60000 },
-  { label: "60P", priceKRW: 80000 },
   { label: "100P", priceKRW: 120000 },
   { label: "200P", priceKRW: 190000 },
 ];

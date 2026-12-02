@@ -34,7 +34,7 @@ const subjects = [
     subtitle: "English Level Test",
     areas: ["Reading", "Vocabulary", "Grammar", "Writing", "Comprehension"],
     desc: "학생의 학년과 시험 유형에 맞춰 영어 레벨테스트 대비 문제를 구성합니다.",
-    note: "학원별 맞춤 레테 대비 단어장도 별도 판매합니다(40P/60P/100P/200P).",
+    note: "학원별 맞춤 레테 대비 단어장도 별도 판매합니다(100P/200P).",
     cta: "영어 레벨테스트 상담",
   },
   {
@@ -42,7 +42,7 @@ const subjects = [
     subtitle: "Korean Level Test",
     areas: ["독해", "어휘", "문해력", "추론", "서술형"],
     desc: "학년과 시험 목적에 따라 국어 문해력 중심으로 구성합니다.",
-    note: "학원별 맞춤 맞춤법·받아쓰기 드릴(7세 후반~초5·6)도 별도 판매합니다(40P/60P/100P/200P).",
+    note: "학원별 맞춤 맞춤법·받아쓰기 드릴(7세 후반~초5·6)도 별도 판매합니다(100P/200P).",
     cta: "국어 레벨테스트 상담",
     productId: "korean-literacy-level-test",
   },
@@ -51,18 +51,16 @@ const subjects = [
     subtitle: "Math Level Test",
     areas: ["연산", "문제 해결", "사고력", "응용", "학년별 수학"],
     desc: "학원 및 학교 시험 수준에 맞춰 사고력과 학년별 수학을 구성합니다.",
-    note: "학원별 맞춤 연산 드릴북(7세~중1)도 별도 판매합니다(40P/60P/100P/200P).",
+    note: "학원별 맞춤 연산 드릴북(7세~중1)도 별도 판매합니다(100P/200P).",
     cta: "수학 레벨테스트 상담",
     productId: "math-reasoning-level-test",
   },
 ];
 
 // 과목별 단어장·드릴북(보조 상품) — 영어/국어/수학 모두 동일한 분량·가격
-// 구조(40P/60P/100P/200P)를 사용합니다. 다른 quote 페이지의 단어장/드릴북과
+// 구조(100P/200P)를 사용합니다. 다른 quote 페이지의 단어장/드릴북과
 // 동일한 가격표입니다.
 const addonVolumes = [
-  { label: "40P", priceKRW: 60000 },
-  { label: "60P", priceKRW: 80000 },
   { label: "100P", priceKRW: 120000 },
   { label: "200P", priceKRW: 190000 },
 ];

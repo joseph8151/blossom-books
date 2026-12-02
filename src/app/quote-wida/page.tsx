@@ -31,8 +31,6 @@ const widaVolumes = volumeOptions.filter((v) => v.pages === 100 || v.pages === 2
 
 // WIDA ACCESS 단어장 — 본교재와 별도 판매하는 보조 상품입니다.
 const widaVocabVolumes = [
-  { label: "40P", priceKRW: 60000 },
-  { label: "60P", priceKRW: 80000 },
   { label: "100P", priceKRW: 120000 },
   { label: "200P", priceKRW: 190000 },
 ];

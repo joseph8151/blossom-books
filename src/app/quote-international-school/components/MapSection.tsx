@@ -33,10 +33,8 @@ const TWO_STEP = [
 
 // MAP Reading 대비 단어장(보조 상품) — 본 교재와 별도로 구매 가능한
 // 어휘 전용 교재입니다. 다른 quote 페이지의 단어장/드릴북과 동일한
-// 분량·가격 구조(40P/60P/100P/200P)를 사용합니다.
+// 분량·가격 구조(100P/200P)를 사용합니다.
 const vocabVolumes = [
-  { label: "40P", priceKRW: 60000 },
-  { label: "60P", priceKRW: 80000 },
   { label: "100P", priceKRW: 120000 },
   { label: "200P", priceKRW: 190000 },
 ];
