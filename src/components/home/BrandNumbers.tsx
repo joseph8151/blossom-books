@@ -15,7 +15,7 @@ const stats = [
 
 export default function BrandNumbers() {
   return (
-    <section className="border-b border-navy-800/12 bg-navy-950 py-14 text-ivory-100 lg:py-16">
+    <section className="grain border-b border-navy-800/12 bg-navy-950 py-14 text-ivory-100 lg:py-16">
       <div className="mx-auto max-w-7xl px-5 lg:px-8">
         <div className="grid gap-px overflow-hidden border border-ivory-100/10 bg-ivory-100/10 sm:grid-cols-2 lg:grid-cols-4">
           {stats.map((s) => (

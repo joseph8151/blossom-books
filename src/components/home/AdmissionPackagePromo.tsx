@@ -29,7 +29,7 @@ export default function AdmissionPackagePromo() {
             </p>
             <Link
               href="/admission-full-package"
-              className="group mt-8 inline-flex items-center gap-2 bg-navy-950 px-7 py-3.5 text-[14.5px] font-medium text-ivory-100 shadow-soft transition-all hover:-translate-y-0.5 hover:bg-navy-900"
+              className="btn-noble group mt-8 inline-flex items-center gap-2 bg-navy-950 px-7 py-3.5 text-[14.5px] font-medium text-ivory-100 shadow-soft transition-all hover:-translate-y-0.5 hover:bg-navy-900"
             >
               학교별 패키지 알아보기
               <ArrowRight size={16} className="transition-transform group-hover:translate-x-0.5" />

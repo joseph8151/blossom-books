@@ -57,7 +57,7 @@ export default function SmartPricing() {
           href={siteConfig.kakaoChannelUrl}
           target="_blank"
           rel="noreferrer"
-          className="inline-flex items-center gap-2 bg-navy-900 px-6 py-3 text-[13.5px] font-medium text-ivory-100 transition-all hover:-translate-y-0.5 hover:bg-navy-800"
+          className="btn-noble inline-flex items-center gap-2 bg-navy-900 px-6 py-3 text-[13.5px] font-medium text-ivory-100 transition-all hover:-translate-y-0.5 hover:bg-navy-800"
         >
           <MessageCircle size={15} /> 구성·가격 문의
         </a>
