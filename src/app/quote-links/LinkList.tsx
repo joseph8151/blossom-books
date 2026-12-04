@@ -116,7 +116,7 @@ const links = [
   },
   {
     title: "경시·영재·시험 대비 (수학·영어·국어·과학)",
-    who: "성대 경시·교육청 수학경시·KMO·수학영재원, TOEFL Junior/Primary·리딩 레벨테스트, 초등 문해력·국어, 과학영재원·과학경시 대비 문의 고객 · 단어장(100P/200P)도 별도 판매",
+    who: "성대 경시·교육청 수학경시·KMO·수학영재원, TOEFL Junior/Primary·리딩 레벨테스트, 초등 문해력·국어, 미국 과학 경시대회(National Science Bee·USABO·USNCO·F=ma·USESO)·과학영재원 대비 문의 고객 · 단어장(100P/200P)도 별도 판매",
     url: "https://blossombooks.org/quote-contest/",
   },
   {
