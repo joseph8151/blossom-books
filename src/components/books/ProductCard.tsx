@@ -162,7 +162,7 @@ export default function ProductCard({
                 trackEvent("click_order", { product_id: product.id, location: "product_card" });
                 setOrderOpen(true);
               }}
-              className="flex-1 inline-flex items-center justify-center gap-1.5 bg-navy-900 px-3.5 py-2 text-[12.5px] font-medium text-ivory-100 shadow-soft transition-all hover:-translate-y-0.5 hover:bg-navy-800"
+              className="btn-noble flex-1 inline-flex items-center justify-center gap-1.5 bg-navy-900 px-3.5 py-2 text-[12.5px] font-medium text-ivory-100 shadow-soft transition-all hover:-translate-y-0.5 hover:bg-navy-800"
             >
               <MessageCircle size={13} />
               이 교재 주문하기

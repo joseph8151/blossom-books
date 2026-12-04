@@ -4,7 +4,7 @@
 
 :root {
   /* Brand palette — deliberately restrained: navy + ivory carry the page, burgundy/brass are used sparingly */
-  --color-navy-950: #0d1626;
+  --color-navy-950: #0a0f1e;
   --color-navy-900: #131f38;
   --color-navy-800: #1c2c4c;
   --color-navy-700: #2a3e63;
@@ -29,6 +29,9 @@
   --font-display: "Fraunces", "Nanum Myeongjo", serif;
   --font-body: "Pretendard Variable", "Pretendard", "Noto Sans KR", sans-serif;
   --font-label: "Space Grotesk", "IBM Plex Mono", "Pretendard Variable", monospace;
+
+  /* Foil gradient — used sparingly for emphasis text, seals and premium CTAs */
+  --gradient-brass: linear-gradient(120deg, #e3c889 0%, #ad8a4e 45%, #8a6b38 100%);
 }
 
 @theme inline {
@@ -61,8 +64,9 @@
   /* Soft, low-opacity navy elevation — gives surfaces depth without feeling heavy */
   --shadow-soft: 0 2px 6px -2px rgba(13, 22, 38, 0.08), 0 14px 34px -18px rgba(13, 22, 38, 0.16);
   --shadow-card: 0 1px 2px rgba(13, 22, 38, 0.05), 0 18px 44px -26px rgba(13, 22, 38, 0.3);
-  --shadow-lift: 0 22px 50px -22px rgba(13, 22, 38, 0.4);
+  --shadow-lift: 0 26px 60px -24px rgba(10, 15, 30, 0.45);
   --shadow-gold: 0 12px 30px -14px rgba(173, 138, 78, 0.5);
+  --shadow-noble: 0 0 0 1px rgba(173, 138, 78, 0.18), 0 34px 70px -28px rgba(10, 15, 30, 0.55);
 }
 
 * {
@@ -147,6 +151,57 @@ body {
 }
 .eyebrow--light::before {
   background: var(--color-brass-400);
+}
+
+/* Crest variant — a matching tick on both sides, for centered editorial headers */
+.eyebrow--crest::after {
+  content: "";
+  width: 26px;
+  height: 1px;
+  background: var(--color-brass-500);
+  opacity: 0.9;
+}
+.eyebrow--crest.eyebrow--light::after {
+  background: var(--color-brass-400);
+}
+
+/* Foil gradient text — reserved for single emphasis words/numerals, never full headlines */
+.foil-text {
+  background: var(--gradient-brass);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+/* Faint film-grain texture for dark, high-elevation surfaces (footer, premium promo panels) */
+.grain {
+  position: relative;
+  isolation: isolate;
+}
+.grain::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  opacity: 0.05;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+.grain > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* Noble button micro-interaction — a measured press + widening label, used on primary CTAs */
+.btn-noble {
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease, letter-spacing 0.25s ease, background-color 0.25s ease;
+}
+.btn-noble:hover {
+  letter-spacing: 0.012em;
+}
+.btn-noble:active {
+  transform: scale(0.975);
 }
 
 /* Signature motif: faint ruled "notebook" texture used sparingly on paper-colored sections */

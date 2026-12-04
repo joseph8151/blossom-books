@@ -52,7 +52,7 @@ const linkGroups = [
 
 export default function Footer() {
   return (
-    <footer className="relative border-t border-navy-800/15 bg-navy-950 text-ivory-200">
+    <footer className="grain relative border-t border-navy-800/15 bg-navy-950 text-ivory-200">
       {/* 상단 브래스 액센트 라인 */}
       <div className="h-[3px] w-full bg-gradient-to-r from-brass-500/0 via-brass-500 to-brass-500/0" />
       <div className="mx-auto max-w-7xl px-5 py-16 lg:px-8">

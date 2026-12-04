@@ -11,7 +11,7 @@ const mailtoHref = `mailto:${siteConfig.email}?subject=${encodeURIComponent(
 
 export default function MissingBookCTA() {
   return (
-    <section className="relative overflow-hidden border border-navy-800/15 bg-navy-950 p-8 text-ivory-100 shadow-card lg:p-11">
+    <section className="grain relative overflow-hidden border border-navy-800/15 bg-navy-950 p-8 text-ivory-100 shadow-noble lg:p-11">
       <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_85%_15%,rgba(173,138,78,0.22),transparent_55%)]" />
       <div className="relative grid gap-7 lg:grid-cols-[1fr_auto] lg:items-center">
         <div>
