@@ -290,13 +290,19 @@ export default function BooksPage() {
       {!isBrowsing && filtered.length === 0 && (
         <div className="mt-16 border border-dashed border-navy-800/20 py-16 text-center">
           <p className="text-[14px] text-charcoal-600">조건에 맞는 교재를 찾지 못했습니다.</p>
-          <p className="mt-2 text-[13px] text-charcoal-600">
-            원하시는 교재가 없다면{" "}
-            <a href="/custom-order" className="font-medium text-navy-900 underline decoration-brass-500 decoration-2 underline-offset-4">
-              주문 제작
-            </a>
-            을 상담해보세요.
+          <p className="mx-auto mt-2 max-w-md text-[13px] leading-relaxed text-charcoal-600">
+            목록에 없어도 걱정하지 마세요. 어떤 과목·시험·교재든 제작 가능하며, 대부분의 시험·교과 정보를
+            이미 보유하고 있습니다. 카카오톡으로 편하게 문의해 주세요.
           </p>
+          <a
+            href={siteConfig.kakaoChannelUrl}
+            target="_blank"
+            rel="noreferrer"
+            className="mt-5 inline-flex items-center gap-2 bg-navy-900 px-6 py-3 text-[13.5px] font-medium text-ivory-100 transition-colors hover:bg-navy-800"
+          >
+            <MessageCircle size={15} />
+            카카오톡으로 문의하기
+          </a>
         </div>
       )}
 
