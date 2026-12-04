@@ -67,7 +67,7 @@ export default function TrustSignals() {
         </div>
 
         {/* 품질 약속 배너 */}
-        <div className="relative mt-8 overflow-hidden border border-navy-800/15 bg-navy-950 p-9 text-ivory-100 shadow-card lg:p-12">
+        <div className="relative mt-8 overflow-hidden border border-navy-800/15 bg-navy-950 p-9 text-ivory-100 shadow-card lg:p-12 grain">
           <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_88%_20%,rgba(173,138,78,0.22),transparent_55%)]" />
           <div className="relative grid gap-6 lg:grid-cols-[1fr_auto] lg:items-center">
             <div>

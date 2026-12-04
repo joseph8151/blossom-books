@@ -49,7 +49,7 @@ export default function MobileBottomBar() {
         <Link
           href={labels.sampleHref}
           onClick={() => trackEvent("click_sample", { location: "desktop_floating_bar" })}
-          className="inline-flex items-center gap-2.5 bg-navy-900 px-5 py-3.5 text-[14px] font-semibold text-ivory-100 shadow-lift transition-all hover:-translate-y-0.5 hover:bg-navy-800"
+          className="inline-flex items-center gap-2.5 bg-navy-900 px-5 py-3.5 text-[14px] font-semibold text-ivory-100 shadow-lift transition-all hover:-translate-y-0.5 hover:bg-navy-800 btn-noble"
         >
           <FileSearch size={17} strokeWidth={2} />
           {labels.sample}

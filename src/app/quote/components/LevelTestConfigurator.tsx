@@ -24,7 +24,7 @@ const stageCopy: Record<Volume, { standard: string; advanced: string }> = {
 
 const chipCls =
   "flex-1 border border-ivory-300 bg-white px-3 py-2.5 text-center text-[13px] font-medium text-navy-900 transition-colors hover:border-navy-900";
-const chipActiveCls = "flex-1 border border-navy-900 bg-navy-900 px-3 py-2.5 text-center text-[13px] font-medium text-ivory-100";
+const chipActiveCls = "flex-1 border border-navy-900 bg-navy-900 px-3 py-2.5 text-center text-[13px] font-medium text-ivory-100 btn-noble";
 
 export default function LevelTestConfigurator() {
   const [volume, setVolume] = useState<Volume>(100);

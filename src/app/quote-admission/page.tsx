@@ -51,7 +51,7 @@ export default function QuoteAdmissionPage() {
             <div
               key={t.id}
               className={`relative flex flex-col border p-7 sm:p-8 ${
-                t.mostPopular ? "border-2 border-navy-950 bg-navy-950 text-ivory-100" : "border-navy-800/12 bg-ivory-100"
+                t.mostPopular ? "border-2 border-navy-950 bg-navy-950 text-ivory-100 grain" : "border-navy-800/12 bg-ivory-100"
               }`}
             >
               {t.mostPopular && (
@@ -104,7 +104,7 @@ export default function QuoteAdmissionPage() {
                 className={`mt-3 inline-flex min-h-[48px] items-center justify-center gap-2 px-6 text-[13.5px] font-medium transition-colors ${
                   t.mostPopular
                     ? "bg-[#7c8a6e] text-white hover:bg-[#6c7a5f]"
-                    : "bg-navy-950 text-ivory-100 hover:bg-navy-900"
+                    : "bg-navy-950 text-ivory-100 hover:bg-navy-900 btn-noble"
                 }`}
               >
                 <MessageCircle size={15} />
@@ -126,7 +126,7 @@ export default function QuoteAdmissionPage() {
           href={siteConfig.kakaoChannelUrl}
           target="_blank"
           rel="noreferrer"
-          className="inline-flex items-center gap-2 rounded-full bg-navy-900 px-7 py-3.5 text-[14px] font-medium text-ivory-100 transition-colors hover:bg-navy-800"
+          className="inline-flex items-center gap-2 rounded-full bg-navy-900 px-7 py-3.5 text-[14px] font-medium text-ivory-100 transition-colors hover:bg-navy-800 btn-noble"
         >
           <MessageCircle size={16} />
           카카오톡으로 Admission Full Package 문의하기
