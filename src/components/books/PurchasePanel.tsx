@@ -135,7 +135,7 @@ export default function PurchasePanel({ product, isDirect }: { product: Product;
 
             <button
               onClick={goKakao}
-              className="mt-4 flex w-full items-center justify-center gap-2 bg-navy-900 px-6 py-3.5 text-[14.5px] font-medium text-ivory-100 shadow-soft transition-all hover:-translate-y-0.5 hover:bg-navy-800 hover:shadow-lift"
+              className="btn-noble mt-4 flex w-full items-center justify-center gap-2 bg-navy-900 px-6 py-3.5 text-[14.5px] font-medium text-ivory-100 shadow-soft transition-all hover:-translate-y-0.5 hover:bg-navy-800 hover:shadow-lift"
             >
               <MessageCircle size={16} />
               카카오톡으로 주문 요청
@@ -149,7 +149,7 @@ export default function PurchasePanel({ product, isDirect }: { product: Product;
             </p>
             <button
               onClick={goKakao}
-              className="mt-4 flex w-full items-center justify-center gap-2 bg-navy-900 px-6 py-3.5 text-[14.5px] font-medium text-ivory-100 shadow-soft transition-all hover:-translate-y-0.5 hover:bg-navy-800"
+              className="btn-noble mt-4 flex w-full items-center justify-center gap-2 bg-navy-900 px-6 py-3.5 text-[14.5px] font-medium text-ivory-100 shadow-soft transition-all hover:-translate-y-0.5 hover:bg-navy-800"
             >
               <MessageCircle size={16} />
               카카오톡으로 구매 문의
@@ -286,7 +286,7 @@ export default function PurchasePanel({ product, isDirect }: { product: Product;
             </div>
             <button
               onClick={goKakao}
-              className="inline-flex items-center gap-1.5 bg-navy-900 px-5 py-2.5 text-[13.5px] font-medium text-ivory-100"
+              className="btn-noble inline-flex items-center gap-1.5 bg-navy-900 px-5 py-2.5 text-[13.5px] font-medium text-ivory-100"
             >
               <MessageCircle size={15} />
               주문 요청
@@ -297,7 +297,7 @@ export default function PurchasePanel({ product, isDirect }: { product: Product;
             <p className="font-display text-[15px] font-semibold text-navy-950">Price on Request</p>
             <button
               onClick={goKakao}
-              className="inline-flex items-center gap-1.5 bg-navy-900 px-5 py-2.5 text-[13.5px] font-medium text-ivory-100"
+              className="btn-noble inline-flex items-center gap-1.5 bg-navy-900 px-5 py-2.5 text-[13.5px] font-medium text-ivory-100"
             >
               <MessageCircle size={15} />
               구매 문의

@@ -82,7 +82,7 @@ function InquireOnlyPanel({ title }: { title: string }) {
         href={siteConfig.kakaoChannelUrl}
         target="_blank"
         rel="noreferrer"
-        className="mt-5 inline-flex min-h-[48px] items-center justify-center gap-2 bg-navy-900 px-6 text-[13.5px] font-medium text-ivory-100 shadow-soft transition-all hover:-translate-y-0.5 hover:bg-navy-800"
+        className="btn-noble mt-5 inline-flex min-h-[48px] items-center justify-center gap-2 bg-navy-900 px-6 text-[13.5px] font-medium text-ivory-100 shadow-soft transition-all hover:-translate-y-0.5 hover:bg-navy-800"
       >
         <MessageCircle size={15} />
         카카오톡으로 범위 문의
@@ -95,7 +95,7 @@ function InquireOnlyPanel({ title }: { title: string }) {
 // 임의로 만들어내지 않고, 상담을 통해 확인하도록 안내합니다.
 function AdvancedInquirePanel({ title }: { title: string }) {
   return (
-    <div className="mt-5 border border-navy-950 bg-navy-950 p-7 shadow-card sm:p-8">
+    <div className="grain mt-5 border border-navy-950 bg-navy-950 p-7 shadow-card sm:p-8">
       <span className="eyebrow eyebrow--light">Advanced</span>
       <p className="mt-3 font-display text-[17px] font-semibold text-ivory-100">{title} Advanced</p>
       <p className="mt-3 text-[13px] leading-relaxed text-ivory-100/75">
@@ -451,7 +451,7 @@ export default function SubjectChips() {
               href={siteConfig.kakaoChannelUrl}
               target="_blank"
               rel="noreferrer"
-              className="inline-flex min-h-[48px] w-full items-center justify-center gap-2 bg-navy-900 px-6 text-[13.5px] font-medium text-ivory-100 shadow-soft transition-all hover:-translate-y-0.5 hover:bg-navy-800 sm:w-auto"
+              className="btn-noble inline-flex min-h-[48px] w-full items-center justify-center gap-2 bg-navy-900 px-6 text-[13.5px] font-medium text-ivory-100 shadow-soft transition-all hover:-translate-y-0.5 hover:bg-navy-800 sm:w-auto"
             >
               <MessageCircle size={15} />
               이 구성 카톡 문의

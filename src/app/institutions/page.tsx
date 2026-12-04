@@ -69,7 +69,7 @@ export default function InstitutionsPage() {
               href={siteConfig.kakaoChannelUrl}
               target="_blank"
               rel="noreferrer"
-              className="inline-flex items-center gap-2 bg-navy-900 px-7 py-3.5 text-[14px] font-medium text-ivory-100 transition-colors hover:bg-navy-800"
+              className="inline-flex items-center gap-2 bg-navy-900 px-7 py-3.5 text-[14px] font-medium text-ivory-100 transition-colors hover:bg-navy-800 btn-noble"
             >
               <MessageCircle size={16} />
               기관 전용 상담
@@ -122,7 +122,7 @@ export default function InstitutionsPage() {
         </div>
       </section>
 
-      <section className="bg-navy-950 py-20 text-ivory-100 lg:py-28">
+      <section className="bg-navy-950 py-20 text-ivory-100 lg:py-28 grain">
         <div className="mx-auto max-w-3xl px-5 text-center lg:px-8">
           <h2 className="font-display text-[30px] font-semibold">기관 전용 상담이 필요하신가요?</h2>
           <p className="mx-auto mt-4 max-w-lg text-[14.5px] leading-relaxed text-ivory-200/80">

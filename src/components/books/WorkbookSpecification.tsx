@@ -133,7 +133,7 @@ export default function WorkbookSpecification({ product }: { product: Product })
       </div>
 
       {/* Quality Checklist */}
-      <div className="border border-navy-800/15 bg-navy-950 p-6 text-ivory-100 lg:p-7">
+      <div className="grain border border-navy-800/15 bg-navy-950 p-6 text-ivory-100 lg:p-7">
         <p className="font-label text-[11px] uppercase tracking-[0.16em] text-brass-400">
           This title has been reviewed for
         </p>

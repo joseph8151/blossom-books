@@ -4,7 +4,7 @@ import ConsultationForm from "./ConsultationForm";
 
 export default function FinalConsultSection() {
   return (
-    <section id="consult" className="scroll-mt-16 bg-navy-950 py-20 text-center sm:py-28">
+    <section id="consult" className="scroll-mt-16 bg-navy-950 py-20 text-center sm:py-28 grain">
       <div className="mx-auto max-w-[680px] px-5 sm:px-8">
         <h2 className="font-display text-[26px] font-semibold text-ivory-100 sm:text-[30px]">
           지원 학교를 알려주세요.

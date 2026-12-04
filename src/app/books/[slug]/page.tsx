@@ -282,7 +282,7 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
           </div>
 
           {/* 06 · How closely does it reflect the actual test? (실제 시험과의 유사성 — 눈에 띄게) */}
-          <div className="mt-10 border border-navy-800/15 bg-navy-950 p-6 text-ivory-100 lg:p-7">
+          <div className="mt-10 border border-navy-800/15 bg-navy-950 p-6 text-ivory-100 lg:p-7 grain">
             <p className="font-label text-[11px] uppercase tracking-[0.16em] text-brass-400">
               How closely does it reflect the actual test?
             </p>
@@ -526,7 +526,7 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
             href={siteConfig.kakaoChannelUrl}
             target="_blank"
             rel="noreferrer"
-            className="inline-flex items-center gap-2 bg-navy-900 px-6 py-3 text-[13.5px] font-medium text-ivory-100 transition-colors hover:bg-navy-800"
+            className="inline-flex items-center gap-2 bg-navy-900 px-6 py-3 text-[13.5px] font-medium text-ivory-100 transition-colors hover:bg-navy-800 btn-noble"
           >
             <MessageCircle size={15} /> 공식 카카오톡 구매 상담
           </a>

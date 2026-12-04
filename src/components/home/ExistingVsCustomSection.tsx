@@ -48,13 +48,13 @@ export default function ExistingVsCustomSection() {
             </ul>
             <Link
               href="/books"
-              className="mt-8 inline-block bg-navy-900 px-6 py-3 text-[13.5px] font-medium text-ivory-100 shadow-soft transition-all hover:-translate-y-0.5 hover:bg-navy-800 hover:shadow-lift"
+              className="mt-8 inline-block bg-navy-900 px-6 py-3 text-[13.5px] font-medium text-ivory-100 shadow-soft transition-all hover:-translate-y-0.5 hover:bg-navy-800 hover:shadow-lift btn-noble"
             >
               교재 둘러보기
             </Link>
           </div>
 
-          <div className="bg-navy-950 p-9 text-ivory-100">
+          <div className="bg-navy-950 p-9 text-ivory-100 grain">
             <span className="font-label text-[11px] uppercase tracking-[0.14em] text-brass-400">Option 02</span>
             <h3 className="mt-2 font-display text-[24px] font-semibold">주문 제작</h3>
             <ul className="mt-6 space-y-3">

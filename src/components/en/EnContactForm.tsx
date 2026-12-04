@@ -86,7 +86,7 @@ export function EnContactForm() {
       <button
         type="submit"
         disabled={sending}
-        className="inline-flex items-center justify-center gap-2 bg-navy-900 px-7 py-3.5 text-[14.5px] font-medium text-ivory-100 transition-colors hover:bg-navy-800 disabled:opacity-50"
+        className="btn-noble inline-flex items-center justify-center gap-2 bg-navy-900 px-7 py-3.5 text-[14.5px] font-medium text-ivory-100 transition-colors hover:bg-navy-800 disabled:opacity-50"
       >
         <Send size={15} />
         {sending ? "Sending..." : "Send message"}

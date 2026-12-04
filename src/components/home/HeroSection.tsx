@@ -69,7 +69,7 @@ export default function HeroSection() {
           </span>
 
           <h1 className="mt-6 max-w-lg font-display text-[34px] font-semibold leading-[1.18] text-navy-950 sm:text-[42px]">
-            학생에게 필요한 문제만, <span className="text-brass-500">정확하게</span>.
+            학생에게 필요한 문제만, <span className="foil-text">정확하게</span>.
           </h1>
           <p className="mt-4 max-w-xl text-[14px] leading-[1.75] text-charcoal-600">
             학원 입학·레벨테스트 · SR 테스트 · CAT4 · MAP · ISEE · SSAT · 미국교과
@@ -100,7 +100,7 @@ export default function HeroSection() {
             <Link
               href="/books"
               onClick={() => trackEvent("view_product_list", { location: "hero" })}
-              className="group inline-flex items-center gap-2 bg-navy-900 px-7 py-3.5 text-[14.5px] font-medium text-ivory-100 shadow-soft transition-all hover:-translate-y-0.5 hover:bg-navy-800 hover:shadow-lift"
+              className="btn-noble group inline-flex items-center gap-2 bg-navy-900 px-7 py-3.5 text-[14.5px] font-medium text-ivory-100 shadow-soft transition-all hover:-translate-y-0.5 hover:bg-navy-800 hover:shadow-lift"
             >
               시험별 교재 찾기
               <ArrowRight size={16} className="transition-transform group-hover:translate-x-0.5" />
@@ -118,7 +118,7 @@ export default function HeroSection() {
         {/* 우측 — 표지 + 펼친 문제 페이지 플랫레이 */}
         <div className="relative mx-auto w-full max-w-md">
           <div className="pointer-events-none absolute inset-0 -z-0 bg-[radial-gradient(circle_at_50%_46%,rgba(173,138,78,0.14),transparent_62%)]" />
-          <div className="relative aspect-[4/3] overflow-hidden border border-navy-800/12 shadow-lift">
+          <div className="relative aspect-[4/3] overflow-hidden border border-navy-800/12 shadow-noble">
             <Image
               src="/images/marketing/hero-flatlay.jpg"
               alt="Blossom Books 교재 표지와 펼친 문제 페이지, 정답 PDF"

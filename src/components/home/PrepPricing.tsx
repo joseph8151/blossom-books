@@ -74,7 +74,7 @@ export default function PrepPricing() {
               href={siteConfig.kakaoChannelUrl}
               target="_blank"
               rel="noreferrer"
-              className="group inline-flex items-center gap-2 bg-navy-900 px-6 py-3.5 text-[14px] font-medium text-ivory-100 shadow-soft transition-all hover:-translate-y-0.5 hover:bg-navy-800 hover:shadow-lift"
+              className="group inline-flex items-center gap-2 bg-navy-900 px-6 py-3.5 text-[14px] font-medium text-ivory-100 shadow-soft transition-all hover:-translate-y-0.5 hover:bg-navy-800 hover:shadow-lift btn-noble"
             >
               <MessageCircle size={16} /> 카카오톡으로 교재 추천받기
             </a>
@@ -131,7 +131,7 @@ export default function PrepPricing() {
         <div className="mt-9 flex flex-wrap items-center gap-4">
           <Link
             href="/books"
-            className="group inline-flex items-center gap-2 bg-navy-900 px-6 py-3.5 text-[14px] font-medium text-ivory-100 shadow-soft transition-all hover:-translate-y-0.5 hover:bg-navy-800 hover:shadow-lift"
+            className="group inline-flex items-center gap-2 bg-navy-900 px-6 py-3.5 text-[14px] font-medium text-ivory-100 shadow-soft transition-all hover:-translate-y-0.5 hover:bg-navy-800 hover:shadow-lift btn-noble"
           >
             교재 찾기
             <ArrowRight size={16} className="transition-transform group-hover:translate-x-0.5" />

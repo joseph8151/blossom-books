@@ -39,7 +39,7 @@ export default function Hero() {
             href={siteConfig.kakaoChannelUrl}
             target="_blank"
             rel="noreferrer"
-            className="mt-4 inline-flex min-h-[44px] w-full items-center justify-center gap-2 bg-navy-900 px-5 text-[13px] font-medium text-ivory-100 transition-colors hover:bg-navy-800"
+            className="mt-4 inline-flex min-h-[44px] w-full items-center justify-center gap-2 bg-navy-900 px-5 text-[13px] font-medium text-ivory-100 transition-colors hover:bg-navy-800 btn-noble"
           >
             <MessageCircle size={14} /> 100P 문의
           </a>
@@ -51,7 +51,7 @@ export default function Hero() {
             href={siteConfig.kakaoChannelUrl}
             target="_blank"
             rel="noreferrer"
-            className="mt-4 inline-flex min-h-[44px] w-full items-center justify-center gap-2 bg-navy-900 px-5 text-[13px] font-medium text-ivory-100 transition-colors hover:bg-navy-800"
+            className="mt-4 inline-flex min-h-[44px] w-full items-center justify-center gap-2 bg-navy-900 px-5 text-[13px] font-medium text-ivory-100 transition-colors hover:bg-navy-800 btn-noble"
           >
             <MessageCircle size={14} /> 200P 문의
           </a>

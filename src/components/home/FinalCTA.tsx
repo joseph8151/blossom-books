@@ -12,7 +12,7 @@ const trust = [
 
 export default function FinalCTA() {
   return (
-    <section className="relative overflow-hidden bg-navy-950 py-20 text-ivory-100 lg:py-28">
+    <section className="relative overflow-hidden bg-navy-950 py-20 text-ivory-100 lg:py-28 grain">
       <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_50%_0%,rgba(173,138,78,0.2),transparent_55%)]" />
       <div className="relative mx-auto max-w-5xl px-5 lg:px-8">
         {/* 최종 신뢰 Bar */}

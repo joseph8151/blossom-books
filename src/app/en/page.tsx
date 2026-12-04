@@ -99,7 +99,7 @@ export default function EnHomePage() {
                 href={siteConfig.kakaoChannelUrl}
                 target="_blank"
                 rel="noreferrer"
-                className="group inline-flex items-center gap-2 bg-navy-900 px-7 py-3.5 text-[14.5px] font-medium text-ivory-100 transition-colors hover:bg-navy-800"
+                className="group inline-flex items-center gap-2 bg-navy-900 px-7 py-3.5 text-[14.5px] font-medium text-ivory-100 transition-colors hover:bg-navy-800 btn-noble"
               >
                 <MessageCircle size={16} /> Chat with us on KakaoTalk
               </a>
@@ -207,7 +207,7 @@ export default function EnHomePage() {
       </section>
 
       {/* ── From Classroom to Workbook ── */}
-      <section className="border-b border-navy-800/12 bg-navy-950 py-16 text-ivory-100 lg:py-24">
+      <section className="border-b border-navy-800/12 bg-navy-950 py-16 text-ivory-100 lg:py-24 grain">
         <div className="mx-auto max-w-7xl px-5 lg:px-8">
           <span className="font-label text-[11px] uppercase tracking-[0.16em] text-brass-400">From classroom to workbook</span>
           <h2 className="mt-4 max-w-2xl font-display text-[27px] font-semibold leading-tight sm:text-[31px]">
@@ -322,7 +322,7 @@ export default function EnHomePage() {
                   <div className="mt-6 flex gap-2 border-t border-navy-800/10 pt-4">
                     <Link
                       href={`/books/${product.id}#sample`}
-                      className="flex-1 inline-flex items-center justify-center gap-1.5 bg-navy-900 px-3.5 py-2 text-[12.5px] font-medium text-ivory-100 transition-colors hover:bg-navy-800"
+                      className="flex-1 inline-flex items-center justify-center gap-1.5 bg-navy-900 px-3.5 py-2 text-[12.5px] font-medium text-ivory-100 transition-colors hover:bg-navy-800 btn-noble"
                     >
                       View free sample
                       <ArrowRight size={13} />
@@ -369,7 +369,7 @@ export default function EnHomePage() {
             </ul>
             <Link
               href="/en#contact"
-              className="mt-8 inline-flex items-center gap-2 bg-navy-900 px-7 py-3.5 text-[14.5px] font-medium text-ivory-100 transition-colors hover:bg-navy-800"
+              className="mt-8 inline-flex items-center gap-2 bg-navy-900 px-7 py-3.5 text-[14.5px] font-medium text-ivory-100 transition-colors hover:bg-navy-800 btn-noble"
             >
               Contact to order
               <ArrowRight size={16} />
@@ -465,7 +465,7 @@ export default function EnHomePage() {
               href={siteConfig.kakaoChannelUrl}
               target="_blank"
               rel="noreferrer"
-              className="inline-flex items-center justify-center gap-2 bg-navy-900 px-7 py-3.5 text-[14.5px] font-medium text-ivory-100 transition-colors hover:bg-navy-800"
+              className="inline-flex items-center justify-center gap-2 bg-navy-900 px-7 py-3.5 text-[14.5px] font-medium text-ivory-100 transition-colors hover:bg-navy-800 btn-noble"
             >
               <MessageCircle size={16} /> Chat on KakaoTalk
             </a>

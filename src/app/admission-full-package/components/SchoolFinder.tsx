@@ -16,7 +16,7 @@ import { schoolDataCaveat } from "../data";
 const chipCls =
   "shrink-0 whitespace-nowrap border border-navy-800/15 bg-white px-3 py-1.5 text-[12px] font-medium text-navy-800 transition-colors hover:border-navy-800/40";
 const chipActiveCls =
-  "shrink-0 whitespace-nowrap border border-navy-950 bg-navy-950 px-3 py-1.5 text-[12px] font-medium text-ivory-100";
+  "shrink-0 whitespace-nowrap border border-navy-950 bg-navy-950 px-3 py-1.5 text-[12px] font-medium text-ivory-100 btn-noble";
 
 function SchoolCard({ school }: { school: School }) {
   const [open, setOpen] = useState(false);
@@ -61,7 +61,7 @@ function SchoolCard({ school }: { school: School }) {
               <button
                 type="button"
                 onClick={goKakao}
-                className="mt-4 inline-flex min-h-[42px] items-center justify-center gap-2 bg-navy-950 px-5 text-[12.5px] font-medium text-ivory-100 transition-colors hover:bg-navy-900"
+                className="mt-4 inline-flex min-h-[42px] items-center justify-center gap-2 bg-navy-950 px-5 text-[12.5px] font-medium text-ivory-100 transition-colors hover:bg-navy-900 btn-noble"
               >
                 <MessageCircle size={14} />
                 카카오톡 상담받고 학교 정보 확인하기
@@ -96,7 +96,7 @@ function SchoolCard({ school }: { school: School }) {
                 href={siteConfig.kakaoChannelUrl}
                 target="_blank"
                 rel="noreferrer"
-                className="mt-4 inline-flex min-h-[42px] items-center justify-center gap-2 bg-navy-950 px-5 text-[12.5px] font-medium text-ivory-100 transition-colors hover:bg-navy-900"
+                className="mt-4 inline-flex min-h-[42px] items-center justify-center gap-2 bg-navy-950 px-5 text-[12.5px] font-medium text-ivory-100 transition-colors hover:bg-navy-900 btn-noble"
               >
                 <MessageCircle size={14} />
                 이 학교로 상담하기

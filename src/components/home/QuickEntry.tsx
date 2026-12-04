@@ -29,7 +29,7 @@ export default function QuickEntry() {
               href={href}
               className={`group flex items-center justify-between border px-5 py-4 text-[14.5px] font-medium transition-all hover:-translate-y-0.5 ${
                 primary
-                  ? "border-transparent bg-navy-900 text-ivory-100 shadow-soft hover:bg-navy-800 hover:shadow-lift"
+                  ? "border-transparent bg-navy-900 text-ivory-100 shadow-soft hover:bg-navy-800 hover:shadow-lift btn-noble"
                   : "border-navy-800/20 bg-ivory-100 text-navy-900 hover:border-brass-500/50 hover:shadow-soft"
               }`}
             >

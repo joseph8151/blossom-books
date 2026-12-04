@@ -173,7 +173,7 @@ export default function BooksPage() {
             key={t}
             onClick={() => setTrack(t)}
             className={`px-4 py-2 text-[13px] font-medium transition-colors ${
-              track === t ? "bg-navy-900 text-ivory-100" : "bg-ivory-200/60 text-charcoal-600 hover:bg-ivory-200"
+              track === t ? "bg-navy-900 text-ivory-100 btn-noble" : "bg-ivory-200/60 text-charcoal-600 hover:bg-ivory-200"
             }`}
           >
             {t === "all" ? "전체 교육과정" : trackLabels[t]}
@@ -298,7 +298,7 @@ export default function BooksPage() {
             href={siteConfig.kakaoChannelUrl}
             target="_blank"
             rel="noreferrer"
-            className="mt-5 inline-flex items-center gap-2 bg-navy-900 px-6 py-3 text-[13.5px] font-medium text-ivory-100 transition-colors hover:bg-navy-800"
+            className="mt-5 inline-flex items-center gap-2 bg-navy-900 px-6 py-3 text-[13.5px] font-medium text-ivory-100 transition-colors hover:bg-navy-800 btn-noble"
           >
             <MessageCircle size={15} />
             카카오톡으로 문의하기

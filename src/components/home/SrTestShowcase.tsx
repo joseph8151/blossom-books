@@ -72,7 +72,7 @@ export default function SrTestShowcase() {
             <div className="mt-9 flex flex-wrap items-center gap-4">
               <Link
                 href="/books?q=SR"
-                className="group inline-flex items-center gap-2 bg-navy-900 px-7 py-3.5 text-[14.5px] font-medium text-ivory-100 shadow-soft transition-all hover:-translate-y-0.5 hover:bg-navy-800 hover:shadow-lift"
+                className="group inline-flex items-center gap-2 bg-navy-900 px-7 py-3.5 text-[14.5px] font-medium text-ivory-100 shadow-soft transition-all hover:-translate-y-0.5 hover:bg-navy-800 hover:shadow-lift btn-noble"
               >
                 SR 테스트 문제집 보기
                 <ArrowRight size={16} className="transition-transform group-hover:translate-x-0.5" />

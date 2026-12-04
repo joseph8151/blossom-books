@@ -93,7 +93,7 @@ export default function QuoteSrPage() {
       </p>
 
       {/* 2. 화려한 그래픽 — SR 1.0~12.0 "12권" 가상 표지 쇼케이스 */}
-      <section className="relative mt-10 overflow-hidden border border-navy-800/12 bg-navy-950 px-6 py-10 sm:px-9">
+      <section className="grain relative mt-10 overflow-hidden border border-navy-800/12 bg-navy-950 px-6 py-10 sm:px-9">
         <div className="pointer-events-none absolute inset-0">
           <div className="absolute -top-20 right-[-8%] h-[320px] w-[320px] rounded-full bg-[radial-gradient(circle,rgba(173,138,78,0.26),transparent_65%)]" />
           <div className="absolute bottom-[-25%] left-[-6%] h-[280px] w-[280px] rounded-full bg-[radial-gradient(circle,rgba(176,106,60,0.16),transparent_65%)]" />
@@ -228,7 +228,7 @@ export default function QuoteSrPage() {
           href={siteConfig.kakaoChannelUrl}
           target="_blank"
           rel="noreferrer"
-          className="inline-flex items-center gap-2 rounded-full bg-navy-900 px-7 py-3.5 text-[14px] font-medium text-ivory-100 transition-colors hover:bg-navy-800"
+          className="btn-noble inline-flex items-center gap-2 rounded-full bg-navy-900 px-7 py-3.5 text-[14px] font-medium text-ivory-100 transition-colors hover:bg-navy-800"
         >
           <MessageCircle size={16} />
           카카오톡으로 SR 레벨 문의하기

@@ -92,7 +92,7 @@ export default function PricingTable() {
                 className={`mt-3 inline-flex min-h-[48px] items-center justify-center gap-2 px-6 text-[13.5px] font-medium transition-colors ${
                   t.mostPopular
                     ? "bg-[#7c8a6e] text-white hover:bg-[#6c7a5f]"
-                    : "bg-navy-950 text-ivory-100 hover:bg-navy-900"
+                    : "bg-navy-950 text-ivory-100 hover:bg-navy-900 btn-noble"
                 }`}
               >
                 <MessageCircle size={15} />

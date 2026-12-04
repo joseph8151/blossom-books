@@ -275,7 +275,7 @@ export default function LearningTypeQuiz({ pageHref }: { pageHref?: string } = {
   const numCls = "mr-2 font-label text-[10px] tracking-wide text-brass-400/60";
 
   return (
-    <section className="border-b border-navy-800/12 bg-navy-950 py-16 text-ivory-100 lg:py-24">
+    <section className="border-b border-navy-800/12 bg-navy-950 py-16 text-ivory-100 lg:py-24 grain">
       <div className="mx-auto max-w-4xl px-5 lg:px-8">
         <div className="text-center">
           <span className="eyebrow eyebrow--center eyebrow--light">Quick Check</span>

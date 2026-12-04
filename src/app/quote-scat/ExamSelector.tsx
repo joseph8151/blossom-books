@@ -187,7 +187,7 @@ export default function ExamSelector({
             href={siteConfig.kakaoChannelUrl}
             target="_blank"
             rel="noreferrer"
-            className="inline-flex min-h-[44px] items-center justify-center gap-2 bg-navy-900 px-5 text-[12.5px] font-medium text-ivory-100 transition-colors hover:bg-navy-800"
+            className="btn-noble inline-flex min-h-[44px] items-center justify-center gap-2 bg-navy-900 px-5 text-[12.5px] font-medium text-ivory-100 transition-colors hover:bg-navy-800"
           >
             <MessageCircle size={14} />
             {ctaLabel}

@@ -45,7 +45,7 @@ export default function CoreGuidesSection() {
           href={siteConfig.kakaoChannelUrl}
           target="_blank"
           rel="noreferrer"
-          className="inline-flex items-center gap-1.5 bg-navy-900 px-3.5 py-2 text-[12.5px] font-medium text-ivory-100 transition-colors hover:bg-navy-800"
+          className="inline-flex items-center gap-1.5 bg-navy-900 px-3.5 py-2 text-[12.5px] font-medium text-ivory-100 transition-colors hover:bg-navy-800 btn-noble"
         >
           <MessageCircle size={14} /> Core Guides 문의
         </a>

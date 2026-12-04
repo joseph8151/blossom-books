@@ -5,7 +5,7 @@ import { admissionsDesk } from "../data";
 // "학교×학생 기준으로 설계한다"는 메시지를 담백하게 전달합니다.
 export default function AdmissionsDesk() {
   return (
-    <section className="border-b border-navy-800/10 bg-navy-950 py-20 text-center text-ivory-100 sm:py-28">
+    <section className="border-b border-navy-800/10 bg-navy-950 py-20 text-center text-ivory-100 sm:py-28 grain">
       <div className="mx-auto max-w-[900px] px-5 sm:px-8">
         <span className="font-label text-[11px] uppercase tracking-[0.18em] text-[#9db38f]">Admissions Desk</span>
         <h2 className="mt-4 font-display text-[26px] font-semibold text-ivory-100 sm:text-[30px]">

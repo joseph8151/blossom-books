@@ -123,7 +123,7 @@ export default function SubjectChips() {
             href={siteConfig.kakaoChannelUrl}
             target="_blank"
             rel="noreferrer"
-            className="inline-flex min-h-[48px] flex-1 items-center justify-center gap-2 bg-navy-900 px-6 text-[13.5px] font-medium text-ivory-100 transition-colors hover:bg-navy-800"
+            className="inline-flex min-h-[48px] flex-1 items-center justify-center gap-2 bg-navy-900 px-6 text-[13.5px] font-medium text-ivory-100 transition-colors hover:bg-navy-800 btn-noble"
           >
             <MessageCircle size={15} />
             이 구성 카톡 문의

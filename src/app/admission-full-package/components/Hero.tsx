@@ -37,7 +37,7 @@ export default function Hero() {
           <div className="mx-auto mt-9 flex max-w-[480px] flex-col items-center gap-3 sm:flex-row sm:justify-center lg:mx-0 lg:justify-start">
             <Link
               href="#schools"
-              className="inline-flex w-full items-center justify-center gap-2 bg-navy-950 px-7 py-4 text-[14px] font-medium text-ivory-100 transition-colors hover:bg-navy-900 sm:w-auto"
+              className="inline-flex w-full items-center justify-center gap-2 bg-navy-950 px-7 py-4 text-[14px] font-medium text-ivory-100 transition-colors hover:bg-navy-900 sm:w-auto btn-noble"
             >
               지원 학교로 준비 범위 확인
               <ArrowRight size={16} />

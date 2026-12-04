@@ -22,7 +22,7 @@ const features = [
 
 export default function QualityFeatures() {
   return (
-    <section className="border-b border-navy-800/12 bg-navy-950 py-20 text-ivory-100 lg:py-28">
+    <section className="border-b border-navy-800/12 bg-navy-950 py-20 text-ivory-100 lg:py-28 grain">
       <div className="mx-auto max-w-7xl px-5 lg:px-8">
         <div className="max-w-xl">
           <span className="eyebrow eyebrow--light">What&apos;s included</span>

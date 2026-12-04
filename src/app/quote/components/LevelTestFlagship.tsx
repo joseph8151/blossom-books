@@ -79,7 +79,7 @@ function KakaoButton({ label }: { label: string }) {
       href={siteConfig.kakaoChannelUrl}
       target="_blank"
       rel="noreferrer"
-      className="inline-flex min-h-[50px] items-center justify-center gap-2 bg-navy-900 px-7 text-[14px] font-medium text-ivory-100 transition-colors hover:bg-navy-800"
+      className="inline-flex min-h-[50px] items-center justify-center gap-2 bg-navy-900 px-7 text-[14px] font-medium text-ivory-100 transition-colors hover:bg-navy-800 btn-noble"
     >
       <MessageCircle size={16} />
       {label}

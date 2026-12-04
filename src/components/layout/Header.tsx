@@ -98,8 +98,8 @@ export default function Header() {
           className="group flex items-center gap-2.5 shrink-0"
           onClick={() => setOpen(false)}
         >
-          <span className="flex h-9 w-9 shrink-0 items-center justify-center border border-brass-500/55 bg-brass-500/[0.06] transition-colors group-hover:border-brass-500">
-            <span className="font-display text-[19px] font-semibold italic leading-none text-brass-500">B</span>
+          <span className="relative flex h-9 w-9 shrink-0 items-center justify-center border border-brass-500/55 bg-brass-500/[0.06] shadow-[inset_0_0_0_1px_rgba(173,138,78,0.18)] transition-colors group-hover:border-brass-500">
+            <span className="foil-text font-display text-[19px] font-semibold italic leading-none">B</span>
           </span>
           <span className="flex flex-col leading-none">
             <span className="font-display text-[23px] font-semibold tracking-[-0.01em] text-navy-900">Blossom Books</span>
@@ -159,7 +159,7 @@ export default function Header() {
             href={siteConfig.kakaoChannelUrl}
             target="_blank"
             rel="noreferrer"
-            className="hidden items-center gap-1.5 bg-navy-900 px-5 py-2.5 text-[13.5px] font-medium text-ivory-100 shadow-soft transition-all hover:-translate-y-0.5 hover:bg-navy-800 hover:shadow-lift lg:inline-flex"
+            className="btn-noble hidden items-center gap-1.5 bg-navy-900 px-5 py-2.5 text-[13.5px] font-medium text-ivory-100 shadow-soft transition-all hover:-translate-y-0.5 hover:bg-navy-800 hover:shadow-lift lg:inline-flex"
           >
             <MessageCircle size={15} strokeWidth={2} />
             {kakaoLabel}

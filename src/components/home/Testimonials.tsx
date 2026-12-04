@@ -37,7 +37,7 @@ export default function Testimonials() {
                 key={t}
                 onClick={() => setTag(t)}
                 className={`px-3.5 py-1.5 text-[12.5px] font-medium transition-colors ${
-                  tag === t ? "bg-navy-900 text-ivory-100" : "border border-navy-800/20 text-charcoal-600 hover:border-navy-800/40"
+                  tag === t ? "bg-navy-900 text-ivory-100 btn-noble" : "border border-navy-800/20 text-charcoal-600 hover:border-navy-800/40"
                 }`}
               >
                 {t === "전체" ? "전체" : `#${t}`}

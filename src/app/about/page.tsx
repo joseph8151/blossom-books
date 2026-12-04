@@ -174,7 +174,7 @@ export default function AboutPage() {
       </section>
 
       {/* CTA */}
-      <section className="bg-navy-950 py-16 text-ivory-100 lg:py-20">
+      <section className="bg-navy-950 py-16 text-ivory-100 lg:py-20 grain">
         <div className="mx-auto flex max-w-3xl flex-col items-center px-5 text-center lg:px-8">
           <h2 className="font-display text-[26px] font-semibold sm:text-[30px]">학생에게 맞는 교재를 찾아보세요</h2>
           <p className="mt-4 max-w-lg text-[14.5px] leading-relaxed text-ivory-200/80">

@@ -339,7 +339,7 @@ export default function GradeSamplePreview() {
               onClick={() => switchGrade(g.key)}
               className={`border px-5 py-2 text-[13px] font-medium transition-colors ${
                 gradeKey === g.key
-                  ? "border-navy-900 bg-navy-950 text-ivory-100"
+                  ? "border-navy-900 bg-navy-950 text-ivory-100 btn-noble"
                   : "border-ivory-300 bg-ivory-100 text-navy-900 hover:border-navy-900"
               }`}
             >

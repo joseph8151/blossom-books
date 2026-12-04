@@ -52,7 +52,7 @@ export default async function PrepLandingPage({ params }: { params: Promise<{ sl
           <p className="mt-5 max-w-2xl text-[15px] leading-[1.9] text-charcoal-600">{t.intro}</p>
           <div className="mt-8 flex flex-wrap gap-3">
             {t.booksTrack && (
-              <Link href={`/books?track=${t.booksTrack}`} className="lift-sm inline-flex items-center gap-2 bg-navy-900 px-6 py-3.5 text-[14px] font-medium text-ivory-100 shadow-soft transition-colors hover:bg-navy-800">
+              <Link href={`/books?track=${t.booksTrack}`} className="lift-sm inline-flex items-center gap-2 bg-navy-900 px-6 py-3.5 text-[14px] font-medium text-ivory-100 shadow-soft transition-colors hover:bg-navy-800 btn-noble">
                 교재 보기 <ArrowRight size={16} />
               </Link>
             )}
@@ -185,7 +185,7 @@ export default async function PrepLandingPage({ params }: { params: Promise<{ sl
       )}
 
       {/* CTA */}
-      <section className="bg-navy-950 py-16 text-ivory-100 lg:py-20">
+      <section className="bg-navy-950 py-16 text-ivory-100 lg:py-20 grain">
         <div className="mx-auto flex max-w-3xl flex-col items-center px-5 text-center lg:px-8">
           <h2 className="font-display text-[26px] font-semibold sm:text-[30px]">{t.name}를 준비하고 계신가요?</h2>
           <p className="mt-4 max-w-lg text-[14.5px] leading-relaxed text-ivory-200/80">

@@ -219,7 +219,7 @@ function CategoryCard({ c }: { c: Category }) {
             href={siteConfig.kakaoChannelUrl}
             target="_blank"
             rel="noreferrer"
-            className="mt-6 inline-flex min-h-[46px] items-center justify-center gap-2 bg-navy-900 px-6 text-[13.5px] font-medium text-ivory-100 transition-colors hover:bg-navy-800"
+            className="mt-6 inline-flex min-h-[46px] items-center justify-center gap-2 bg-navy-900 px-6 text-[13.5px] font-medium text-ivory-100 transition-colors hover:bg-navy-800 btn-noble"
           >
             <MessageCircle size={15} />
             {c.ctaLabel}

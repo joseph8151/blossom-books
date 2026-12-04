@@ -9,7 +9,7 @@ const customerTypeLabels = ["개인", "과외 선생님", "학원", "프랩학�
 
 export default function CustomOrderPromo() {
   return (
-    <section className="border-b border-navy-800/12 bg-navy-950 py-16 text-ivory-100 lg:py-24">
+    <section className="border-b border-navy-800/12 bg-navy-950 py-16 text-ivory-100 lg:py-24 grain">
       <div className="mx-auto max-w-7xl px-5 lg:px-8">
         <div className="grid gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
           <div>

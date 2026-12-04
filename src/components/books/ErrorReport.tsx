@@ -37,7 +37,7 @@ export default function ErrorReport({ code }: { code: string }) {
       </p>
       <button
         onClick={report}
-        className="mt-4 inline-flex items-center gap-2 bg-navy-900 px-5 py-2.5 text-[13px] font-medium text-ivory-100 transition-colors hover:bg-navy-800"
+        className="btn-noble mt-4 inline-flex items-center gap-2 bg-navy-900 px-5 py-2.5 text-[13px] font-medium text-ivory-100 transition-colors hover:bg-navy-800"
       >
         <MessageCircle size={15} /> 오류 신고하기
       </button>

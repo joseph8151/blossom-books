@@ -111,7 +111,7 @@ export default function InquiryForm() {
       <button
         type="button"
         onClick={handleSubmit}
-        className="mt-6 inline-flex min-h-[48px] items-center justify-center gap-2 bg-navy-900 px-7 text-[14px] font-medium text-ivory-100 transition-colors hover:bg-navy-800"
+        className="mt-6 inline-flex min-h-[48px] items-center justify-center gap-2 bg-navy-900 px-7 text-[14px] font-medium text-ivory-100 transition-colors hover:bg-navy-800 btn-noble"
       >
         <MessageCircle size={16} /> IB 교재 문의하기
       </button>

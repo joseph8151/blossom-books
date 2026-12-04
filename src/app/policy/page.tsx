@@ -156,7 +156,7 @@ export default function PolicyPage() {
               href={siteConfig.kakaoChannelUrl}
               target="_blank"
               rel="noreferrer"
-              className="mt-4 inline-flex items-center gap-2 bg-navy-900 px-6 py-3 text-[13.5px] font-medium text-ivory-100 transition-colors hover:bg-navy-800"
+              className="mt-4 inline-flex items-center gap-2 bg-navy-900 px-6 py-3 text-[13.5px] font-medium text-ivory-100 transition-colors hover:bg-navy-800 btn-noble"
             >
               <MessageCircle size={15} />
               오류 수정 문의
@@ -186,7 +186,7 @@ export default function PolicyPage() {
       </section>
 
       {/* 정책 원칙 요약 */}
-      <section className="bg-navy-950 py-16 text-ivory-100 lg:py-20">
+      <section className="bg-navy-950 py-16 text-ivory-100 lg:py-20 grain">
         <div className="mx-auto max-w-4xl px-5 lg:px-8">
           <h2 className="font-display text-[22px] font-semibold sm:text-[26px]">정책 요약</h2>
           <div className="mt-6 grid gap-3 sm:grid-cols-2">

@@ -109,7 +109,7 @@ export default function CustomOrderPage() {
           href={siteConfig.kakaoChannelUrl}
           target="_blank"
           rel="noreferrer"
-          className="mt-8 inline-flex items-center gap-2 bg-navy-900 px-7 py-3.5 text-[14px] font-medium text-ivory-100 transition-colors hover:bg-navy-800"
+          className="mt-8 inline-flex items-center gap-2 bg-navy-900 px-7 py-3.5 text-[14px] font-medium text-ivory-100 transition-colors hover:bg-navy-800 btn-noble"
         >
           <MessageCircle size={16} />
           카카오톡으로 빠르게 상담하기
@@ -232,7 +232,7 @@ export default function CustomOrderPage() {
           <button
             type="submit"
             disabled={submitting}
-            className="bg-navy-900 px-8 py-3.5 text-[14px] font-medium text-ivory-100 shadow-soft transition-all hover:-translate-y-0.5 hover:bg-navy-800 hover:shadow-lift disabled:cursor-not-allowed disabled:opacity-60"
+            className="bg-navy-900 px-8 py-3.5 text-[14px] font-medium text-ivory-100 shadow-soft transition-all hover:-translate-y-0.5 hover:bg-navy-800 hover:shadow-lift disabled:cursor-not-allowed disabled:opacity-60 btn-noble"
           >
             {submitting ? "접수 중…" : "제작 상담 신청하기"}
           </button>

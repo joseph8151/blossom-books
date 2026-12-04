@@ -304,7 +304,7 @@ export default function SamplePreviewButton({ product }: { product: Product }) {
         <div className="flex flex-wrap items-center gap-3">
           <button
             onClick={() => { setTab("workbook"); setPage(0); setOpen(true); }}
-            className="group inline-flex items-center gap-2 bg-navy-900 px-6 py-3 text-[13.5px] font-medium text-ivory-100 shadow-soft transition-all hover:-translate-y-0.5 hover:bg-navy-800"
+            className="btn-noble group inline-flex items-center gap-2 bg-navy-900 px-6 py-3 text-[13.5px] font-medium text-ivory-100 shadow-soft transition-all hover:-translate-y-0.5 hover:bg-navy-800"
           >
             <FileSearch size={16} /> 무료 샘플 {total}p 보기
           </button>
@@ -541,7 +541,7 @@ export default function SamplePreviewButton({ product }: { product: Product }) {
               )}
 
               {item && tab === "answer" && (
-                <article className="relative overflow-hidden border border-navy-800/15 bg-navy-950 p-6 text-ivory-100 shadow-[0_18px_50px_-28px_rgba(13,22,38,0.6)] sm:p-8">
+                <article className="grain relative overflow-hidden border border-navy-800/15 bg-navy-950 p-6 text-ivory-100 shadow-[0_18px_50px_-28px_rgba(13,22,38,0.6)] sm:p-8">
                   <span className="absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-brass-500 via-brass-400 to-brass-500" />
                   <div className="flex items-center justify-between border-b border-ivory-100/15 pb-3">
                     <span className="font-label text-[10px] uppercase tracking-[0.14em] text-brass-400">
