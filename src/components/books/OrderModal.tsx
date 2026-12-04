@@ -155,7 +155,7 @@ export default function OrderModal({
           <button
             type="button"
             onClick={goKakao}
-            className="flex w-full items-center justify-center gap-2 bg-navy-900 px-6 py-3.5 text-[14.5px] font-medium text-ivory-100 shadow-soft transition-all hover:-translate-y-0.5 hover:bg-navy-800"
+            className="btn-noble flex w-full items-center justify-center gap-2 bg-navy-900 px-6 py-3.5 text-[14.5px] font-medium text-ivory-100 shadow-soft transition-all hover:-translate-y-0.5 hover:bg-navy-800"
           >
             <MessageCircle size={16} />
             카카오톡으로 주문 요청
