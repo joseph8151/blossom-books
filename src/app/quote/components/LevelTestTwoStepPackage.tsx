@@ -145,7 +145,7 @@ export default function LevelTestTwoStepPackage() {
             </p>
           </div>
 
-          <div className="border border-navy-950 bg-navy-950 p-8">
+          <div className="border border-navy-950 bg-navy-950 p-8 grain">
             <p className="font-label text-[11px] uppercase tracking-[0.16em] text-brass-400">Advanced</p>
             <ul className="mt-4 space-y-2 text-[13.5px] leading-relaxed text-ivory-100/85">
               {advancedPoints.map((item) => (
@@ -303,7 +303,7 @@ export default function LevelTestTwoStepPackage() {
           <div className="mt-7">
             <KakaoLink
               label="2단계 구성 상담하기"
-              className="inline-flex min-h-[50px] items-center justify-center gap-2 bg-navy-900 px-7 text-[14px] font-medium text-ivory-100 transition-colors hover:bg-navy-800"
+              className="inline-flex min-h-[50px] items-center justify-center gap-2 bg-navy-900 px-7 text-[14px] font-medium text-ivory-100 transition-colors hover:bg-navy-800 btn-noble"
             />
           </div>
         </div>
