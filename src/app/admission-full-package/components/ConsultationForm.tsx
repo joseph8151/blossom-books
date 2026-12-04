@@ -123,7 +123,7 @@ export default function ConsultationForm() {
         <button
           type="submit"
           disabled={sending}
-          className="inline-flex w-full items-center justify-center gap-2 bg-navy-950 px-7 py-4 text-[14px] font-medium text-ivory-100 transition-colors hover:bg-navy-900 disabled:opacity-50 sm:w-auto"
+          className="inline-flex w-full items-center justify-center gap-2 bg-navy-950 px-7 py-4 text-[14px] font-medium text-ivory-100 transition-colors hover:bg-navy-900 disabled:opacity-50 sm:w-auto btn-noble"
         >
           <Send size={15} />
           {sending ? "전송 중..." : "학교별 Admission Package 상담하기"}

@@ -47,7 +47,7 @@ export default function MockTestSection() {
             href={siteConfig.kakaoChannelUrl}
             target="_blank"
             rel="noreferrer"
-            className="inline-flex items-center gap-1.5 bg-navy-900 px-3.5 py-2 text-[12.5px] font-medium text-ivory-100 transition-colors hover:bg-navy-800"
+            className="btn-noble inline-flex items-center gap-1.5 bg-navy-900 px-3.5 py-2 text-[12.5px] font-medium text-ivory-100 transition-colors hover:bg-navy-800"
           >
             <MessageCircle size={14} /> 모의고사 문의
           </a>

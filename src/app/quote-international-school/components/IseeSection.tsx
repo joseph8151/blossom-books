@@ -169,7 +169,7 @@ export default function IseeSection() {
                 href={siteConfig.kakaoChannelUrl}
                 target="_blank"
                 rel="noreferrer"
-                className="inline-flex min-h-[46px] items-center justify-center gap-2 bg-navy-900 px-6 text-[13px] font-medium text-ivory-100 transition-colors hover:bg-navy-800"
+                className="btn-noble inline-flex min-h-[46px] items-center justify-center gap-2 bg-navy-900 px-6 text-[13px] font-medium text-ivory-100 transition-colors hover:bg-navy-800"
               >
                 <MessageCircle size={15} />
                 이 구성 상담하기
@@ -211,7 +211,7 @@ export default function IseeSection() {
           href={siteConfig.kakaoChannelUrl}
           target="_blank"
           rel="noreferrer"
-          className="mt-6 inline-flex min-h-[50px] items-center justify-center gap-2 bg-navy-900 px-7 text-[14px] font-medium text-ivory-100 transition-colors hover:bg-navy-800"
+          className="btn-noble mt-6 inline-flex min-h-[50px] items-center justify-center gap-2 bg-navy-900 px-7 text-[14px] font-medium text-ivory-100 transition-colors hover:bg-navy-800"
         >
           <MessageCircle size={16} />
           ISEE 구성 상담

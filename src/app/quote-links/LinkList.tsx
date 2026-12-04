@@ -166,7 +166,7 @@ function LinkRow({ title, who, url }: { title: string; who: string; url: string 
         <button
           type="button"
           onClick={handleCopy}
-          className="inline-flex min-h-[42px] shrink-0 items-center justify-center gap-1.5 bg-navy-900 px-4 text-[13px] font-medium text-ivory-100 transition-colors hover:bg-navy-800"
+          className="btn-noble inline-flex min-h-[42px] shrink-0 items-center justify-center gap-1.5 bg-navy-900 px-4 text-[13px] font-medium text-ivory-100 transition-colors hover:bg-navy-800"
         >
           {copied ? <Check size={14} /> : <Copy size={14} />}
           {copied ? "복사됨" : "복사"}
