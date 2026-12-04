@@ -45,7 +45,7 @@ export default function LevelAssessmentPage() {
           <div className="mt-8 flex flex-wrap items-center gap-4">
             <Link
               href="/books?track=level-test"
-              className="group inline-flex items-center gap-2 bg-navy-900 px-6 py-3.5 text-[14px] font-medium text-ivory-100 shadow-soft transition-all hover:-translate-y-0.5 hover:bg-navy-800 hover:shadow-lift"
+              className="group inline-flex items-center gap-2 bg-navy-900 px-6 py-3.5 text-[14px] font-medium text-ivory-100 shadow-soft transition-all hover:-translate-y-0.5 hover:bg-navy-800 hover:shadow-lift btn-noble"
             >
               교재 둘러보기
               <ArrowRight size={16} className="transition-transform group-hover:translate-x-0.5" />
@@ -162,7 +162,7 @@ export default function LevelAssessmentPage() {
       </section>
 
       {/* 차별점 */}
-      <section className="border-b border-navy-800/12 bg-navy-950 py-18 text-ivory-100 lg:py-24">
+      <section className="border-b border-navy-800/12 bg-navy-950 py-18 text-ivory-100 lg:py-24 grain">
         <div className="mx-auto max-w-6xl px-5 py-2 lg:px-8">
           <span className="font-label text-[11px] uppercase tracking-[0.16em] text-brass-400">
             Why it&apos;s different
@@ -214,7 +214,7 @@ export default function LevelAssessmentPage() {
               ))}
             </div>
 
-            <div className="border border-navy-800/15 bg-navy-950 p-7 text-ivory-100">
+            <div className="border border-navy-800/15 bg-navy-950 p-7 text-ivory-100 grain">
               <FileCheck2 size={22} className="text-brass-400" strokeWidth={1.8} />
               <p className="mt-4 font-display text-[19px] font-semibold">교재 제작 문의</p>
               <p className="mt-2 text-[13px] leading-relaxed text-ivory-200/80">
@@ -244,7 +244,7 @@ export default function LevelAssessmentPage() {
           </p>
           <Link
             href="/books?track=level-test"
-            className="mt-8 inline-flex items-center gap-2 bg-navy-900 px-7 py-3.5 text-[14px] font-medium text-ivory-100 transition-colors hover:bg-navy-800"
+            className="mt-8 inline-flex items-center gap-2 bg-navy-900 px-7 py-3.5 text-[14px] font-medium text-ivory-100 transition-colors hover:bg-navy-800 btn-noble"
           >
             레벨 진단 교재 둘러보기
             <ArrowRight size={16} />

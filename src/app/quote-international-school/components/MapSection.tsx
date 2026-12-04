@@ -177,7 +177,7 @@ export default function MapSection() {
           href={siteConfig.kakaoChannelUrl}
           target="_blank"
           rel="noreferrer"
-          className="btn-noble mt-6 inline-flex items-center justify-center gap-2 bg-navy-900 px-7 text-[14px] font-medium text-ivory-100 transition-colors hover:bg-navy-800 min-h-[50px]"
+          className="btn-noble mt-6 inline-flex min-h-[50px] items-center justify-center gap-2 bg-navy-900 px-7 text-[14px] font-medium text-ivory-100 transition-colors hover:bg-navy-800"
         >
           <MessageCircle size={16} />
           MAP 구성 상담
