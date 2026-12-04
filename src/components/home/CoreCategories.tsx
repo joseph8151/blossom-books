@@ -143,14 +143,15 @@ const categories: Category[] = [
   },
   {
     no: "07",
-    en: "US Math Competition & Gifted Test Prep",
-    ko: "미국 수학 경시대회 · 사고력 검사",
+    en: "US Math & Science Competition, Gifted Test Prep",
+    ko: "미국 수학·과학 경시대회 · 사고력 검사",
     teaser: "경시대회와 영재(GT) 사고력 검사는 성격이 달라 각각 다른 기준으로 준비합니다.",
-    areas: "AMC · MATHCOUNTS · SCAT · CogAT · NNAT · OLSAT",
+    areas: "AMC · MATHCOUNTS · USABO · USNCO · SCAT · CogAT",
     intro:
-      "영재 프로그램(GT) 진단·선발에 활용되는 사고력 검사와 미국 수학 경시대회는 시험마다 공식 Level·Division 구분이 다릅니다. 공식 구분과 난이도 구성을 섞지 않고 각각에 맞춰 준비합니다.",
+      "영재 프로그램(GT) 진단·선발에 활용되는 사고력 검사와 미국 수학·과학 경시대회는 시험마다 공식 Level·Division 구분이 다릅니다. 공식 구분과 난이도 구성을 섞지 않고 각각에 맞춰 준비합니다.",
     groups: [
       { label: "미국 수학 경시대회", items: ["AMC", "MATHCOUNTS", "MOEMS", "Math Kangaroo", "SASMO", "KMC", "성대경시"] },
+      { label: "미국 과학 경시대회", items: ["USABO", "USNCO", "F=ma", "USESO", "National Science Bee"] },
       { label: "사고력·영재 검사(GT)", items: ["SCAT", "CogAT", "NNAT", "OLSAT"] },
     ],
     notes: [

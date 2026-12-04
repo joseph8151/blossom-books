@@ -57,8 +57,14 @@ const CATEGORIES: Category[] = [
     desc: "학년과 현재 독해 수준에 맞춰 어휘·독해·쓰기 영역을 구성합니다.",
   },
   {
+    label: "US Science Olympiad",
+    title: "미국 과학 경시대회",
+    items: ["National Science Bee", "USABO (생물)", "USNCO (화학)", "F=ma (물리)", "USESO (지구과학)", "Science Olympiad(필기형 이벤트)"],
+    desc: "생물(USABO)·화학(USNCO)·물리(F=ma)·지구과학(USESO) 올림피아드 예선부터 초·중 과학 퀴즈형 대회(National Science Bee)까지 목표 대회와 학년을 확인한 뒤 구성합니다. Science Olympiad는 Anatomy & Physiology·Disease Detectives·Dynamic Planet 등 필기형(지식형) 이벤트만 문제집으로 제작 가능합니다.",
+  },
+  {
     label: "Science Olympiad & Gifted Program",
-    title: "과학영재원 · 과학경시",
+    title: "과학영재원 · 국내 과학경시",
     items: ["과학영재원 대비", "과학경시 대비"],
     desc: "지원하는 영재원 또는 대회와 학년을 알려주시면 범위를 확인해 구성합니다.",
   },
@@ -75,8 +81,9 @@ export default function QuoteContestPage() {
         경시·영재·시험 대비 구성·가격 안내
       </h1>
       <p className="mt-3 max-w-[700px] text-[14.5px] leading-relaxed text-charcoal-600">
-        경시대회·영재원 대비부터 TOEFL Junior/Primary, 리딩 레벨테스트, 초등 문해력·국어, 과학영재원·과학경시까지
-        — 학년과 목표 시험(또는 영재원)을 확인한 뒤 맞춤 문제집으로 구성합니다.
+        경시대회·영재원 대비부터 TOEFL Junior/Primary, 리딩 레벨테스트, 초등 문해력·국어, 미국 과학 경시대회
+        (National Science Bee·USABO·USNCO·F=ma·USESO)까지 — 학년과 목표 시험(또는 영재원)을 확인한 뒤 맞춤
+        문제집으로 구성합니다.
       </p>
 
       <div className="mt-10 space-y-10">
