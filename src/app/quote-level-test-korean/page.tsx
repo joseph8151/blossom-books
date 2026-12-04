@@ -5,6 +5,7 @@ import { products } from "@/data/products";
 import SamplePreviewButton from "@/components/books/SamplePreviewButton";
 import KoreanSpellingSamples from "./KoreanSpellingSamples";
 import { koreanDrillTiers } from "./koreanDrillBank";
+import TrustStrip from "@/components/common/TrustStrip";
 
 // 국어 레벨테스트 전용으로 카카오톡 상담에서 직접 전달하는 비공개
 // 구성·가격표입니다. 기존 /quote 페이지는 영어·국어·수학이 한 페이지에
@@ -82,6 +83,7 @@ export default function QuoteLevelTestKoreanPage() {
           학교·기관 기출이 아닌 국어 문해력 전문 선생님이 직접 제작한 지문으로 구성됩니다. 정답과 상세
           해설이 포함됩니다.
         </p>
+        <TrustStrip />
       </section>
 
       {/* 3. 실제 샘플 미리보기 */}

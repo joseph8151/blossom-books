@@ -4,6 +4,7 @@ import { siteConfig } from "@/data/site";
 import { products } from "@/data/products";
 import SamplePreviewButton from "@/components/books/SamplePreviewButton";
 import { flexibleVolumes, formatKRW } from "../data";
+import TrustStrip from "@/components/common/TrustStrip";
 
 const trustPoints = ["학원별 유형 대응", "영어·국어·수학 선택", "구매 전 Sample 확인", "맞춤 유형 제작 가능"];
 
@@ -174,6 +175,7 @@ export default function LevelTestFlagship() {
           <p className="mt-2 text-center text-[12px] leading-relaxed text-charcoal-600/70">
             학원마다 시험 유형이 달라, 같은 분량이라도 학원에 맞춰 교재 구성이 달라집니다.
           </p>
+          <TrustStrip />
         </div>
 
         {/* 6-1. 과목별 단어장·드릴북 — 본 교재와 별도 판매하는 보조 상품 */}

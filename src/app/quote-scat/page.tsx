@@ -1,6 +1,7 @@
 import { MessageCircle } from "lucide-react";
 import { siteConfig } from "@/data/site";
 import CategoryShell from "./CategoryShell";
+import TrustStrip from "@/components/common/TrustStrip";
 
 // 카카오톡 상담사가 고객에게 사고력·영재 검사(SCAT·CogAT·NNAT·OLSAT) 및 미국 수학
 // 경시대회(AMC·MATHCOUNTS·MOEMS) 구성을 안내할 때 링크로만 전달하는 비공개
@@ -50,6 +51,7 @@ export default function QuoteScatPage() {
           특가는 없으며, Standard + Advanced Practice 조합 가격은 각 분량 단가의 합으로 계산합니다(별도
           할인 없음).
         </p>
+        <TrustStrip />
       </div>
 
       <div className="mt-6 max-w-[680px] text-[12.5px] leading-relaxed text-charcoal-600/80">

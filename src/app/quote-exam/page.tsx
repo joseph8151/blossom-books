@@ -2,6 +2,7 @@ import { MessageCircle } from "lucide-react";
 import { siteConfig } from "@/data/site";
 import { volumeOptions, formatKRW } from "@/data/pricing";
 import ExamChips from "./ExamChips";
+import TrustStrip from "@/components/common/TrustStrip";
 
 // 성인·취업·유학·대입 영어/수학(OET·MET·CELBAN·CELPIP·PTE·부산외대 FLAT·SPA·SAT) 문의에만
 // 카카오톡으로 직접 전달하는 비공개 구성·가격표입니다. 홈/헤더/푸터/사이트맵/
@@ -143,6 +144,7 @@ export default function QuoteExamPage() {
         <p className="mt-1.5 text-[12px] leading-relaxed text-charcoal-600/80">
           ESPT는 이 페이지 분량 단가를 따릅니다. 세부 모듈이 있으면 카톡에 적어 주세요.
         </p>
+        <TrustStrip />
       </section>
 
       {/* 공인시험 단어장 — 본 교재와 별도 판매하는 보조 상품 */}

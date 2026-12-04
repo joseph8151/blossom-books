@@ -2,6 +2,7 @@ import { MessageCircle } from "lucide-react";
 import { siteConfig } from "@/data/site";
 import { volumeOptions, formatKRW } from "@/data/pricing";
 import FceSamples from "./FceSamples";
+import TrustStrip from "@/components/common/TrustStrip";
 
 // FCE(Cambridge English: First / B2 First) 문의에만 카카오톡으로 직접
 // 전달하는 비공개 구성·가격표입니다. 홈/헤더/푸터/사이트맵/다른
@@ -80,6 +81,7 @@ export default function QuoteFcePage() {
         <p className="mt-2.5 text-[12px] leading-relaxed text-charcoal-600/80">
           정답과 함께 한글 상세 해설, Listening 음원(MP3), Writing 모범 답안 및 채점 기준이 포함됩니다.
         </p>
+        <TrustStrip />
       </section>
 
       {/* FCE 단어장 — 본 교재와 별도 판매하는 보조 상품 */}

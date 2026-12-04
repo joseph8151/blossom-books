@@ -3,6 +3,7 @@ import { siteConfig } from "@/data/site";
 import { volumeOptions, formatKRW } from "@/data/pricing";
 import { kinderLevelTestBankByAge } from "@/data/sampleBank";
 import KinderLevelSamples from "./KinderLevelSamples";
+import TrustStrip from "@/components/common/TrustStrip";
 
 // 유치원(킨더) 5세·6세 레벨테스트 전용으로 카카오톡 상담에서 직접
 // 전달하는 비공개 구성·가격표입니다. 홈/헤더/푸터/사이트맵/다른
@@ -85,6 +86,7 @@ export default function QuoteKinderPage() {
         <p className="mt-2.5 text-[12px] leading-relaxed text-charcoal-600/80">
           정답과 함께 한글 상세 해설이 포함되어 부모님이 채점·설명해 주기에도 좋습니다.
         </p>
+        <TrustStrip />
       </section>
 
       {/* 킨더 단어 카드북 — 본 교재와 별도 판매하는 보조 상품 */}

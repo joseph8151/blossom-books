@@ -2,6 +2,7 @@ import { MessageCircle } from "lucide-react";
 import { siteConfig } from "@/data/site";
 import { volumeOptions, formatKRW } from "@/data/pricing";
 import NuteMathSamples from "./NuteMathSamples";
+import TrustStrip from "@/components/common/TrustStrip";
 
 // 누테 수학(중등) 학원 전용으로 카카오톡 상담에서 직접 전달하는 비공개
 // 구성·가격표입니다. 홈/헤더/푸터/사이트맵/다른 /quote-* 페이지 어디와도
@@ -77,6 +78,7 @@ export default function QuoteNutePage() {
         <p className="mt-2.5 text-[12px] leading-relaxed text-charcoal-600/80">
           정답과 함께 풀이 과정·자주 틀리는 포인트를 짚어주는 상세 해설집이 포함됩니다.
         </p>
+        <TrustStrip />
       </section>
 
       {/* 2.5. 중등 수학 심화 개념 드릴북 — 본 교재와 별도 판매하는 보조 상품 */}

@@ -27,6 +27,7 @@ import { BlossomSeal } from "@/components/books/BlossomSeal";
 import VolumeGuide from "@/components/common/VolumeGuide";
 import PrepComparison from "@/components/common/PrepComparison";
 import TrackView from "@/components/common/TrackView";
+import TrustStrip from "@/components/common/TrustStrip";
 import { siteConfig, siteKeywords } from "@/data/site";
 import { buildProductSeo } from "@/lib/seo";
 
@@ -466,6 +467,8 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
           </div>
         </div>
       </div>
+
+      <TrustStrip />
 
       {/* After This Workbook — 다음 단계(재구매 연결) */}
       {nextUp.length > 0 && (

@@ -3,6 +3,7 @@ import { siteConfig } from "@/data/site";
 import { formatKRW } from "@/data/pricing";
 import GrammarPrepSamples from "./GrammarPrepSamples";
 import GrammarPrepReading from "./GrammarPrepReading";
+import TrustStrip from "@/components/common/TrustStrip";
 
 // 초등 고학년 문법 완성(중등 준비) 학원 전용으로 카카오톡 상담에서
 // 직접 전달하는 비공개 구성·가격표입니다. 홈/헤더/푸터/사이트맵/다른
@@ -87,6 +88,7 @@ export default function QuoteGrammarPrepPage() {
         <p className="mt-2.5 text-[12px] leading-relaxed text-charcoal-600/80">
           정답과 함께 한글 상세 해설이 포함됩니다.
         </p>
+        <TrustStrip />
       </section>
 
       {/* 초등 고학년 단어장 — 본 교재와 별도 판매하는 보조 상품 */}

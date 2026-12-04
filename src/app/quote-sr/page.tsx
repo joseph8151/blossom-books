@@ -4,6 +4,7 @@ import { formatKRW } from "@/data/pricing";
 import { products } from "@/data/products";
 import SamplePreviewButton from "@/components/books/SamplePreviewButton";
 import { BookCoverMockup } from "@/components/home/BookCoverMockup";
+import TrustStrip from "@/components/common/TrustStrip";
 
 // SR 테스트 리딩 종합 문제집(주력 상품) 문의에만 카카오톡으로 직접 전달하는
 // 비공개 구성·가격표입니다. 홈/헤더/푸터/사이트맵/다른 /quote-* 페이지 어디와도
@@ -165,6 +166,7 @@ export default function QuoteSrPage() {
         <p className="mt-3 text-[12px] leading-relaxed text-charcoal-600/70">
           레벨(1.0~12.0)에 따른 분량별 단가는 동일합니다. 해외 결제(PayPal)는 카카오톡 상담 시 안내해 드립니다.
         </p>
+        <TrustStrip />
       </section>
 
       {/* 4.5. SR 테스트 단어 문제집 — 리딩과 별도 구매 가능한 어휘 전용 보조 상품 */}

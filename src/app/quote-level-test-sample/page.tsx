@@ -3,6 +3,7 @@ import { siteConfig } from "@/data/site";
 import { volumeOptions, formatKRW } from "@/data/pricing";
 import { products } from "@/data/products";
 import SamplePreviewButton from "@/components/books/SamplePreviewButton";
+import TrustStrip from "@/components/common/TrustStrip";
 
 // 학원·학교 레벨테스트(영어 레벨테스트 G1–G6) 샘플만 모아 보여주는 비공개
 // 링크입니다. 카카오톡 상담에서 학원에 공유할 때만 쓰며, 홈/헤더/푸터/
@@ -77,6 +78,7 @@ export default function QuoteLevelTestSamplePage() {
         <p className="mt-2.5 text-[12px] leading-relaxed text-charcoal-600/80">
           학년(G1–G6)에 관계없이 분량별 단가는 동일합니다. 정답과 함께 한글 상세 해설이 포함됩니다.
         </p>
+        <TrustStrip />
       </section>
 
       {/* 3. 학년별 샘플 */}
