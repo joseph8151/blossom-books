@@ -3,6 +3,7 @@ import { siteConfig } from "@/data/site";
 import { volumeOptions, formatKRW } from "@/data/pricing";
 import { products } from "@/data/products";
 import SamplePreviewButton from "@/components/books/SamplePreviewButton";
+import TrustStrip from "@/components/common/TrustStrip";
 
 // 문해원 국어학원 전용으로 카카오톡 상담에서 직접 전달하는 비공개
 // 구성·가격표입니다. 홈/헤더/푸터/사이트맵/다른 /quote-* 페이지 어디와도
@@ -78,6 +79,7 @@ export default function QuoteMunhaewonPage() {
           학교·기관 기출이 아닌 국어 문해력 전문 선생님이 직접 제작한 지문으로 구성됩니다. 정답과 상세
           해설이 포함됩니다.
         </p>
+        <TrustStrip />
       </section>
 
       {/* 국어 맞춤법·받아쓰기 드릴 — 본 교재와 별도 판매하는 보조 상품 */}

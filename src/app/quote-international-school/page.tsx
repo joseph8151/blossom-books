@@ -16,6 +16,7 @@ import StageExplainerSection from "./components/StageExplainerSection";
 import BeforeConsult from "./components/BeforeConsult";
 import CustomQuoteCallout from "./components/CustomQuoteCallout";
 import BackToLevelTest from "./components/BackToLevelTest";
+import TrustStrip from "@/components/common/TrustStrip";
 
 // 카카오톡 상담사가 고객에게 국제학교·사립학교·영국계 학교 입학, 배치, 교내 진단·성취도
 // 평가(MAP·CAT4·ISEE·SSAT·UKiset·ISEB·OOPT·TOEFL Junior·TOEIC Bridge·GL Progress
@@ -45,6 +46,7 @@ export default function QuoteInternationalSchoolPage() {
     <CategoryProvider>
       <div>
         <Hero />
+        <TrustStrip />
         <TestCategorySelector />
 
         <CategorySection id="international-school">

@@ -1,6 +1,7 @@
 import { MessageCircle } from "lucide-react";
 import { siteConfig } from "@/data/site";
 import { volumeOptions, formatKRW } from "@/data/pricing";
+import TrustStrip from "@/components/common/TrustStrip";
 
 // 경시대회·영재 검사·리딩/문해력 관련 문의에만 카카오톡으로 직접 전달하는
 // 비공개 구성·가격표입니다. /quote-links의 "경시·영재·시험 대비" 항목에서만
@@ -126,6 +127,7 @@ export default function QuoteContestPage() {
         <p className="mt-2.5 text-[12px] leading-relaxed text-charcoal-600/80">
           대회·시험·과목마다 문항만 다릅니다. 분량 단가는 같습니다. 시험별로 확인된 별도 특가는 없습니다.
         </p>
+        <TrustStrip />
       </section>
 
       {/* 경시·영재 단어장 — 본 교재와 별도 판매하는 보조 상품 */}

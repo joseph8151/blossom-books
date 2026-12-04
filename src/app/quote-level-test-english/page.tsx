@@ -4,6 +4,7 @@ import { volumeOptions, formatKRW } from "@/data/pricing";
 import { products } from "@/data/products";
 import SamplePreviewButton from "@/components/books/SamplePreviewButton";
 import EnglishVocabSamples from "./EnglishVocabSamples";
+import TrustStrip from "@/components/common/TrustStrip";
 
 // 영어 레벨테스트(G1–G6) 전용으로 카카오톡 상담에서 직접 전달하는 비공개
 // 구성·가격표입니다. 기존 /quote 페이지는 영어·국어·수학이 한 페이지에
@@ -92,6 +93,7 @@ export default function QuoteLevelTestEnglishPage() {
           정답과 함께 한글 상세 해설이 포함됩니다. 지원 학원·학교명을 알려주시면 해당 시험 유형에 맞춰
           구성을 안내해 드립니다.
         </p>
+        <TrustStrip />
       </section>
 
       {/* 3. 학년별 실제 샘플 미리보기 */}

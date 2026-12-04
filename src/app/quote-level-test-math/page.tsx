@@ -5,6 +5,7 @@ import { products } from "@/data/products";
 import SamplePreviewButton from "@/components/books/SamplePreviewButton";
 import MathDrillSamples from "./MathDrillSamples";
 import { mathDrillTiers } from "./mathDrillBank";
+import TrustStrip from "@/components/common/TrustStrip";
 
 // 수학 레벨테스트(사고력 수학, 6~7세) 전용으로 카카오톡 상담에서 직접
 // 전달하는 비공개 구성·가격표입니다. 기존 /quote 페이지는 영어·국어·
@@ -84,6 +85,7 @@ export default function QuoteLevelTestMathPage() {
           단순 계산이 아닌 규칙 찾기·도형/공간 감각·수 감각 중심 사고력 문제로 구성되며, 정답과 한글 상세
           해설이 포함됩니다.
         </p>
+        <TrustStrip />
       </section>
 
       {/* 3. 실제 샘플 미리보기 */}

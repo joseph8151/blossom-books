@@ -4,6 +4,7 @@ import { volumeOptions, formatKRW } from "@/data/pricing";
 import { products } from "@/data/products";
 import { widaBankByCluster } from "@/data/sampleBank";
 import WidaSamples from "./WidaSamples";
+import TrustStrip from "@/components/common/TrustStrip";
 
 // WIDA ACCESS 문의에만 카카오톡으로 직접 전달하는 비공개 구성·가격표입니다.
 // 홈/헤더/푸터/사이트맵/다른 /quote-* 페이지 어디와도 연결하지 않으며,
@@ -87,6 +88,7 @@ export default function QuoteWidaPage() {
           정답과 함께 모의고사 리스닝 음원(MP3), 한글 상세 해설이 포함됩니다. 학년 선택은 상담으로
           안내해 드립니다.
         </p>
+        <TrustStrip />
       </section>
 
       {/* 2.5. WIDA ACCESS 단어장 — 본 교재와 별도 판매하는 보조 상품 */}

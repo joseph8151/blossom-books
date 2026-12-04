@@ -3,6 +3,7 @@ import { siteConfig } from "@/data/site";
 import { products } from "@/data/products";
 import { scatElementaryBank, scatIntermediateBank, scatAdvancedBank } from "@/data/sampleBank";
 import ScatLevelSamples from "./ScatLevelSamples";
+import TrustStrip from "@/components/common/TrustStrip";
 
 // SCAT(School and College Ability Test) 문의에만 카카오톡으로 직접 전달하는
 // 비공개 구성·가격표입니다. 홈/헤더/푸터/사이트맵 어디에도 연결하지 않으며,
@@ -88,6 +89,7 @@ export default function QuoteScatExamPage() {
           레벨(Elementary/Intermediate/Advanced)에 관계없이 분량별 단가는 동일합니다. 정답과 한글 상세
           해설이 포함됩니다.
         </p>
+        <TrustStrip />
       </section>
 
       {/* SCAT 단어장 — 본 교재와 별도 판매하는 보조 상품 */}

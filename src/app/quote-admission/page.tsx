@@ -1,6 +1,7 @@
 import { Check, MessageCircle, Compass, Star, Gem } from "lucide-react";
 import { siteConfig } from "@/data/site";
 import { pricingTiers, formatKRW } from "../admission-full-package/data";
+import TrustStrip from "@/components/common/TrustStrip";
 
 // 카카오톡 상담사가 "Admission Full Package 가격 물어볼 때" 직접 링크로만
 // 전달하는 비공개 가격 안내 페이지입니다. 공개 페이지(/admission-full-package)
@@ -119,6 +120,7 @@ export default function QuoteAdmissionPage() {
         페이지 수나 시험 개수로 가격이 결정되는 것이 아니라, 지원 학교의 평가 구조와 학생의 현재 수준에 따라
         준비 범위가 달라집니다. 정확한 구성·가격은 상담에서 확정됩니다.
       </p>
+      <TrustStrip />
 
       {/* 3. CTA */}
       <div className="mt-[72px] border-t border-ivory-300 pt-10 text-center">

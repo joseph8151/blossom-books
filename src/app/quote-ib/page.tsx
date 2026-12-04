@@ -8,6 +8,7 @@ import MiniPacksSection from "./components/MiniPacksSection";
 import ExtendedLineSection from "./components/ExtendedLineSection";
 import InquiryForm from "./components/InquiryForm";
 import IbFaqSection from "./components/IbFaqSection";
+import TrustStrip from "@/components/common/TrustStrip";
 
 // 카카오톡 상담사가 고객에게 "IB 문의"일 때 직접 링크로만 전달하는 비공개
 // 구성·가격표입니다. 홈/헤더/푸터/사이트맵 어디에도 연결하지 않으며,
@@ -34,6 +35,7 @@ export default function QuoteIbPage() {
     <div className="mx-auto max-w-[880px] px-5 py-14 lg:px-8 lg:py-20">
       <Hero />
       <SubjectGrid />
+      <TrustStrip />
       <MockTestSection />
       <CoreGuidesSection />
       <MiniPacksSection />

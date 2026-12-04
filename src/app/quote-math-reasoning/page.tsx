@@ -3,6 +3,7 @@ import { siteConfig } from "@/data/site";
 import { volumeOptions, formatKRW } from "@/data/pricing";
 import { products } from "@/data/products";
 import SamplePreviewButton from "@/components/books/SamplePreviewButton";
+import TrustStrip from "@/components/common/TrustStrip";
 
 // 사고력 수학학원 전용으로 카카오톡 상담에서 직접 전달하는 비공개
 // 구성·가격표입니다. 홈/헤더/푸터/사이트맵/다른 /quote-* 페이지 어디와도
@@ -78,6 +79,7 @@ export default function QuoteMathReasoningPage() {
           단순 계산이 아닌 규칙 찾기·도형/공간 감각·수 감각 중심 사고력 문제로 구성되며, 정답과 한글
           상세 해설이 포함됩니다.
         </p>
+        <TrustStrip />
       </section>
 
       {/* 2.5. 사고력 수학 연산 드릴북 — 본 교재와 별도 판매하는 보조 상품 */}

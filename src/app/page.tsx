@@ -33,6 +33,7 @@ import HowToOrder from "@/components/home/HowToOrder";
 import ConsultationCTA from "@/components/home/ConsultationCTA";
 import FAQSection from "@/components/home/FAQSection";
 import FinalCTA from "@/components/home/FinalCTA";
+import TrustStrip from "@/components/common/TrustStrip";
 
 // 홈페이지는 상품 발견·구매 전환 중심 퍼널로 구성합니다.
 // Hero → 카테고리 → Best Sellers → Preview → 문제 해결 → Reviews →
@@ -44,6 +45,11 @@ export default function HomePage() {
     <>
       {/* 상품 발견 — 무엇을 파는지, 가격이 얼마인지 바로 이해 */}
       <HeroSection />
+      <section className="border-b border-navy-800/12 bg-ivory-100">
+        <div className="mx-auto max-w-7xl px-5 lg:px-8">
+          <TrustStrip />
+        </div>
+      </section>
       <CoreCategories />
       <MoreCategories />
       <CountryPrograms />

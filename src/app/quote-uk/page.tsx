@@ -2,6 +2,7 @@ import { MessageCircle } from "lucide-react";
 import { siteConfig } from "@/data/site";
 import { volumeOptions, formatKRW } from "@/data/pricing";
 import SubjectChips from "./SubjectChips";
+import TrustStrip from "@/components/common/TrustStrip";
 
 // 영국 교과과정(Year 1–11, GCSE, A-level) 및 입학시험(11+, ISEB, UKiset)
 // 문의에만 카카오톡으로 직접 전달하는 비공개 구성·가격표입니다. /quote-us와
@@ -79,6 +80,7 @@ export default function QuoteUkPage() {
         <p className="mt-1.5 text-[12px] leading-relaxed text-charcoal-600/80">
           유형 1개만 필요하거나 유형 2개를 믹스하고 싶으시면 카카오톡으로 문의해 주세요.
         </p>
+        <TrustStrip />
       </section>
 
       {/* 영국교과 영단어장 — 본 교재와 별도 판매하는 보조 상품 */}
