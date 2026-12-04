@@ -68,7 +68,7 @@ export default function MoreCategories() {
               href={siteConfig.kakaoChannelUrl}
               target="_blank"
               rel="noreferrer"
-              className="inline-flex min-h-[46px] items-center justify-center gap-2 bg-navy-900 px-6 text-[13.5px] font-medium text-ivory-100 transition-colors hover:bg-navy-800"
+              className="inline-flex min-h-[46px] items-center justify-center gap-2 bg-navy-900 px-6 text-[13.5px] font-medium text-ivory-100 transition-colors hover:bg-navy-800 btn-noble"
             >
               <MessageCircle size={15} />
               찾는 시험 상담하기

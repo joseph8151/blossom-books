@@ -32,7 +32,7 @@ export default function ConsultationCTA() {
             href={siteConfig.kakaoChannelUrl}
             target="_blank"
             rel="noreferrer"
-            className="mt-8 inline-flex items-center gap-2.5 bg-navy-900 px-8 py-4 text-[15px] font-medium text-ivory-100 shadow-soft transition-all hover:-translate-y-0.5 hover:bg-navy-800 hover:shadow-lift"
+            className="mt-8 inline-flex items-center gap-2.5 bg-navy-900 px-8 py-4 text-[15px] font-medium text-ivory-100 shadow-soft transition-all hover:-translate-y-0.5 hover:bg-navy-800 hover:shadow-lift btn-noble"
           >
             <MessageCircle size={18} />
             카카오톡으로 교재 상담하기

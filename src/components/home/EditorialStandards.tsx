@@ -45,7 +45,7 @@ export default function EditorialStandards() {
         </div>
 
         {/* 상세 해설 강조 */}
-        <div className="mt-14 border border-navy-800/15 bg-navy-950 p-8 text-ivory-100 lg:p-10">
+        <div className="mt-14 border border-navy-800/15 bg-navy-950 p-8 text-ivory-100 lg:p-10 grain">
           <FileCheck2 size={24} className="text-brass-400" strokeWidth={1.8} />
           <p className="mt-4 font-label text-[11px] uppercase tracking-[0.16em] text-brass-400">
             Detailed Answer &amp; Explanation

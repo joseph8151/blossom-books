@@ -38,7 +38,7 @@ export default function LevelAssessment() {
           <div className="flex flex-wrap gap-3">
             <Link
               href="/books?track=level-test"
-              className="group inline-flex shrink-0 items-center gap-2 bg-navy-900 px-6 py-3.5 text-[14px] font-medium text-ivory-100 shadow-soft transition-all hover:-translate-y-0.5 hover:bg-navy-800 hover:shadow-lift"
+              className="group inline-flex shrink-0 items-center gap-2 bg-navy-900 px-6 py-3.5 text-[14px] font-medium text-ivory-100 shadow-soft transition-all hover:-translate-y-0.5 hover:bg-navy-800 hover:shadow-lift btn-noble"
             >
               레벨테스트 문제집 찾기
               <ArrowRight size={16} className="transition-transform group-hover:translate-x-0.5" />
