@@ -28,7 +28,7 @@ export default function WishlistPage() {
           </p>
           <Link
             href="/books"
-            className="group mt-6 inline-flex items-center gap-2 bg-navy-900 px-6 py-3 text-[13.5px] font-medium text-ivory-100 transition-colors hover:bg-navy-800"
+            className="group mt-6 inline-flex items-center gap-2 bg-navy-900 px-6 py-3 text-[13.5px] font-medium text-ivory-100 transition-colors hover:bg-navy-800 btn-noble"
           >
             교재 둘러보기
             <ArrowRight size={15} className="transition-transform group-hover:translate-x-0.5" />
@@ -49,7 +49,7 @@ export default function WishlistPage() {
                 href={siteConfig.kakaoChannelUrl}
                 target="_blank"
                 rel="noreferrer"
-                className="inline-flex items-center gap-2 bg-navy-900 px-6 py-3 text-[13.5px] font-medium text-ivory-100 transition-colors hover:bg-navy-800"
+                className="inline-flex items-center gap-2 bg-navy-900 px-6 py-3 text-[13.5px] font-medium text-ivory-100 transition-colors hover:bg-navy-800 btn-noble"
               >
                 <MessageCircle size={15} /> 카카오톡 상담
               </a>

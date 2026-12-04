@@ -11,7 +11,7 @@ const reviewed = [
 
 export default function EditorialStandardSeal() {
   return (
-    <div className="border border-navy-800/15 bg-navy-950 p-7 text-ivory-100 lg:p-8">
+    <div className="border border-navy-800/15 bg-navy-950 p-7 text-ivory-100 lg:p-8 grain">
       <div className="flex items-center gap-2.5">
         <ShieldCheck size={22} className="text-brass-400" strokeWidth={1.8} />
         <p className="font-label text-[11px] uppercase tracking-[0.18em] text-brass-400">

@@ -108,7 +108,7 @@ export default function TransparencyPage() {
       </section>
 
       {/* What We Don't Promise */}
-      <section className="border-b border-navy-800/12 bg-navy-950 py-16 text-ivory-100 lg:py-20">
+      <section className="border-b border-navy-800/12 bg-navy-950 py-16 text-ivory-100 lg:py-20 grain">
         <div className="mx-auto max-w-4xl px-5 lg:px-8">
           <h2 className="font-display text-[24px] font-semibold sm:text-[27px]">What We Don&apos;t Promise</h2>
           <ul className="mt-6 space-y-3">
@@ -154,7 +154,7 @@ export default function TransparencyPage() {
               href={siteConfig.kakaoChannelUrl}
               target="_blank"
               rel="noreferrer"
-              className="inline-flex items-center gap-2 bg-navy-900 px-6 py-3 text-[13.5px] font-medium text-ivory-100 transition-colors hover:bg-navy-800"
+              className="inline-flex items-center gap-2 bg-navy-900 px-6 py-3 text-[13.5px] font-medium text-ivory-100 transition-colors hover:bg-navy-800 btn-noble"
             >
               <MessageCircle size={15} /> 공식 카카오톡 문의
             </a>
