@@ -113,6 +113,13 @@ export default function HeroSection() {
               실제 문항 샘플 보기
             </Link>
           </div>
+          <Link
+            href="/prep"
+            className="mt-4 inline-flex items-center gap-1.5 text-[13px] font-medium text-navy-900 underline decoration-brass-500/50 decoration-2 underline-offset-4 hover:decoration-brass-500"
+          >
+            시험별 가이드 보기
+            <ArrowRight size={13} />
+          </Link>
         </div>
 
         {/* 우측 — 표지 + 펼친 문제 페이지 플랫레이 */}
