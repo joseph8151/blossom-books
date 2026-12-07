@@ -11,7 +11,7 @@ import MissingBookCTA from "@/components/common/MissingBookCTA";
 import { trackEvent } from "@/lib/analytics";
 import { countryPrograms } from "@/data/countryPrograms";
 import { siteConfig } from "@/data/site";
-import { ArrowRight, MessageCircle } from "lucide-react";
+import { ArrowRight, MessageCircle, ChevronDown } from "lucide-react";
 
 // countryPrograms(나라별)에 더해, 레벨테스트·공인시험 상담표로도 바로 연결합니다.
 // 이 href들은 전부 카카오 상담사가 고객에게 직접 전달하는 비공개 /quote-*
@@ -19,11 +19,41 @@ import { ArrowRight, MessageCircle } from "lucide-react";
 // 카탈로그에서도 홈페이지 CountryPrograms 섹션과 동일하게 그 링크를 타지
 // 않고 전부 카카오톡 상담으로 보냅니다.
 const examPrograms = [
-  { title: "학원 레벨테스트 준비", desc: "영어·국어·수학 레벨테스트, 반 배정 시험 대비", href: "/quote" },
-  { title: "공인 영어 시험", desc: "OET·MET·CELBAN·PTE·SAT 등 공인·전문시험 대비", href: "/quote-exam" },
-  { title: "SR 테스트 리딩 레벨 대비", desc: "SR·STAR Reading이 요구하는 독해 유형 연습", href: "/quote#sr" },
-  { title: "AP 시험 대비", desc: "Calculus·Biology·Chemistry·Physics 등 AP 전 과목", href: "/quote-us#ap" },
-  { title: "IB 디플로마 대비", desc: "Math AA/AI·Biology·Chemistry·Economics 등 IB", href: "/quote-ib" },
+  {
+    title: "학원 레벨테스트 준비",
+    desc: "영어·국어·수학 레벨테스트, 반 배정 시험 대비",
+    href: "/quote",
+    detail:
+      "영어·국어·수학 레벨테스트와 반 배정 시험을 대비합니다. 학원마다 시험 유형이 달라, 지원 학원명과 학년을 확인한 뒤 Reading·Vocabulary·Grammar·Writing 등 필요한 영역만 골라 구성합니다.",
+  },
+  {
+    title: "공인 영어 시험",
+    desc: "OET·MET·CELBAN·PTE·SAT 등 공인·전문시험 대비",
+    href: "/quote-exam",
+    detail:
+      "OET·MET·CELBAN·PTE·SAT 등 직군별·목적별 공인 영어시험을 대비합니다. 응시 시험과 목표 점수를 확인한 뒤 영역별 문제와 모의 유형으로 구성합니다.",
+  },
+  {
+    title: "SR 테스트 리딩 레벨 대비",
+    desc: "SR·STAR Reading이 요구하는 독해 유형 연습",
+    href: "/quote#sr",
+    detail:
+      "SR(Reading Level) 준비의 핵심은 많이 읽는 것이 아니라 SR이 요구하는 독해 유형(Main Idea·Inference·Vocabulary in Context 등)에 익숙해지는 것입니다. 현재 SR 점수를 기준으로 단계적으로 구성합니다.",
+  },
+  {
+    title: "AP 시험 대비",
+    desc: "Calculus·Biology·Chemistry·Physics 등 AP 전 과목",
+    href: "/quote-us#ap",
+    detail:
+      "Calculus·Biology·Chemistry·Physics 등 AP 전 과목을 과목별 출제 범위와 FRQ(자유응답형) 유형까지 반영해 구성합니다. 해설은 영어 중심 + 한글 핵심 설명으로 제공됩니다.",
+  },
+  {
+    title: "IB 디플로마 대비",
+    desc: "Math AA/AI·Biology·Chemistry·Economics 등 IB",
+    href: "/quote-ib",
+    detail:
+      "Math AA/AI·Biology·Chemistry·Economics 등 IB 과목을 SL/HL과 현재 진도에 맞춰 Unit 단위로 맞춤 구성합니다.",
+  },
 ];
 
 const tracks: (CurriculumTrack | "all")[] = [
@@ -56,6 +86,41 @@ const materialFilters: { value: MaterialType | "all"; label: string }[] = [
 // 과목 필터 — 데이터에서 실제 등장하는 과목만 추출합니다.
 const subjects = ["all", ...Array.from(new Set(products.map((p) => p.subject)))];
 const difficulties: (number | "all")[] = ["all", 1, 2, 3, 4, 5];
+
+function ProgramCard({ program }: { program: { title: string; desc: string; detail: string } }) {
+  const [open, setOpen] = useState(false);
+  return (
+    <div className="flex flex-col border border-navy-800/12 bg-ivory-100">
+      <button
+        type="button"
+        onClick={() => setOpen((v) => !v)}
+        aria-expanded={open}
+        className="flex flex-col p-4 text-left transition-colors hover:bg-ivory-200/40"
+      >
+        <p className="font-display text-[14.5px] font-semibold text-navy-950">{program.title}</p>
+        <p className="mt-1.5 flex-1 text-[11.5px] leading-relaxed text-charcoal-600">{program.desc}</p>
+        <span className="mt-2.5 inline-flex items-center gap-1 font-label text-[10.5px] font-semibold uppercase tracking-[0.06em] text-brass-500">
+          {open ? "접기" : "자세히 보기"}
+          <ChevronDown size={12} className={`transition-transform ${open ? "rotate-180" : ""}`} />
+        </span>
+      </button>
+      {open && (
+        <div className="border-t border-navy-800/10 bg-ivory-200/25 p-4 pt-3.5">
+          <p className="text-[12px] leading-relaxed text-charcoal-700">{program.detail}</p>
+          <a
+            href={siteConfig.kakaoChannelUrl}
+            target="_blank"
+            rel="noreferrer"
+            className="btn-noble mt-3 inline-flex items-center gap-1.5 bg-navy-900 px-3.5 py-2 text-[11.5px] font-medium text-ivory-100 transition-colors hover:bg-navy-800"
+          >
+            <MessageCircle size={12} />
+            카카오톡으로 상담하기
+          </a>
+        </div>
+      )}
+    </div>
+  );
+}
 
 export default function BooksPage() {
   const [query, setQuery] = useState("");
@@ -134,23 +199,11 @@ export default function BooksPage() {
         </p>
       </div>
 
-      {/* 나라별 교과 과정 + 레벨테스트·공인시험 카드 */}
+      {/* 나라별 교과 과정 + 레벨테스트·공인시험 카드 — 클릭하면 바로 카카오톡으로
+          보내지 않고, 세부 설명을 먼저 펼쳐 보여준 뒤 카카오톡 CTA로 끝납니다. */}
       <div className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
         {[...countryPrograms, ...examPrograms].map((c) => (
-          <a
-            key={c.href}
-            href={siteConfig.kakaoChannelUrl}
-            target="_blank"
-            rel="noreferrer"
-            className="flex flex-col border border-navy-800/12 bg-ivory-100 p-4 transition-colors hover:border-navy-800/30"
-          >
-            <p className="font-display text-[14.5px] font-semibold text-navy-950">{c.title}</p>
-            <p className="mt-1.5 flex-1 text-[11.5px] leading-relaxed text-charcoal-600">{c.desc}</p>
-            <span className="mt-2.5 inline-flex items-center gap-1 text-[11.5px] font-medium text-navy-900">
-              <MessageCircle size={12} />
-              카카오톡으로 상담하기
-            </span>
-          </a>
+          <ProgramCard key={c.href} program={c} />
         ))}
       </div>
 
