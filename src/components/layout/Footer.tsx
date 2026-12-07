@@ -19,6 +19,7 @@ const linkGroups = [
     links: [
       { label: "교재 비교", href: "/compare" },
       { label: "학부모 가이드", href: "/learn" },
+      { label: "레벨테스트 대비", href: "/prep/level-test" },
       { label: "SR 대비", href: "/prep/sr" },
       { label: "MAP 대비", href: "/prep/map" },
       { label: "CAT4 대비", href: "/prep/cat4" },
