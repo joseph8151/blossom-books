@@ -240,7 +240,7 @@ export const products: Product[] = [
   {
     id: "grammar-g5-7-workbook",
     title: "Grammar G5–7 — Comprehensive Practice",
-    titleKo: "영문법 종합 문제집 (G5–7)",
+    titleKo: "초등고학년 영어학원 준비",
     track: "us-curriculum",
     subject: "Grammar",
     examOrCurriculum: "미국 교과과정 Grammar",

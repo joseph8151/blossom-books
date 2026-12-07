@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { MessageCircle } from "lucide-react";
 import { siteConfig } from "@/data/site";
+import CatalogSearch from "./CatalogSearch";
 
 // 7개 핵심 서비스는 모두 동등하게 중요합니다 — 특정 카드만 강조하지 않습니다.
 // 클릭하면 다른 페이지로 이동하지 않고, 카드 바로 아래에 상세 패널이
@@ -245,6 +246,8 @@ export default function CoreCategories() {
             학년보다 현재 레벨과 목표 학원·시험 유형에 먼저 맞춰 시작합니다.
           </p>
         </div>
+
+        <CatalogSearch />
 
         <div className="mt-12 grid gap-5 lg:grid-cols-3 lg:items-start">
           {categories.map((c) => (
