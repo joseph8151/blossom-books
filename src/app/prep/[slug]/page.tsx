@@ -6,6 +6,7 @@ import { products } from "@/data/products";
 import { siteConfig } from "@/data/site";
 import ProductCard from "@/components/books/ProductCard";
 import PrepVolumePricing from "@/components/common/PrepVolumePricing";
+import GradeSubjectExplorer from "@/components/common/GradeSubjectExplorer";
 
 export function generateStaticParams() {
   return prepTracks.map((t) => ({ slug: t.slug }));
@@ -102,6 +103,22 @@ export default async function PrepLandingPage({ params }: { params: Promise<{ sl
           </div>
         </div>
       </section>
+
+      {/* 학년별 과목 탐색기 */}
+      {t.gradeSubjects && t.gradeSubjects.length > 0 && (
+        <section className="border-b border-navy-800/12 bg-ivory-100 py-16 lg:py-20">
+          <div className="mx-auto max-w-5xl px-5 lg:px-8">
+            <span className="eyebrow">By Grade</span>
+            <h2 className="mt-4 font-display text-[24px] font-semibold text-navy-950 sm:text-[28px]">
+              학년별로 보기
+            </h2>
+            <p className="mt-2 text-[14px] text-charcoal-600">학년을 선택하면 해당 학년의 과목별 단원을 확인할 수 있습니다.</p>
+            <div className="mt-8">
+              <GradeSubjectExplorer gradeSubjects={t.gradeSubjects} />
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* 왜 블러섬북스인가 */}
       {t.whyUs && t.whyUs.length > 0 && (
