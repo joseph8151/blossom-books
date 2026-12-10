@@ -14,6 +14,7 @@ export interface PrepTrack {
   booksTrack?: string; // /books?track= 필터
   srPricing?: boolean; // true면 분량/가격 섹션에 SR 전용(150/200/300P) 가격을 보여줍니다.
   whyUs?: { heading: string; body: string }[]; // "왜 블러섬북스인가" 섹션 — 지정한 트랙에만 노출됩니다.
+  gradeSubjects?: { grade: string; subjects: { subject: string; topics: string[] }[] }[]; // 학년 선택형 과목 탐색기 — 지정한 트랙에만 노출됩니다.
 }
 
 export const prepTracks: PrepTrack[] = [
@@ -408,20 +409,22 @@ export const prepTracks: PrepTrack[] = [
   {
     slug: "us-curriculum",
     name: "US School Curriculum Prep",
-    ko: "미국 교과과정 (G1–G12)",
+    ko: "미국 교과과정 (유치원~G12)",
     intro:
-      "미국 교과과정은 주(state)·학군마다 세부 기준은 다르지만, Common Core를 기반으로 학년별 성취기준이 비교적 명확합니다. Blossom Books는 학년이 아니라 현재 진도와 과목(영어·수학)을 기준으로 개념서+문제집+해설집을 구성합니다.",
+      "미국 교과과정은 주(state)·학군마다 세부 기준은 다르지만, Common Core를 기반으로 학년별 성취기준이 비교적 명확합니다. 유치원(K)부터 고등학교 12학년(G12)까지 영어·수학·과학·사회 전 과목을 다루며, Blossom Books는 학년이 아니라 현재 진도와 과목을 기준으로 개념서+문제집+해설집을 구성합니다.",
     forWhom: [
-      "미국 교과과정 기반 학교에 재학 중인 학생",
+      "미국 교과과정 기반 학교에 재학 중인 학생(유치원~12학년)",
       "진도를 보충하거나 선행하려는 학생",
-      "학기 중 특정 단원만 집중 보강하고 싶은 학생",
+      "학기 중 특정 과목·단원만 집중 보강하고 싶은 학생",
     ],
     areas: [
-      { area: "English", items: ["Grammar", "Reading Comprehension", "Writing"] },
-      { area: "Math", items: ["Pre-Algebra", "Algebra 1", "Algebra 2", "Geometry", "Precalculus", "Calculus"] },
+      { area: "English Language Arts (K–12)", items: ["Phonics & Early Reading (K–2)", "Reading Comprehension", "Grammar", "Vocabulary", "Writing & Composition"] },
+      { area: "Math (K–12)", items: ["Elementary Arithmetic (K–5)", "Pre-Algebra", "Algebra 1", "Algebra 2", "Geometry", "Precalculus", "Calculus"] },
+      { area: "Science (K–12)", items: ["Elementary Science (K–5)", "Life Science", "Earth & Space Science", "Biology", "Chemistry", "Physics"] },
+      { area: "Social Studies (K–12)", items: ["Elementary Social Studies (K–5)", "World History", "US History", "Geography", "Civics & Government", "Economics"] },
     ],
     howWePrepare:
-      "학년이 아니라 현재 배우고 있는 단원과 수준을 확인한 뒤, 개념 설명과 단계별 문제, 해설집으로 구성합니다. Algebra·Geometry 등 수학은 학년과 무관하게 현재 진도 기준으로 제작합니다.",
+      "학년이 아니라 현재 배우고 있는 과목과 단원, 수준을 확인한 뒤, 개념 설명과 단계별 문제, 해설집으로 구성합니다. 영어·수학은 바로 구매 가능한 기존 교재가 있고, 과학·사회 및 그 외 단원은 학년과 범위를 확인해 주문 제작으로 구성합니다.",
     steps: [
       "현재 재학 중인 학년과 과목, 진도를 확인합니다.",
       "무료 샘플로 난이도가 맞는지 확인합니다.",
@@ -431,10 +434,91 @@ export const prepTracks: PrepTrack[] = [
     ],
     faq: [
       { q: "특정 학교 교과서와 똑같나요?", a: "특정 교과서를 복제하지 않고, 미국 교과과정의 일반적인 학년별 성취기준을 분석해 독립적으로 제작합니다." },
+      { q: "과학·사회도 바로 구매 가능한 교재가 있나요?", a: "영어·수학은 바로 구매 가능한 기존 교재가 있습니다. 과학·사회는 학년과 단원을 확인한 뒤 주문 제작으로 구성해 드립니다." },
       { q: "AP도 여기서 준비하나요?", a: "AP는 별도 가이드(AP 시험 대비)에서 과목별로 더 자세히 안내합니다." },
     ],
     match: (p) => p.track === "us-curriculum",
     booksTrack: "us-curriculum",
+    gradeSubjects: [
+      { grade: "K", subjects: [
+        { subject: "English", topics: ["Phonics", "Sight Words", "Early Reading"] },
+        { subject: "Math", topics: ["Counting & Numbers", "Shapes", "Basic Addition"] },
+        { subject: "Science", topics: ["Five Senses", "Weather", "Living vs. Non-Living"] },
+        { subject: "Social Studies", topics: ["Community Helpers", "Family & Self"] },
+      ] },
+      { grade: "G1", subjects: [
+        { subject: "English", topics: ["Phonics", "Reading Fluency", "Sentence Writing"] },
+        { subject: "Math", topics: ["Addition & Subtraction", "Place Value", "Time & Money"] },
+        { subject: "Science", topics: ["Plants & Animals", "Seasons"] },
+        { subject: "Social Studies", topics: ["Rules & Rights", "Map Basics"] },
+      ] },
+      { grade: "G2", subjects: [
+        { subject: "English", topics: ["Reading Comprehension", "Grammar Basics", "Writing Prompts"] },
+        { subject: "Math", topics: ["2–3 Digit Addition/Subtraction", "Place Value", "Basic Fractions"] },
+        { subject: "Science", topics: ["Life Cycles", "Earth Materials"] },
+        { subject: "Social Studies", topics: ["Communities", "Geography Basics"] },
+      ] },
+      { grade: "G3", subjects: [
+        { subject: "English", topics: ["Reading Comprehension", "Grammar", "Paragraph Writing"] },
+        { subject: "Math", topics: ["Multiplication & Division", "Fractions", "Area & Perimeter"] },
+        { subject: "Science", topics: ["Life Science", "Physical Science Intro"] },
+        { subject: "Social Studies", topics: ["Local History", "Map Skills"] },
+      ] },
+      { grade: "G4", subjects: [
+        { subject: "English", topics: ["Reading Comprehension", "Grammar", "Essay Writing"] },
+        { subject: "Math", topics: ["Fractions & Decimals", "Multi-Digit Multiplication", "Geometry Basics"] },
+        { subject: "Science", topics: ["Energy & Forces", "Ecosystems"] },
+        { subject: "Social Studies", topics: ["State History", "Government Basics"] },
+      ] },
+      { grade: "G5", subjects: [
+        { subject: "English", topics: ["Reading Comprehension", "Grammar", "Narrative & Informative Writing"] },
+        { subject: "Math", topics: ["Fractions & Decimals", "Pre-Algebra Intro", "Volume"] },
+        { subject: "Science", topics: ["Earth & Space", "Matter"] },
+        { subject: "Social Studies", topics: ["US History Intro", "Geography"] },
+      ] },
+      { grade: "G6", subjects: [
+        { subject: "English", topics: ["Grammar", "Vocabulary", "Writing"] },
+        { subject: "Math", topics: ["Pre-Algebra", "Ratios & Proportions"] },
+        { subject: "Science", topics: ["Earth Science"] },
+        { subject: "Social Studies", topics: ["World History (Ancient Civilizations)", "Geography"] },
+      ] },
+      { grade: "G7", subjects: [
+        { subject: "English", topics: ["Grammar", "Reading Comprehension", "Essay Writing"] },
+        { subject: "Math", topics: ["Pre-Algebra", "Algebra 1 Intro"] },
+        { subject: "Science", topics: ["Life Science"] },
+        { subject: "Social Studies", topics: ["World History", "Civics Intro"] },
+      ] },
+      { grade: "G8", subjects: [
+        { subject: "English", topics: ["Grammar", "Literature", "Writing"] },
+        { subject: "Math", topics: ["Algebra 1"] },
+        { subject: "Science", topics: ["Physical Science"] },
+        { subject: "Social Studies", topics: ["US History"] },
+      ] },
+      { grade: "G9", subjects: [
+        { subject: "English", topics: ["Literature", "Composition"] },
+        { subject: "Math", topics: ["Algebra 1", "Geometry"] },
+        { subject: "Science", topics: ["Biology"] },
+        { subject: "Social Studies", topics: ["World History"] },
+      ] },
+      { grade: "G10", subjects: [
+        { subject: "English", topics: ["Literature", "Composition"] },
+        { subject: "Math", topics: ["Geometry", "Algebra 2"] },
+        { subject: "Science", topics: ["Chemistry"] },
+        { subject: "Social Studies", topics: ["US History"] },
+      ] },
+      { grade: "G11", subjects: [
+        { subject: "English", topics: ["American Literature", "Composition"] },
+        { subject: "Math", topics: ["Algebra 2", "Precalculus"] },
+        { subject: "Science", topics: ["Physics"] },
+        { subject: "Social Studies", topics: ["US Government", "Economics"] },
+      ] },
+      { grade: "G12", subjects: [
+        { subject: "English", topics: ["World Literature", "AP English (선택)"] },
+        { subject: "Math", topics: ["Precalculus", "Calculus (AP 선택)"] },
+        { subject: "Science", topics: ["AP Biology/Chemistry/Physics (선택)"] },
+        { subject: "Social Studies", topics: ["Economics", "Government", "AP 선택 과목"] },
+      ] },
+    ],
   },
   {
     slug: "uk",
