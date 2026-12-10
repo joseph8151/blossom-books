@@ -112,7 +112,7 @@ export default async function PrepLandingPage({ params }: { params: Promise<{ sl
             <h2 className="mt-4 font-display text-[24px] font-semibold text-navy-950 sm:text-[28px]">
               학년별로 보기
             </h2>
-            <p className="mt-2 text-[14px] text-charcoal-600">학년을 선택하면 해당 학년의 과목별 단원을 확인할 수 있습니다.</p>
+            <p className="mt-2 text-[14px] text-charcoal-600">학년과 과목을 선택하면 해당 과목의 세부 설명을 확인할 수 있습니다.</p>
             <div className="mt-8">
               <GradeSubjectExplorer gradeSubjects={t.gradeSubjects} />
             </div>
