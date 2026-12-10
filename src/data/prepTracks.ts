@@ -405,4 +405,182 @@ export const prepTracks: PrepTrack[] = [
     match: (p) => /OET/i.test(p.examOrCurriculum),
     booksTrack: "certified-exam",
   },
+  {
+    slug: "us-curriculum",
+    name: "US School Curriculum Prep",
+    ko: "미국 교과과정 (G1–G12)",
+    intro:
+      "미국 교과과정은 주(state)·학군마다 세부 기준은 다르지만, Common Core를 기반으로 학년별 성취기준이 비교적 명확합니다. Blossom Books는 학년이 아니라 현재 진도와 과목(영어·수학)을 기준으로 개념서+문제집+해설집을 구성합니다.",
+    forWhom: [
+      "미국 교과과정 기반 학교에 재학 중인 학생",
+      "진도를 보충하거나 선행하려는 학생",
+      "학기 중 특정 단원만 집중 보강하고 싶은 학생",
+    ],
+    areas: [
+      { area: "English", items: ["Grammar", "Reading Comprehension", "Writing"] },
+      { area: "Math", items: ["Pre-Algebra", "Algebra 1", "Algebra 2", "Geometry", "Precalculus", "Calculus"] },
+    ],
+    howWePrepare:
+      "학년이 아니라 현재 배우고 있는 단원과 수준을 확인한 뒤, 개념 설명과 단계별 문제, 해설집으로 구성합니다. Algebra·Geometry 등 수학은 학년과 무관하게 현재 진도 기준으로 제작합니다.",
+    steps: [
+      "현재 재학 중인 학년과 과목, 진도를 확인합니다.",
+      "무료 샘플로 난이도가 맞는지 확인합니다.",
+      "부족한 단원 위주로 문제집 분량을 정합니다.",
+      "해설집으로 오답을 복습합니다.",
+      "학기별로 다음 단원을 이어서 준비합니다.",
+    ],
+    faq: [
+      { q: "특정 학교 교과서와 똑같나요?", a: "특정 교과서를 복제하지 않고, 미국 교과과정의 일반적인 학년별 성취기준을 분석해 독립적으로 제작합니다." },
+      { q: "AP도 여기서 준비하나요?", a: "AP는 별도 가이드(AP 시험 대비)에서 과목별로 더 자세히 안내합니다." },
+    ],
+    match: (p) => p.track === "us-curriculum",
+    booksTrack: "us-curriculum",
+  },
+  {
+    slug: "uk",
+    name: "UK Curriculum & Entrance Exam Prep",
+    ko: "영국 교과과정 · 입학시험",
+    intro:
+      "영국 교과과정은 Key Stage(KS1–KS5)로 나뉘며, Year 6·Year 11(GCSE)·Year 13(A-level) 등 주요 전환 시점마다 평가 기준이 다릅니다. 사립학교 입학을 준비한다면 11+·ISEB·UKiset 같은 별도 입학시험도 함께 고려해야 합니다.",
+    forWhom: [
+      "영국 교과과정(또는 영국식 커리큘럼) 학교 재학생",
+      "GCSE·A-level 과목을 준비하는 학생",
+      "영국 사립학교 입학을 위해 11+·ISEB·UKiset을 준비하는 학생",
+    ],
+    areas: [
+      { area: "교과과정", items: ["Year 1–11 English·Maths", "GCSE 전 과목", "A-level"] },
+      { area: "입학시험", items: ["11+", "ISEB Common Pre-Test", "UKiset"] },
+    ],
+    howWePrepare:
+      "Key Stage와 목표 시험(GCSE·A-level 또는 11+·ISEB·UKiset)을 먼저 확인합니다. 교과 복습이 목적인지 입학시험 대비가 목적인지에 따라 문제 구성과 난이도를 다르게 설계합니다.",
+    steps: [
+      "현재 Year(학년)와 목표(교과 복습 또는 입학시험)를 확인합니다.",
+      "과목과 필요한 Key Stage 범위를 정합니다.",
+      "주문 제작으로 맞춤 개념서·문제집을 구성합니다.",
+      "해설집으로 복습하며 다음 단원을 이어갑니다.",
+    ],
+    faq: [
+      { q: "바로 구매 가능한 기존 교재가 있나요?", a: "영국 교과과정은 현재 전량 주문 제작으로 제공됩니다. 학년과 과목, 목표 시험을 알려주시면 제작 가능 여부와 일정을 안내해 드립니다." },
+      { q: "11+와 GCSE를 같이 준비할 수 있나요?", a: "목표 학년이 다르므로 각각 별도로 구성해 드립니다. 상담 시 자녀의 현재 학년을 알려주세요." },
+    ],
+    match: () => false,
+  },
+  {
+    slug: "ca",
+    name: "Canadian Curriculum Prep",
+    ko: "캐나다 교과과정",
+    intro:
+      "캐나다는 주(province)마다 교육과정이 다르며, 특히 상급 수학 과목명이 주별로 다릅니다(예: 온타리오주의 Advanced Functions, Calculus & Vectors). Grade와 주(province)를 확인한 뒤 해당 커리큘럼 기준으로 구성합니다.",
+    forWhom: [
+      "캐나다 교과과정 학교 재학생",
+      "주별 상급 수학 스트림을 준비하는 학생",
+      "학기 중 특정 단원을 보강하려는 학생",
+    ],
+    areas: [
+      { area: "교과과정", items: ["Grade 1–12 English", "Grade 1–12 Math"] },
+      { area: "상급 수학 스트림", items: ["Advanced Functions", "Calculus & Vectors", "주별 Pre-Calculus 11/12"] },
+    ],
+    howWePrepare:
+      "Grade와 거주 주(province)를 먼저 확인합니다. 주별로 교육과정과 상급 수학 과목명이 달라, 해당 주의 커리큘럼 기준에 맞춰 개념서와 문제집을 주문 제작으로 구성합니다.",
+    steps: [
+      "Grade와 거주 주(province)를 확인합니다.",
+      "과목과 필요한 단원 범위를 정합니다.",
+      "주문 제작으로 맞춤 교재를 구성합니다.",
+      "해설집으로 복습합니다.",
+    ],
+    faq: [
+      { q: "어느 주든 가능한가요?", a: "온타리오·BC 등 주요 주의 커리큘럼을 기준으로 제작 가능합니다. 거주 주를 알려주시면 가능 여부를 확인해 드립니다." },
+    ],
+    match: () => false,
+  },
+  {
+    slug: "au",
+    name: "Australian Curriculum Prep",
+    ko: "호주 교과과정",
+    intro:
+      "호주 교육과정(ACARA 기준)은 Foundation부터 Year 12까지 이어지며, 수학은 Year 11–12에서 Methods·Specialist 등 상급 스트림으로 나뉩니다. Year와 주(State)별 세부 기준을 확인한 뒤 구성합니다.",
+    forWhom: [
+      "호주 교과과정 학교 재학생",
+      "Methods·Specialist 등 상급 수학을 준비하는 학생",
+      "학기 중 특정 단원을 보강하려는 학생",
+    ],
+    areas: [
+      { area: "교과과정", items: ["Foundation–Year 12 English", "Foundation–Year 12 Maths"] },
+      { area: "상급 수학 스트림", items: ["Mathematical Methods", "Specialist Mathematics"] },
+    ],
+    howWePrepare:
+      "Year와 주(State), 과목을 확인한 뒤 호주 교육과정 기준 성취기준에 맞춰 개념서와 문제집을 주문 제작으로 구성합니다.",
+    steps: [
+      "Year와 주(State)를 확인합니다.",
+      "과목과 필요한 단원을 정합니다.",
+      "주문 제작으로 교재를 구성합니다.",
+      "해설집으로 복습합니다.",
+    ],
+    faq: [
+      { q: "주(State)마다 차이가 있나요?", a: "호주는 국가 교육과정(ACARA)을 기본으로 하되 주별 세부 운영에 차이가 있습니다. 재학 중인 주를 알려주시면 확인 후 안내해 드립니다." },
+    ],
+    match: () => false,
+  },
+  {
+    slug: "ib",
+    name: "IB Diploma Prep",
+    ko: "IB 디플로마",
+    intro:
+      "IB(International Baccalaureate) Diploma는 과목마다 SL(Standard Level)과 HL(Higher Level)로 난이도가 나뉘고, 평가 방식도 과목별로 다릅니다. 과목·SL/HL·현재 진도를 확인한 뒤 필요한 Unit만 맞춤 구성합니다.",
+    forWhom: [
+      "IB Diploma Programme(DP) 재학생",
+      "특정 과목만 집중 보강하려는 학생",
+      "SL에서 HL로(또는 그 반대로) 전환을 고려하는 학생",
+    ],
+    areas: [
+      { area: "Math", items: ["Math AA (Analysis & Approaches)", "Math AI (Applications & Interpretation)"] },
+      { area: "Sciences", items: ["Biology", "Chemistry", "Physics"] },
+      { area: "기타", items: ["Economics", "Business Management"] },
+    ],
+    howWePrepare:
+      "과목·SL/HL 구분과 현재 진도를 확인한 뒤, 필요한 Unit 단위로 개념서와 문제집을 주문 제작으로 구성합니다. IA(내부평가)·EE(소논문)는 교재가 아닌 가이드 형태로 별도 안내합니다.",
+    steps: [
+      "과목과 SL/HL 수준을 확인합니다.",
+      "현재 진도(Unit)를 확인합니다.",
+      "주문 제작으로 Unit 단위 교재를 구성합니다.",
+      "해설집으로 복습하며 다음 Unit을 이어갑니다.",
+    ],
+    faq: [
+      { q: "IA·EE도 도와주나요?", a: "IA(내부평가)·EE(소논문)는 문제집 형태가 아니라 별도 가이드로 안내해 드립니다. 상담 시 필요한 지원 범위를 말씀해 주세요." },
+      { q: "SL과 HL 중 뭘 선택해야 하나요?", a: "현재 성적과 목표 대학 요건에 따라 달라집니다. 상담을 통해 안내해 드립니다." },
+    ],
+    match: () => false,
+  },
+  {
+    slug: "certified-exam",
+    name: "Certified & Professional English Exam Prep",
+    ko: "공인 영어 시험 · 전문시험",
+    intro:
+      "OET·MET·TOEFL Junior·TOEIC Bridge·SPA·TEPS Speaking 등 직군별·목적별 공인 영어시험을 대비합니다. 시험마다 평가 영역과 채점 기준이 달라, 응시 시험과 목표 점수를 확인한 뒤 맞춤 구성합니다.",
+    forWhom: [
+      "간호사 등 의료 전문직으로 OET를 준비하는 응시자",
+      "이민·정착 목적으로 MET 등 공인시험을 준비하는 응시자",
+      "학교·기관에서 요구하는 공인시험 점수가 필요한 학생",
+    ],
+    areas: [
+      { area: "의료 전문직", items: ["OET (Nursing 등)"] },
+      { area: "이민·정착", items: ["MET (Michigan English Test)"] },
+      { area: "주니어·학생용", items: ["TOEFL Junior", "TOEIC Bridge"] },
+      { area: "기타 전문·사내 시험", items: ["SPA", "TEPS Speaking"] },
+    ],
+    howWePrepare:
+      "응시 시험과 목표 점수(또는 등급)를 확인한 뒤, 해당 시험의 영역별 문제와 실전 모의 유형으로 구성합니다. 직군별 시험(OET 등)은 실제 업무 상황에 맞춘 지문과 상황극 중심으로 제작합니다.",
+    steps: [
+      "응시 예정 시험과 목표 점수를 확인합니다.",
+      "무료 샘플로 난이도를 확인합니다.",
+      "약한 영역 위주로 반복 연습합니다.",
+      "실전처럼 전 영역을 모의로 풀어봅니다.",
+    ],
+    faq: [
+      { q: "SAT·TOEFL·IELTS도 여기서 준비하나요?", a: "SAT·TOEFL·IELTS는 각각 별도 가이드에서 더 자세히 안내합니다. 이 페이지는 OET·MET·TOEFL Junior 등 그 외 공인·전문시험을 다룹니다." },
+      { q: "CELBAN·PTE도 준비 가능한가요?", a: "네, 목록에 없는 공인시험도 상담을 통해 준비 가능 여부를 확인해 드립니다." },
+    ],
+    match: (p) => p.track === "certified-exam",
+    booksTrack: "certified-exam",
+  },
 ];
