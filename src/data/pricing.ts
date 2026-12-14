@@ -127,6 +127,71 @@ export const srVolumes: VolumeOption[] = [
   },
 ];
 
+// MAP Growth 전용 할인가 — quote-international-school(카카오톡 전용 비공개
+// 견적 페이지)의 MapSection에서만 사용합니다. 공개 /books 상품
+// (map-growth-workbook)의 기본 가격(volumeOptions)에는 영향을 주지
+// 않습니다. 100P를 ₩150,000으로 낮추고, 나머지 60/200/300P도 모두
+// 동일하게 ₩40,000씩 할인해 분량별 가격 차이(균형)를 그대로 유지합니다.
+export const mapVolumes: VolumeOption[] = [
+  {
+    pages: 60,
+    label: "60P",
+    priceKRW: 110000,
+    priceUSD: 81,
+    tier: "Quick Check",
+    tierKo: "빠른 핵심 점검",
+    duration: "시험 직전 · 초단기",
+    forWhom: [
+      "시험이 며칠 앞으로 다가온 학생",
+      "핵심 유형만 아주 짧게 확인하고 싶은 학생",
+      "본 교재 전 맛보기로 시작하고 싶은 경우",
+    ],
+  },
+  {
+    pages: 100,
+    label: "100P",
+    priceKRW: 150000,
+    priceUSD: 110,
+    tier: "Essential Prep",
+    tierKo: "핵심 유형 빠르게",
+    duration: "시험 임박 · 단기",
+    forWhom: [
+      "시험까지 시간이 많지 않은 학생",
+      "주요 유형을 빠르게 확인하고 싶은 학생",
+      "특정 영역을 단기간 보완하고 싶은 학생",
+    ],
+  },
+  {
+    pages: 200,
+    label: "200P",
+    priceKRW: 250000,
+    priceUSD: 183,
+    tier: "Complete Prep",
+    tierKo: "충분한 실전 대비",
+    badge: "RECOMMENDED",
+    duration: "약 2–4주 표준 준비",
+    forWhom: [
+      "시험 유형을 충분히 연습하고 싶은 학생",
+      "기본적인 실전 대비가 필요한 학생",
+      "여러 유형을 균형 있게 연습하고 싶은 학생",
+    ],
+  },
+  {
+    pages: 300,
+    label: "300P",
+    priceKRW: 350000,
+    priceUSD: 256,
+    tier: "Intensive Prep",
+    tierKo: "집중 반복·심화",
+    duration: "4주 이상 · 심화 준비",
+    forWhom: [
+      "시험 전 충분한 문제량이 필요한 학생",
+      "여러 영역의 반복 학습이 필요한 학생",
+      "보다 집중적인 Prep이 필요한 학생",
+    ],
+  },
+];
+
 // 퀵 에디션(Quick Edition) — 레벨테스트 과목별 분리 견적(영어·국어·수학,
 // quote-level-test-*)과 메인 홈페이지 프로모션에서 노출하는 소분량
 // 구성입니다. 전 영역을 다 담기보다 레벨테스트에서 가장 자주 나오는

@@ -3,14 +3,15 @@
 import { useState } from "react";
 import { MessageCircle } from "lucide-react";
 import { siteConfig } from "@/data/site";
-import { flexibleVolumes, formatKRW } from "@/app/quote/data";
+import { formatKRW } from "@/app/quote/data";
+import { mapVolumes } from "@/data/pricing";
 import MapVocabSamples from "./MapVocabSamples";
 
 type Area = "English" | "Math";
 type Stage = "STANDARD" | "ADVANCED";
 
 const AREAS: Area[] = ["English", "Math"];
-const VOLUMES = flexibleVolumes.filter((v) => v.pages === 60 || v.pages === 100 || v.pages === 200 || v.pages === 300); // MAP는 60/100/200/300P 판매
+const VOLUMES = mapVolumes; // MAP 전용 할인가 — 60/100/200/300P
 
 const chipCls =
   "flex-1 border border-ivory-300 bg-white px-3 py-2 text-center text-[12.5px] font-medium text-navy-900 transition-colors hover:border-navy-900";
