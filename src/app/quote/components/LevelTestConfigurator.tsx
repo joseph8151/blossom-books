@@ -5,16 +5,17 @@ import { MessageCircle } from "lucide-react";
 import { siteConfig } from "@/data/site";
 import { flexibleVolumes, formatKRW } from "../data";
 
-type Volume = 40 | 60 | 100 | 200 | 300;
+type Volume = 20 | 40 | 60 | 100 | 200 | 300;
 type Stage = "STANDARD" | "ADVANCED";
 
-const volumes: Volume[] = [40, 60, 100, 200, 300];
+const volumes: Volume[] = [20, 40, 60, 100, 200, 300];
 
 // 분량(문제량)과 난이도는 서로 다른 축입니다. 이 매트릭스는 "같은 분량, 다른
 // 난이도"를 짧은 문장으로 설명할 뿐, 페이지 수가 곧 난이도라는 뜻이 아닙니다.
-// 40P는 공용 단가표(flexibleVolumes)에 없는 이 페이지 전용 최소 분량이라
+// 20P·40P는 공용 단가표(flexibleVolumes)에 없는 이 페이지 전용 소분량이라
 // priceOf에서 별도로 처리합니다.
 const stageCopy: Record<Volume, { standard: string; advanced: string }> = {
+  20: { standard: "가장 짧고 빠른 맛보기 점검", advanced: "가장 짧고 빠른 맛보기 심화 점검" },
   40: { standard: "가장 짧고 빠른 핵심 점검", advanced: "가장 짧고 빠른 심화 유형 점검" },
   60: { standard: "초단기 핵심 점검", advanced: "초단기 심화 유형 점검" },
   100: { standard: "핵심 유형 빠른 점검", advanced: "핵심 심화 유형 점검" },
@@ -32,7 +33,11 @@ export default function LevelTestConfigurator() {
   const [stage, setStage] = useState<Stage>("STANDARD");
   const [addBoth, setAddBoth] = useState(false);
 
-  const priceOf = (v: Volume) => (v === 40 ? 130000 : flexibleVolumes.find((x) => x.pages === v)!.priceKRW);
+  const priceOf = (v: Volume) => {
+    if (v === 20) return 90000;
+    if (v === 40) return 130000;
+    return flexibleVolumes.find((x) => x.pages === v)!.priceKRW;
+  };
 
   const result = useMemo(() => {
     const copy = stageCopy[volume];
@@ -71,7 +76,7 @@ export default function LevelTestConfigurator() {
         <p className="font-label text-[10px] uppercase tracking-[0.1em] text-charcoal-600/60">
           STEP 1 · 얼마나 많은 문제를 풀 것인가?{addBoth && " (STANDARD 분량)"}
         </p>
-        <div className="mt-2 flex gap-2">
+        <div className="mt-2 flex flex-wrap gap-2">
           {volumes.map((v) => (
             <button key={v} type="button" onClick={() => setVolume(v)} className={volume === v ? chipActiveCls : chipCls}>
               {v}P
@@ -115,7 +120,7 @@ export default function LevelTestConfigurator() {
             <p className="font-label text-[10px] uppercase tracking-[0.1em] text-charcoal-600/60">
               ADVANCED 분량 (STANDARD와 다르게 선택할 수 있습니다)
             </p>
-            <div className="mt-2 flex gap-2">
+            <div className="mt-2 flex flex-wrap gap-2">
               {volumes.map((v) => (
                 <button
                   key={v}
