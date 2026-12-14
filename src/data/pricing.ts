@@ -127,24 +127,38 @@ export const srVolumes: VolumeOption[] = [
   },
 ];
 
-// 퀵버전(Quick Version) — 레벨테스트 과목별 분리 견적(영어·국어·수학,
-// quote-level-test-*)에서 기본 60/100/200/300P 라인 앞에 추가로 제공하는
-// 초소분량 구성입니다. 카톡 상담에서 "일단 가장 저렴하게 맛보고 싶다"는
-// 문의에 바로 안내할 수 있도록 20P 고정가로 둡니다.
-export const quickVersionOption: VolumeOption = {
-  pages: 20,
-  label: "20P",
-  priceKRW: 90000,
-  priceUSD: 66,
-  tier: "Quick Version",
-  tierKo: "퀵버전 맛보기",
-  duration: "당일~2일 내 아주 짧게",
-  forWhom: [
-    "일단 가장 저렴하게 맛보고 싶은 학부모",
-    "교재 스타일·난이도부터 빠르게 확인하고 싶은 경우",
-    "반 배정이 임박해 극히 짧게 점검만 필요한 경우",
-  ],
-};
+// 퀵 에디션(Quick Edition) — 레벨테스트 과목별 분리 견적(영어·국어·수학,
+// quote-level-test-*)과 메인 홈페이지 프로모션에서 노출하는 소분량
+// 구성입니다. 전 영역을 다 담기보다 레벨테스트에서 가장 자주 나오는
+// 핵심 유형만 엄선해 구성한 버전입니다.
+export const quickVersionOptions: VolumeOption[] = [
+  {
+    pages: 20,
+    label: "20P",
+    priceKRW: 90000,
+    priceUSD: 66,
+    tier: "Quick Edition",
+    tierKo: "엄선 퀵 에디션",
+    duration: "당일~2일 내 아주 짧게",
+    forWhom: [
+      "교재 스타일·난이도부터 먼저 확인하고 싶은 경우",
+      "반 배정이 임박해 핵심 유형만 짧게 점검하고 싶은 학생",
+    ],
+  },
+  {
+    pages: 40,
+    label: "40P",
+    priceKRW: 130000,
+    priceUSD: 95,
+    tier: "Quick Edition+",
+    tierKo: "엄선 퀵 에디션 플러스",
+    duration: "2~3일 내 짧게",
+    forWhom: [
+      "20P보다 조금 더 폭넓게 핵심 유형을 확인하고 싶은 경우",
+      "본 교재 전 단계로 연습량을 조금 더 늘리고 싶은 학생",
+    ],
+  },
+];
 
 // 진입(Starter) 상품 — 영어 레벨테스트 상품에만 제공하는 소분량 진입 구성
 export const starterOption: VolumeOption = {

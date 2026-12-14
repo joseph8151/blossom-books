@@ -21,6 +21,7 @@ import ResearchProcess from "@/components/home/ResearchProcess";
 import QualityFeatures from "@/components/home/QualityFeatures";
 import CollectionShowcase from "@/components/home/CollectionShowcase";
 import LevelAssessment from "@/components/home/LevelAssessment";
+import LevelTestQuickEdition from "@/components/home/LevelTestQuickEdition";
 import CurriculumMap from "@/components/home/CurriculumMap";
 import LevelTestStatement from "@/components/home/LevelTestStatement";
 import ExistingVsCustomSection from "@/components/home/ExistingVsCustomSection";
@@ -85,6 +86,7 @@ export default function HomePage() {
 
       {/* 시험별 상세 콘텐츠 */}
       <LevelAssessment />
+      <LevelTestQuickEdition />
       <CurriculumMap />
       <LevelTestStatement />
       <ExistingVsCustomSection />
