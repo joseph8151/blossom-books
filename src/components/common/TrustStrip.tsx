@@ -4,7 +4,7 @@ import { Zap, FileSearch, Wrench } from "lucide-react";
 // 실제로 보장 가능한 사실만 담은 신뢰 요소입니다. 환불은 결제(입금) 확인 즉시
 // 제작이 시작되어 불가하므로(정책 페이지 참조) 여기에 절대 포함하지 않습니다.
 const points = [
-  { icon: Zap, label: "결제 후 PDF 즉시 발송" },
+  { icon: Zap, label: "결제 후 PDF 순차 발송" },
   { icon: FileSearch, label: "구매 전 무료 샘플로 미리 확인" },
   { icon: Wrench, label: "저희 측 오류 확인 시 최대 2회 무료 수정" },
 ];

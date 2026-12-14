@@ -61,17 +61,20 @@ const links = [
   },
   {
     title: "영어 레벨테스트 (과목 분리)",
-    who: "영어 레벨테스트(G1–G6) 전용 · 20P·40P 퀵 에디션(9만~13만원) 포함 가격표 + 학년별 샘플 + 학원별 맞춤 레테 대비 단어장(100P/200P)",
+    who: "영어 레벨테스트(G1–G6) 전용 · 가격표 + 학년별 샘플 + 학원별 맞춤 레테 대비 단어장(100P/200P)",
+    badge: "20P 9만원 · 40P 13만원 퀵 에디션",
     url: "https://blossombooks.org/quote-level-test-english/",
   },
   {
     title: "국어 레벨테스트 (과목 분리)",
-    who: "국어 문해력 레벨테스트 전용 · 20P·40P 퀵 에디션(9만~13만원) 포함 가격표 + 샘플 + 학원별 맞춤 맞춤법·받아쓰기 드릴(100P/200P)",
+    who: "국어 문해력 레벨테스트 전용 · 가격표 + 샘플 + 학원별 맞춤 맞춤법·받아쓰기 드릴(100P/200P)",
+    badge: "20P 9만원 · 40P 13만원 퀵 에디션",
     url: "https://blossombooks.org/quote-level-test-korean/",
   },
   {
     title: "수학 레벨테스트 (과목 분리)",
-    who: "사고력 수학 레벨테스트(6~7세) 전용 · 20P·40P 퀵 에디션(9만~13만원) 포함 가격표 + 샘플 + 학원별 맞춤 연산 드릴북(100P/200P)",
+    who: "사고력 수학 레벨테스트(6~7세) 전용 · 가격표 + 샘플 + 학원별 맞춤 연산 드릴북(100P/200P)",
+    badge: "20P 9만원 · 40P 13만원 퀵 에디션",
     url: "https://blossombooks.org/quote-level-test-math/",
   },
   {
@@ -131,7 +134,7 @@ const links = [
   },
 ];
 
-function LinkRow({ title, who, url }: { title: string; who: string; url: string }) {
+function LinkRow({ title, who, badge, url }: { title: string; who: string; badge?: string; url: string }) {
   const [copied, setCopied] = useState(false);
 
   function handleCopy() {
@@ -144,15 +147,22 @@ function LinkRow({ title, who, url }: { title: string; who: string; url: string 
 
   return (
     <div className="border border-ivory-300 bg-white p-5 sm:p-6">
-      <a
-        href={url}
-        target="_blank"
-        rel="noreferrer"
-        className="group inline-flex items-center gap-1.5 font-display text-[16px] font-semibold text-navy-950 transition-colors hover:text-navy-700"
-      >
-        {title}
-        <ArrowUpRight size={15} className="text-charcoal-600/50 transition-colors group-hover:text-navy-700" />
-      </a>
+      <div className="flex flex-wrap items-center gap-2.5">
+        <a
+          href={url}
+          target="_blank"
+          rel="noreferrer"
+          className="group inline-flex items-center gap-1.5 font-display text-[16px] font-semibold text-navy-950 transition-colors hover:text-navy-700"
+        >
+          {title}
+          <ArrowUpRight size={15} className="text-charcoal-600/50 transition-colors group-hover:text-navy-700" />
+        </a>
+        {badge && (
+          <span className="border border-brass-500/40 bg-brass-500/10 px-2.5 py-1 font-label text-[10.5px] font-semibold uppercase tracking-[0.04em] text-brass-500">
+            {badge}
+          </span>
+        )}
+      </div>
       <p className="mt-1.5 text-[12.5px] leading-relaxed text-charcoal-600">{who}</p>
       <div className="mt-4 flex flex-col gap-2 sm:flex-row sm:items-center">
         <a

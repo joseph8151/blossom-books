@@ -69,7 +69,7 @@ export default function Footer() {
             </p>
             <div className="mt-5 flex flex-wrap gap-x-4 gap-y-1.5 text-[11.5px] text-ivory-200/55">
               <span>· 공식 카카오톡 구매 안내</span>
-              <span>· 결제 후 PDF 즉시 발송</span>
+              <span>· 결제 후 PDF 순차 발송</span>
             </div>
             <div className="mt-5 flex items-start gap-2 text-[12.5px] leading-relaxed text-ivory-200/65">
               <MapPin size={15} className="mt-0.5 shrink-0 text-brass-400" />
