@@ -23,8 +23,8 @@ const signals = [
   },
   {
     icon: FileDown,
-    title: "결제 후 PDF 즉시 발송",
-    body: "결제 확인 후 교재 PDF를 이메일로 바로 보내드립니다. 배송을 기다릴 필요가 없습니다.",
+    title: "결제 후 PDF 순차 발송",
+    body: "결제 확인 순서대로 교재 PDF를 이메일로 보내드립니다. 실물 배송을 기다릴 필요가 없습니다.",
   },
   {
     icon: FileText,
