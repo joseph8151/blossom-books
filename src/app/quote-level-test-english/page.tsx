@@ -1,6 +1,6 @@
 import { MessageCircle } from "lucide-react";
 import { siteConfig } from "@/data/site";
-import { volumeOptions, quickVersionOption, formatKRW } from "@/data/pricing";
+import { volumeOptions, quickVersionOptions, formatKRW } from "@/data/pricing";
 import { products } from "@/data/products";
 import SamplePreviewButton from "@/components/books/SamplePreviewButton";
 import EnglishVocabSamples from "./EnglishVocabSamples";
@@ -70,7 +70,7 @@ export default function QuoteLevelTestEnglishPage() {
       {/* 2. 가격표 */}
       <section className="mt-10">
         <h2 className="font-display text-[18px] font-semibold text-navy-950">분량·가격</h2>
-        <p className="mt-1.5 text-[12.5px] text-charcoal-600">20P(퀵버전) / 60P / 100P / 200P / 300P 중 선택하실 수 있습니다.</p>
+        <p className="mt-1.5 text-[12.5px] text-charcoal-600">20P / 40P(퀵 에디션) / 60P / 100P / 200P / 300P 중 선택하실 수 있습니다.</p>
         <div className="mt-4">
           <table className="w-full border-collapse">
             <thead>
@@ -80,10 +80,12 @@ export default function QuoteLevelTestEnglishPage() {
               </tr>
             </thead>
             <tbody>
-              <tr>
-                <td className={cellCls}>{quickVersionOption.label} 퀵버전 + 해설집</td>
-                <td className={cellCls}>{formatKRW(quickVersionOption.priceKRW)}</td>
-              </tr>
+              {quickVersionOptions.map((v) => (
+                <tr key={v.pages}>
+                  <td className={cellCls}>{v.label} 퀵 에디션 + 해설집</td>
+                  <td className={cellCls}>{formatKRW(v.priceKRW)}</td>
+                </tr>
+              ))}
               {volumeOptions.map((v) => (
                 <tr key={v.pages}>
                   <td className={cellCls}>{v.label} 문제집 + 해설집</td>
