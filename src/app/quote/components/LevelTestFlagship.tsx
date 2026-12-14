@@ -9,10 +9,13 @@ import TrustStrip from "@/components/common/TrustStrip";
 const trustPoints = ["학원별 유형 대응", "영어·국어·수학 선택", "구매 전 Sample 확인", "맞춤 유형 제작 가능"];
 
 // 페이지 수는 "문제량"입니다. 난이도(Standard/Advanced)와는 별개의 축이므로
-// 40/60/100/200/300P는 각각 Standard·Advanced를 선택할 수 있다는 점만 짧게 표시합니다.
-// 40P는 공용 단가표(flexibleVolumes)에는 없는 이 페이지 전용 최소 분량이며,
-// 다른 분량과 동일한 가격 공식(90,000 + 1,000 × 페이지)을 따릅니다.
+// 20/40/60/100/200/300P는 각각 Standard·Advanced를 선택할 수 있다는 점만 짧게
+// 표시합니다. 20P·40P는 공용 단가표(flexibleVolumes)에는 없는 이 페이지 전용
+// 소분량입니다. 40P는 다른 분량과 동일한 가격 공식(90,000 + 1,000 × 페이지)을
+// 따르지만, 20P는 "퀵 에디션" 프로모션가(₩90,000, pricing.ts의
+// quickVersionOptions와 동일)로 공식보다 낮게 책정했습니다.
 const volumeMeta: Record<number, { desc: string; hasLevels?: boolean }> = {
+  20: { desc: "가장 짧고 빠른 맛보기 점검", hasLevels: true },
   40: { desc: "가장 짧고 빠른 핵심 점검", hasLevels: true },
   60: { desc: "초단기 핵심 점검", hasLevels: true },
   100: { desc: "빠른 핵심 점검", hasLevels: true },
@@ -21,6 +24,7 @@ const volumeMeta: Record<number, { desc: string; hasLevels?: boolean }> = {
 };
 
 const volumeTiles: { pages: number; label: string; priceKRW: number }[] = [
+  { pages: 20, label: "20P", priceKRW: 90000 },
   { pages: 40, label: "40P", priceKRW: 130000 },
   ...flexibleVolumes.map((v) => ({
     pages: v.pages,
@@ -150,7 +154,7 @@ export default function LevelTestFlagship() {
 
         {/* 4-1. 구성·가격 — 페이지 수 4단(문제량). 난이도(Standard/Advanced)는 별도 축입니다 */}
         <div className="mt-10 sm:mt-12">
-          <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-5">
+          <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-6">
             {volumeTiles.map((v) => {
               const meta = volumeMeta[v.pages];
               return (
