@@ -113,6 +113,11 @@ const links = [
     url: "https://blossombooks.org/quote-international-school/",
   },
   {
+    title: "MAP Growth (과목 분리)",
+    who: "MAP Growth 전용 · 영어·수학 개별 구매(60P/100P/200P/300P) + 영어·수학 콤보(100P/200P/300P)",
+    url: "https://blossombooks.org/quote-map/",
+  },
+  {
     title: "사고력·영재 검사 · 경시대회",
     who: "SCAT · CogAT · NNAT · OLSAT · AMC · MATHCOUNTS · MOEMS 문의 고객",
     url: "https://blossombooks.org/quote-scat/",
