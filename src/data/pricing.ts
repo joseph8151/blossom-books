@@ -192,6 +192,15 @@ export const mapVolumes: VolumeOption[] = [
   },
 ];
 
+// MAP Growth 영어+수학 콤보 — quote-map 전용. 두 과목을 각각 동일 분량으로
+// 함께 구매할 때 적용되는 번들가입니다(예: 100P 콤보 = 영어 100P + 수학
+// 100P). 각 과목을 mapVolumes로 따로 구매하는 것보다 낮은 가격입니다.
+export const mapComboVolumes: { pages: number; label: string; priceKRW: number; priceUSD: number }[] = [
+  { pages: 100, label: "100P", priceKRW: 190000, priceUSD: 139 },
+  { pages: 200, label: "200P", priceKRW: 290000, priceUSD: 212 },
+  { pages: 300, label: "300P", priceKRW: 360000, priceUSD: 263 },
+];
+
 // 퀵 에디션(Quick Edition) — 레벨테스트 과목별 분리 견적(영어·국어·수학,
 // quote-level-test-*)과 메인 홈페이지 프로모션에서 노출하는 소분량
 // 구성입니다. 전 영역을 다 담기보다 레벨테스트에서 가장 자주 나오는
