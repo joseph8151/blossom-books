@@ -7,10 +7,14 @@ export { flexibleVolumes, formatKRW };
 export const SPECIAL_KRW = 390000;
 export const SPECIAL_ADD = 100000; // CAT4 Special = 해당 구성 금액 + 100,000
 
+// 2 Levels = 서로 다른 두 Level을 각 100P로 구성. 100P 단가(flexibleVolumes
+// 기준 ₩190,000)가 바뀌면 이 값들도 함께 갱신해야 합니다 — 과거 100P가
+// ₩150,000이던 시절 숫자(twoLevelsList: 300000)가 그대로 남아 있던 것을
+// 현재 단가 기준으로 바로잡았습니다(2 × ₩190,000, 10% 할인 적용).
 export const CAT4_PRICES = {
-  oneLevel: 150000,
-  twoLevelsList: 300000,
-  twoLevels: 270000, // 10% 할인가
+  oneLevel: 190000,
+  twoLevelsList: 380000,
+  twoLevels: 342000, // 10% 할인가
 };
 
 export const OOPT_PRICES = {
