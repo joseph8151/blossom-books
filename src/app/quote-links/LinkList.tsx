@@ -10,6 +10,11 @@ const links = [
     url: "https://blossombooks.org/quote-sr/",
   },
   {
+    title: "AR 레벨 리딩",
+    who: "AR(Accelerated Reader) 레벨별 리딩·챕터북 스타일 구성 · 20P 퀵 에디션 포함 가격표 · AR 어휘 연습(100P/200P)도 별도 판매",
+    url: "https://blossombooks.org/quote-ar/",
+  },
+  {
     title: "문해원 국어학원",
     who: "국어 문해력 레벨테스트 전용 · 60P/100P/200P/300P · 맞춤법·받아쓰기 드릴(100P/200P)도 별도 판매",
     url: "https://blossombooks.org/quote-munhaewon/",
