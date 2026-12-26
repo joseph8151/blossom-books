@@ -1,14 +1,15 @@
 import { MessageCircle, BookOpenText, Layers, ListChecks, ClipboardList } from "lucide-react";
 import { siteConfig } from "@/data/site";
-import { volumeOptions, quickVersionOptions, formatKRW } from "@/data/pricing";
+import { formatKRW } from "@/data/pricing";
 import TrustStrip from "@/components/common/TrustStrip";
 
 // AR(Accelerated Reader) 레벨 리딩 전용으로 카카오톡 상담에서 직접 전달하는
 // 비공개 구성·가격표입니다. 홈/헤더/푸터/사이트맵/다른 /quote-* 페이지
 // 어디와도 연결하지 않으며, 검색 노출도 막아둡니다(아래 robots 설정). 본
-// 교재 가격은 공용 volumeOptions·quickVersionOptions 단가를 그대로
-// 사용합니다. AR 자체 퀴즈·점수·포인트 제도를 그대로 복제하지 않고, 같은
-// 형식의 연습 문제로 구성합니다.
+// 교재 가격은 이 페이지 전용 단가(20P 퀵 에디션 + 100/200/300P)를 사용하며
+// 공용 volumeOptions·quickVersionOptions와는 별도입니다. AR 자체 퀴즈·
+// 점수·포인트 제도를 그대로 복제하지 않고, 같은 형식의 연습 문제로
+// 구성합니다.
 export const metadata = {
   title: "AR 레벨 리딩 구성·가격 안내",
   description: "카카오톡 상담에서 안내하는 AR(Accelerated Reader) 레벨 리딩 구성·가격표입니다.",
@@ -37,6 +38,16 @@ const formats = [
     title: "챕터북 스타일 구성",
     desc: "하나의 이야기를 여러 챕터로 나눠 길게 읽고, 챕터마다 퀴즈를 푸는 방식입니다. 실제 AR 책 읽기 방식과 가장 비슷하게 연습할 수 있습니다.",
   },
+];
+
+// 이 페이지 전용 분량·가격 — 20P 퀵 에디션 + 100/200/300P. 40P·60P는
+// 제공하지 않습니다. 공용 volumeOptions·quickVersionOptions와는 별도로
+// AR 전용 단가를 직접 정의합니다.
+const arVolumes = [
+  { pages: 20, label: "20P", priceKRW: 90000, note: "퀵 에디션" },
+  { pages: 100, label: "100P", priceKRW: 150000 },
+  { pages: 200, label: "200P", priceKRW: 250000 },
+  { pages: 300, label: "300P", priceKRW: 330000 },
 ];
 
 // AR 어휘 연습(보조 상품) — 본 교재(리딩)와 별도로 구매 가능한 어휘 전용
@@ -90,7 +101,7 @@ export default function QuoteArPage() {
       <section className="mt-12">
         <h2 className="font-display text-[18px] font-semibold text-navy-950">분량·가격</h2>
         <p className="mt-1.5 text-[12.5px] text-charcoal-600">
-          20P / 40P(퀵 에디션) / 60P / 100P / 200P / 300P 중 선택하실 수 있습니다.
+          20P(퀵 에디션) / 100P / 200P / 300P 중 선택하실 수 있습니다.
         </p>
         <div className="mt-4">
           <table className="w-full border-collapse">
@@ -101,15 +112,11 @@ export default function QuoteArPage() {
               </tr>
             </thead>
             <tbody>
-              {quickVersionOptions.map((v) => (
+              {arVolumes.map((v) => (
                 <tr key={v.pages}>
-                  <td className={cellCls}>{v.label} 퀵 에디션 + 해설집</td>
-                  <td className={cellCls}>{formatKRW(v.priceKRW)}</td>
-                </tr>
-              ))}
-              {volumeOptions.map((v) => (
-                <tr key={v.pages}>
-                  <td className={cellCls}>{v.label} 문제집 + 해설집</td>
+                  <td className={cellCls}>
+                    {v.label} {v.note ?? "문제집"} + 해설집
+                  </td>
                   <td className={cellCls}>{formatKRW(v.priceKRW)}</td>
                 </tr>
               ))}
