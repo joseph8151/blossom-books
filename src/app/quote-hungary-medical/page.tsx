@@ -1,6 +1,6 @@
 import { MessageCircle } from "lucide-react";
 import { siteConfig } from "@/data/site";
-import { volumeOptions, formatKRW } from "@/data/pricing";
+import { formatKRW } from "@/data/pricing";
 import TrustStrip from "@/components/common/TrustStrip";
 
 // 헝가리 의과대학(세멜바이스·데브레첸·페치·세게드 등) 영어 트랙 입학시험
@@ -27,6 +27,16 @@ const headCellCls =
 
 const departments = ["의학과 (Medicine)", "치의학과 (Dentistry)", "약학과 (Pharmacy)"];
 const subjects = ["생물학 (Biology)", "화학 (Chemistry)", "일반 영어 (General English)", "의학 영어 (Medical English)"];
+
+// 해외 의대 입학시험 전용 분량·가격 — 60P/100P는 제공하지 않고,
+// 200/300/400P로 구성합니다. 200P·300P는 공용 volumeOptions과 동일
+// 단가(90,000 + 1,000 × 페이지)이며, 400P도 같은 공식을 그대로
+// 적용했습니다.
+const medAbroadVolumes = [
+  { pages: 200, label: "200P", priceKRW: 290000 },
+  { pages: 300, label: "300P", priceKRW: 390000 },
+  { pages: 400, label: "400P", priceKRW: 490000 },
+];
 
 export default function QuoteHungaryMedicalPage() {
   return (
@@ -94,7 +104,7 @@ export default function QuoteHungaryMedicalPage() {
       {/* 4. 가격표 */}
       <section className="mt-12">
         <h2 className="font-display text-[18px] font-semibold text-navy-950">분량·가격</h2>
-        <p className="mt-1.5 text-[12.5px] text-charcoal-600">60P / 100P / 200P / 300P 중 선택하실 수 있습니다. 과목별 동일 단가입니다.</p>
+        <p className="mt-1.5 text-[12.5px] text-charcoal-600">200P / 300P / 400P 중 선택하실 수 있습니다. 과목별 동일 단가입니다.</p>
         <div className="mt-4">
           <table className="w-full border-collapse">
             <thead>
@@ -104,7 +114,7 @@ export default function QuoteHungaryMedicalPage() {
               </tr>
             </thead>
             <tbody>
-              {volumeOptions.map((v) => (
+              {medAbroadVolumes.map((v) => (
                 <tr key={v.pages}>
                   <td className={cellCls}>{v.label} 문제집 + 해설집</td>
                   <td className={cellCls}>{formatKRW(v.priceKRW)}</td>
