@@ -142,6 +142,11 @@ const links = [
     who: "국제학교·해외 학교 입학 준비 전체 패키지(상담) 문의 고객",
     url: "https://blossombooks.org/admission-full-package/",
   },
+  {
+    title: "헝가리 의과대학 입학시험",
+    who: "의학과·치의학과·약학과 지원 · 생물학·화학·일반 영어·의학 영어 전 과목 또는 특정 과목 문의 고객",
+    url: "https://blossombooks.org/quote-hungary-medical/",
+  },
 ];
 
 function LinkRow({ title, who, badge, url }: { title: string; who: string; badge?: string; url: string }) {
