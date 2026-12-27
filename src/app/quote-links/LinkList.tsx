@@ -147,6 +147,16 @@ const links = [
     who: "의학과·치의학과·약학과 지원 · 생물학·화학·일반 영어·의학 영어 전 과목 또는 특정 과목 문의 고객",
     url: "https://blossombooks.org/quote-hungary-medical/",
   },
+  {
+    title: "필리핀 의과대학 입학시험 (NMAT)",
+    who: "College of Medicine 지원 · NMAT Part 1(Mental Ability)·Part 2(Biology·Chemistry·Physics·Social Science) 문의 고객",
+    url: "https://blossombooks.org/quote-philippines-medical/",
+  },
+  {
+    title: "폴란드·체코 의과대학 입학시험",
+    who: "영어 트랙 의대 지원 · 생물학·화학·물리학·영어(B2) 학교별 맞춤 구성 문의 고객",
+    url: "https://blossombooks.org/quote-poland-czech-medical/",
+  },
 ];
 
 function LinkRow({ title, who, badge, url }: { title: string; who: string; badge?: string; url: string }) {
